@@ -1,59 +1,59 @@
 ---
 title: Bosses
-description: Os stack-bosses do RankUP: como conseguir, como enfrentar, matadoras e as recompensas de cada boss.
+description: Os stack-bosses do RankUP: como conseguir ovos, enfrentar, matadoras, amuletos e as recompensas de cada boss.
 category: RankUP
 icon: 👹
 order: 5
 featured: false
-updatedAt: 2026-10-08
+updatedAt: 2026-12-28
 ---
 
 ## Bosses do RankUP
 
-Os **bosses** do RankUP usam o sistema de *stack-bosses*: você coloca um ovo de boss no seu terreno e pode **empilhar vários** do mesmo tipo em um só lugar. Quanto maior o stack, mais rápido você coleta recompensas por boss derrotado.
+Os **bosses** do RankUP usam o sistema de *stack-bosses*: você coloca um ovo de boss no seu terreno e pode **empilhar vários** do mesmo tipo em um só lugar. Quanto maior o stack, mais recompensas você coleta por abate.
 
-Os bosses são a principal forma de conseguir **máquinas** e **combustível** de graça para suas farms.
+Os bosses são a principal forma de conseguir **máquinas**, **combustível** e **chaves Eco** de graça.
 
-> **Comando principal:** `/boss` (ou `/bosses`).
+> **Comando principal:** `/boss` (alias `/bosses`).
+> **Menu de matadoras:** `/matadoras` (alias `/matadora`).
 
 ## Como funciona
 
-1. **Consiga o ovo.** Os ovos de bosses saem na **Caixa Mítica** (veja [Caixas do RankUP](/rankup/caixas)).
-2. **Coloque no terreno.** Os bosses são colocados apenas em **plots/terrenos**.
-3. **Empilhe.** Você pode colocar vários bosses iguais próximos — o stack aparece no nome do boss (ex.: `BOSS CREEPER x10`).
-4. **Enfrente com a matadora.** Nos bosses, o dano normal não funciona: você precisa usar a [Matadora de Bosses](#matadora-de-bosses).
-5. **Derrote e colete.** As recompensas ficam **armazenadas** (até 1.000 por coleta) e podem ser retiradas em `/boss` → **Recompensas** (clique esquerdo recebe, clique direito deleta).
+1. **Consiga o ovo.** Os ovos de bosses saem na **Caixa Mítica** (veja [Caixas do RankUP](/rankup/caixas)). O menu de dungeons também lista a Caixa Mítica, a **pesca** e a **mineração na mina PvP** como formas de conseguir bosses.
+2. **Loja do boss:** o Boss Creeper também pode ser comprado por **1.000 Money** na loja do `/boss`, liberado para **Membros**.
+3. **Coloque no terreno.** Os bosses só podem ser colocados em **plots/terrenos**. A configuração permite **apenas um tipo de boss por terreno/plot** (`plot-boss-limit`) e verifica proximidade em um raio de **5 blocos**.
+4. **Empilhe.** Vários bosses iguais podem ficar no mesmo lugar — o stack aparece no nome do boss (ex.: `BOSS CREEPER x10`). O `kill-maximum` é **1.000** e o delay entre acertos é de **500 ms**.
+5. **Enfrente com a matadora.** O dano normal não funciona: os bosses exigem uma **Matadora de Bosses** (`sword-hit: true`) e ficam sem IA, parados no lugar.
+6. **Derrote e colete.** As recompensas ficam **armazenadas** em `/boss` → **Recompensas**. Cada coleta retira até **1.000 recompensas por vez** (`limit.max: 1000`); **clique esquerdo** recebe e **clique direito** deleta (`right-delete-reward: true`).
 
 ### Menu `/boss`
 
 O menu principal tem:
 
 - **Perfil** — bosses mortos, dano causado e recompensas no armazém.
-- **Amuletos** — bloqueios de dano, knockback e fogo.
+- **Amuletos** — bloquear dano, knockback e fogo.
 - **Recompensas** — o armazém com tudo que você ganhou.
 - **Bosses** — prévia das recompensas de cada boss.
-- **TOP Jogadores** — ranking em relação aos bosses.
+- **TOP Jogadores** — ranking de bosses mortos e dano causado.
 
 ## Lista de bosses
 
-Todos os bosses só podem ser atacados com a matadora (`sword-hit`) e sem IA (`ai: false`), ou seja, ficam parados esperando o dano.
-
-| Boss | Vida | Nome/Entidade |
+| Boss | Vida | Entidade |
 | --- | --- | --- |
-| **Boss Creeper** | 50K | Creeper (`BOSS CREEPER x{stack}`) |
-| **Boss Zombie** | 100K | Zombie (`BOSS ZOMBIE x{stack}`) |
-| **Boss Blaze** | 150K | Blaze (`BOSS BLAZE x{stack}`) |
-| **Boss Bruxa** | 200K | Witch (`BOSS BRUXA x{stack}`) |
-| **Boss Magma-Cube** | 250K | Magma Cube (`BOSS MAGMA-CUBE x{stack}`) |
-| **Boss Wither** | 350K | Wither (`BOSS WITHER x{stack}`) |
+| **Boss Creeper** | 50.000 | Creeper (`BOSS CREEPER x{stack}`) |
+| **Boss Zombie** | 100.000 | Zombie (`BOSS ZOMBIE x{stack}`) |
+| **Boss Blaze** | 150.000 | Blaze (`BOSS BLAZE x{stack}`) |
+| **Boss Bruxa** | 200.000 | Witch (`BOSS BRUXA x{stack}`) |
+| **Boss Magma-Cube** | 250.000 | Magma Cube (`BOSS MAGMA-CUBE x{stack}`) |
+| **Boss Wither** | 350.000 | Wither (`BOSS WITHER x{stack}`) |
 
 ## Recompensas por boss
 
-Cada boss derrota **1 recompensa por kill** (a chance de cada item vira). Todas as recompensas vão para o armazém de `/boss`.
+Cada boss derrota **1 recompensa por kill** (`reward-amount: 1`). As recompensas vão para o armazém de `/boss` e podem ser coletadas ou deletadas no menu.
 
 ### Boss Creeper (50K)
 
-> Fonte rápida de **máquina de Ferro** para começar.
+> Fonte rápida de **máquinas de Ferro** e **Ouro** para começar.
 
 | Recompensa | Chance |
 | --- | --- |
@@ -62,7 +62,7 @@ Cada boss derrota **1 recompensa por kill** (a chance de cada item vira). Todas 
 | 10x Máquina de Ferro | 10% |
 | 5x Máquina de Ouro | 2% |
 | 10x Máquina de Ouro | 1% |
-| 1 Litro — Combustível 100 L | 1% |
+| 1x Combustível 100 L | 1% |
 | 3x Combustível 100 L | 1% |
 
 ### Boss Zombie (100K)
@@ -77,17 +77,20 @@ Cada boss derrota **1 recompensa por kill** (a chance de cada item vira). Todas 
 | 1x Chave Caixa Eco | 10% |
 | 3x Chave Caixa Eco | 3% |
 | 5x Chave Caixa Eco | 2% |
-| 1x Combustível 250 L | 5% |
-| 3x Combustível 250 L | 4% |
+| 3x Combustível 100 L | 5% |
+| 1x Combustível 250 L | 4% |
 
 ### Boss Blaze (150K)
 
 | Recompensa | Chance |
 | --- | --- |
-| 5x Máquina de Ouro | 40% |
-| 10x Máquina de Ouro | 25% |
+| 5x Máquina de Ouro | 30% |
+| 10x Máquina de Ouro | 20% |
 | 10x Máquina de Ferro | 15% |
-| 10x Máquina de Diamante | 5% |
+| 1x Chave Caixa Eco | 3% |
+| 3x Chave Caixa Eco | 5% |
+| 5x Chave Caixa Eco | 8% |
+| 10x Máquina de Diamante | 3% |
 | 15x Máquina de Diamante | 1% |
 | 1x Combustível 250 L | 7% |
 | 3x Combustível 250 L | 5% |
@@ -105,7 +108,7 @@ Cada boss derrota **1 recompensa por kill** (a chance de cada item vira). Todas 
 | 3x Chave Caixa Eco | 7% |
 | 5x Chave Caixa Eco | 5% |
 | 3x Combustível 250 L | 8% |
-| 1x Combustível 600 L | 6% |
+| 1x Combustível 250 L* | 6% |
 
 ### Boss Magma-Cube (250K)
 
@@ -119,7 +122,7 @@ Cada boss derrota **1 recompensa por kill** (a chance de cada item vira). Todas 
 | 1x Chave Caixa Eco | 8% |
 | 3x Chave Caixa Eco | 7% |
 | 5x Chave Caixa Eco | 5% |
-| 1x Combustível 600 L | 8% |
+| 1x Combustível 250 L* | 8% |
 | 3x Combustível 600 L | 6% |
 
 ### Boss Wither (350K)
@@ -136,17 +139,21 @@ Cada boss derrota **1 recompensa por kill** (a chance de cada item vira). Todas 
 | 1x Chave Caixa Eco | 4% |
 | 3x Chave Caixa Eco | 6% |
 | 5x Chave Caixa Eco | 8% |
-| 1x Combustível 600 L | 9% |
+| 1x Combustível 250 L* | 9% |
 | 3x Combustível 600 L | 6% |
+
+> \* A entrada `combustivel600litros1` da configuração entrega **1x Combustível 250 L** (`combustivel02`). Apenas `combustivel600litros3` entrega **3x Combustível 600 L** (`combustivel03`).
 
 ## Matadora de Bosses
 
-É a **única arma que funciona** contra bosses. Cada boss precisa estar no nível mínimo de dano da sua matadora.
+A **Matadora de Bosses** é a única arma que funciona contra bosses. Cada boss exige uma matadora; o dano da matadora é aplicado contra bosses.
 
-Evolua com **Shift + clique direito** na espada. No menu de evolução você aumenta:
+- A **Matadora de Bosses [Lv.01]** é vendida em `/matadoras` por **R$ 5.000 Money**.
+- As versões seguintes são obtidas em caixas — a loja indica a **Caixa Cósmica** para as primeiras evoluções.
+- A matadora **não quebra** (`durability-reduce: 0`).
+- **Shift + clique direito** na espada abre o menu de evolução.
 
-- **Dano** — quanto de vida você tira por acerto.
-- **Kill-Stack** — quantos bosses você mata por acerto nas laterais (máx. **x5**).
+### Níveis de dano
 
 | Matadora | Dano por acerto |
 | --- | --- |
@@ -161,12 +168,20 @@ Evolua com **Shift + clique direito** na espada. No menu de evolução você aum
 | Matadora de Bosses [Lv.09] | 125.000 |
 | Matadora de Bosses [Lv.10] | 150.000 |
 
-### Livros de Dano e Kill-Stack
+### Kill-Stack e livros
 
-Além da evolução, você pode aplicar **livros de encantamento** na matadora:
+No menu de evolução da matadora:
 
-- **+Dano** — livro de dano aplicado na espada.
-- **+Kill-Stack** — livro que aumenta o stack morto por acerto (compactável: todos os seus livros viram 1 só).
+- **Kill-Stack:** começa em **x1**, sobe **+1 por nível** até **x5** e custa **R$ 100.000.000.000** (100 bilhões) por nível. O Kill-Stack define quantos bosses são mortos por acerto.
+- **Livros de Dano (`+Dano`):** aplicados na matadora para aumentar o dano.
+- **Livros de Kill-Stack (`+Kill-Stack`):** aplicados na matadora para aumentar o stack de abates; são compactáveis.
+
+### Versões especiais
+
+Além das matadoras numeradas, existem versões especiais:
+
+- **Matadora de Bosses [HIT-KILL]** (`matadorabosshitkill`): dano **HIT-KILL** (mata o boss com um acerto) e pode ser evoluída.
+- **Matadora de Bosses [HIT-KILL] Double Kill** (`matadorabossdoublekill`): também tem dano **HIT-KILL**, mas **não evolui** (exibida como Lv.09).
 
 ## Amuletos
 
@@ -176,13 +191,13 @@ Ativáveis em `/boss` → **Amuletos**:
 - **Bloquear KnockBack** — você não é empurrado pelos bosses.
 - **Bloquear fogo** — você não recebe dano de fogo dos bosses.
 
-Sem os amuletos, os bosses aplicam efeitos ao dar acertos (fogo, explosão, empurrão).
+Sem os amuletos, os bosses podem aplicar fogo, explosão e empurrão ao acertar. Os amuletos também podem ser entregues por admin com `/boss giveamuleto`.
 
-## Dicas
+## Comandos
 
-- **Máquinas e combustível de graça:** bosses são a fonte mais fácil desses itens. O **Creeper** e o **Zombie** são ótimos para encher a farm de máquinas de Ferro; os bosses finais dão máquinas de Diamante e Esmeralda.
-- **Combustível:** aparece em **todos** os bosses (100 L, 250 L e 600 L) — capriche no stack para acumular litros sem gastar coins.
-- **Chaves Eco:** Boss Zombie, Bruxa, Magma-Cube e Wither dropam chaves da **Caixa Eco** — veja as [Caixas do RankUP](/rankup/caixas).
-- **Limite por terreno:** apenas um tipo de boss pode ser empilhado por terreno.
+| Comando | O que faz |
+| --- | --- |
+| `/boss` (alias `/bosses`) | Abre o menu de bosses. Subcomandos: `armazem`, `top`, `amuletos`; admin: `giveboss`, `givematadora`, `giveamuleto`. |
+| `/matadoras` (alias `/matadora`) | Abre o menu de Matadoras de Bosses com espadas e upgrades. |
 
 Veja [Sistemas](/rankup/sistemas) para os demais sistemas do modo, e como as máquinas funcionam em [Máquinas](/rankup/sistemas/maquinas).

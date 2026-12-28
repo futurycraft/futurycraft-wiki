@@ -95,7 +95,7 @@ export default function RankupPage() {
             <span aria-hidden="true">🚀</span> RankUP
           </h1>
           <p className="mt-2 max-w-2xl text-text-muted">
-            O modo de progressão por ranks do FuturyCraft: soba de rank até o
+            O modo de progressão por ranks do FuturyCraft: suba de rank até o
             Hyperion, desbloqueie minas, sistemas e recompensas e evolua no seu
             próprio ritmo.
           </p>

@@ -14,9 +14,9 @@ export interface RankupCaixa {
 }
 
 export const rankupCaixasCategorias: { id: string; nome: string }[] =
-  [{"id":"blocos","nome":"Blocos"},{"id":"fragmentos","nome":"Fragmentos"},{"id":"money","nome":"Money"},{"id":"spawner","nome":"Spawners"},{"id":"boss","nome":"Bosses"},{"id":"espada","nome":"Matadoras de Bosses"},{"id":"maquina","nome":"Máquinas"},{"id":"booster","nome":"Boosters"},{"id":"bomba","nome":"Bombas"},{"id":"caixa","nome":"Caixas"},{"id":"skin","nome":"Skins"},{"id":"item","nome":"Itens"},{"id":"outro","nome":"Outros"}];
+  [{"id":"blocos","nome":"Blocos"},{"id":"fragmentos","nome":"Fragmentos"},{"id":"money","nome":"Money"},{"id":"spawner","nome":"Spawners"},{"id":"boss","nome":"Bosses"},{"id":"espada","nome":"Matadoras de Bosses"},{"id":"maquina","nome":"Máquinas"},{"id":"booster","nome":"Boosters"},{"id":"bomba","nome":"Bombas"},{"id":"caixa","nome":"Caixas"},{"id":"skin","nome":"Skins"},{"id":"luckyblock","nome":"Lucky Blocks"},{"id":"item","nome":"Itens e Armaduras"}];
 
-export const rankupCaixas: RankupCaixa[] = 
+export const rankupCaixas: RankupCaixa[] =
 [
   {
     "id": "eco",
@@ -228,7 +228,7 @@ export const rankupCaixas: RankupCaixa[] =
       },
       {
         "chance": 3,
-        "nome": "Spawner de Cubo De Magma",
+        "nome": "Spawner de Cubo de Magma",
         "categoria": "spawner",
         "detalhe": "1x"
       },
@@ -380,44 +380,44 @@ export const rankupCaixas: RankupCaixa[] =
       },
       {
         "chance": 0.05,
-        "nome": "Armadura VIP · Capacete",
+        "nome": "Armadura VIP (Capacete)",
         "categoria": "item",
         "detalhe": "1 peça"
       },
       {
         "chance": 0.05,
-        "nome": "Armadura VIP",
-        "categoria": "outro",
-        "detalhe": "1x"
+        "nome": "Armadura VIP (Peitoral)",
+        "categoria": "item",
+        "detalhe": "1 peça"
       },
       {
         "chance": 0.05,
-        "nome": "Armadura VIP",
-        "categoria": "outro",
-        "detalhe": "1x"
+        "nome": "Armadura VIP (Calças)",
+        "categoria": "item",
+        "detalhe": "1 peça"
       },
       {
         "chance": 0.05,
-        "nome": "Armadura VIP",
-        "categoria": "outro",
-        "detalhe": "1x"
+        "nome": "Armadura VIP (Botas)",
+        "categoria": "item",
+        "detalhe": "1 peça"
       },
       {
         "chance": 0.001,
         "nome": "Limpa Plot",
-        "categoria": "outro",
+        "categoria": "item",
         "detalhe": "1x"
       },
       {
         "chance": 0.0001,
         "nome": "VIP Ferro 15 dias",
-        "categoria": "outro",
+        "categoria": "item",
         "detalhe": "15 dias"
       },
       {
         "chance": 0.00001,
-        "nome": "VIP Ferro 15 dias",
-        "categoria": "outro",
+        "nome": "VIP Ferro 30 dias",
+        "categoria": "item",
         "detalhe": "30 dias"
       }
     ]
@@ -430,27 +430,27 @@ export const rankupCaixas: RankupCaixa[] =
     "recompensas": [
       {
         "chance": 25,
-        "nome": "Armadura Estelar · Capacete",
+        "nome": "Armadura Estelar (Capacete)",
         "categoria": "item",
         "detalhe": "1 peça"
       },
       {
         "chance": 20,
-        "nome": "Armadura Estelar",
-        "categoria": "outro",
-        "detalhe": "1x"
+        "nome": "Armadura Estelar (Peitoral)",
+        "categoria": "item",
+        "detalhe": "1 peça"
       },
       {
         "chance": 15,
-        "nome": "Armadura Estelar",
-        "categoria": "outro",
-        "detalhe": "1x"
+        "nome": "Armadura Estelar (Calças)",
+        "categoria": "item",
+        "detalhe": "1 peça"
       },
       {
         "chance": 10,
-        "nome": "Armadura Estelar",
-        "categoria": "outro",
-        "detalhe": "1x"
+        "nome": "Armadura Estelar (Botas)",
+        "categoria": "item",
+        "detalhe": "1 peça"
       }
     ]
   },
@@ -460,24 +460,6 @@ export const rankupCaixas: RankupCaixa[] =
     "nome": "Caixa Cósmica",
     "chave": "Chave Cósmica",
     "recompensas": [
-      {
-        "chance": 15,
-        "nome": "Money",
-        "categoria": "money",
-        "detalhe": "R$ 10.000"
-      },
-      {
-        "chance": 10,
-        "nome": "Money",
-        "categoria": "money",
-        "detalhe": "R$ 25.000"
-      },
-      {
-        "chance": 5,
-        "nome": "Money",
-        "categoria": "money",
-        "detalhe": "R$ 75.000"
-      },
       {
         "chance": 8,
         "nome": "Booster de Mineração I",
@@ -503,34 +485,34 @@ export const rankupCaixas: RankupCaixa[] =
         "detalhe": "1x"
       },
       {
-        "chance": 3,
+        "chance": 3.5,
         "nome": "Chave Mítica",
         "categoria": "caixa",
         "detalhe": "3x"
       },
       {
-        "chance": 3,
+        "chance": 3.5,
         "nome": "Bomba Pequena",
         "categoria": "bomba",
-        "detalhe": "1x"
+        "detalhe": "3x"
       },
       {
-        "chance": 2,
+        "chance": 2.5,
         "nome": "Chave Mítica",
         "categoria": "caixa",
         "detalhe": "5x"
       },
       {
-        "chance": 2,
+        "chance": 2.5,
         "nome": "Bomba Pequena",
         "categoria": "bomba",
-        "detalhe": "1x"
+        "detalhe": "5x"
       },
       {
-        "chance": 1,
+        "chance": 1.5,
         "nome": "Bomba Pequena",
         "categoria": "bomba",
-        "detalhe": "1x"
+        "detalhe": "7x"
       },
       {
         "chance": 0.8,
@@ -551,141 +533,111 @@ export const rankupCaixas: RankupCaixa[] =
         "detalhe": "5x"
       },
       {
-        "chance": 0.3,
+        "chance": 0.35,
         "nome": "Bomba Média",
         "categoria": "bomba",
-        "detalhe": "1x"
+        "detalhe": "3x"
       },
       {
-        "chance": 0.25,
+        "chance": 0.3,
         "nome": "Refinador Solar de Ouro",
         "categoria": "maquina",
         "detalhe": "1x"
       },
       {
-        "chance": 0.2,
+        "chance": 0.25,
         "nome": "Bomba Média",
         "categoria": "bomba",
-        "detalhe": "1x"
+        "detalhe": "5x"
       },
       {
-        "chance": 0.15,
+        "chance": 0.2,
         "nome": "Refinador Solar de Ouro",
         "categoria": "maquina",
         "detalhe": "5x"
       },
       {
-        "chance": 0.1,
+        "chance": 0.15,
         "nome": "Bomba Média",
         "categoria": "bomba",
-        "detalhe": "1x"
+        "detalhe": "7x"
       },
       {
-        "chance": 0.08,
+        "chance": 0.12,
         "nome": "Compressor Estelar de Diamantes",
         "categoria": "maquina",
         "detalhe": "1x"
       },
       {
-        "chance": 0.05,
+        "chance": 0.08,
         "nome": "Bomba Grande",
         "categoria": "bomba",
         "detalhe": "1x"
+      },
+      {
+        "chance": 0.06,
+        "nome": "Chave Galáctica",
+        "categoria": "caixa",
+        "detalhe": "1x"
+      },
+      {
+        "chance": 0.04,
+        "nome": "Bomba Grande",
+        "categoria": "bomba",
+        "detalhe": "3x"
       },
       {
         "chance": 0.03,
         "nome": "Chave Galáctica",
         "categoria": "caixa",
-        "detalhe": "1x"
-      },
-      {
-        "chance": 0.02,
-        "nome": "Bomba Grande",
-        "categoria": "bomba",
-        "detalhe": "1x"
-      },
-      {
-        "chance": 0.015,
-        "nome": "Chave Galáctica",
-        "categoria": "caixa",
         "detalhe": "3x"
       },
       {
-        "chance": 0.008,
+        "chance": 0.08,
         "nome": "Matadora de Bosses Lv.02",
         "categoria": "espada",
         "detalhe": "1x"
       },
       {
-        "chance": 0.001,
-        "nome": "Poção InterGalactica",
-        "categoria": "item",
-        "detalhe": "1x"
-      },
-      {
-        "chance": 0.0008,
-        "nome": "Armadura Cósmica · Capacete",
-        "categoria": "item",
-        "detalhe": "1 peça"
-      },
-      {
-        "chance": 0.0008,
-        "nome": "Armadura Cósmica",
-        "categoria": "outro",
-        "detalhe": "1x"
-      },
-      {
-        "chance": 0.0008,
-        "nome": "Armadura Cósmica",
-        "categoria": "outro",
-        "detalhe": "1x"
-      },
-      {
-        "chance": 0.0008,
-        "nome": "Armadura Cósmica",
-        "categoria": "outro",
-        "detalhe": "1x"
-      },
-      {
         "chance": 0.0006,
-        "nome": "Skin Picareta de Pedra ",
+        "nome": "Skin Picareta de Pedra",
         "categoria": "skin",
         "detalhe": "1x"
       },
       {
         "chance": 0.0005,
-        "nome": "Skin Machado de Pedra ",
+        "nome": "Skin Machado de Pedra",
         "categoria": "skin",
         "detalhe": "1x"
       },
       {
         "chance": 0.0004,
-        "nome": "Skin Picareta de Ferro ",
+        "nome": "Skin Picareta de Ferro",
         "categoria": "skin",
         "detalhe": "1x"
       },
       {
         "chance": 0.0003,
-        "nome": "Skin Machado de Ferro ",
+        "nome": "Skin Machado de Ferro",
         "categoria": "skin",
         "detalhe": "1x"
       },
       {
         "chance": 0.0002,
-        "nome": "Skin Picareta de Ouro ",
+        "nome": "Skin Picareta de Ouro",
         "categoria": "skin",
         "detalhe": "1x"
       },
       {
         "chance": 0.00015,
-        "nome": "Skin Machado de Ouro ",
+        "nome": "Skin Machado de Ouro",
         "categoria": "skin",
         "detalhe": "1x"
       },
       {
         "chance": 0.0001,
         "nome": "Limpa Plot",
-        "categoria": "outro",
+        "categoria": "item",
         "detalhe": "1x"
       },
       {
@@ -704,6 +656,42 @@ export const rankupCaixas: RankupCaixa[] =
         "chance": 0.000001,
         "nome": "Matadora de Bosses Lv.05",
         "categoria": "espada",
+        "detalhe": "1x"
+      },
+      {
+        "chance": 9e-7,
+        "nome": "Lucky Block (Limites)",
+        "categoria": "luckyblock",
+        "detalhe": "1x"
+      },
+      {
+        "chance": 8e-7,
+        "nome": "Lucky Block (Máquinas)",
+        "categoria": "luckyblock",
+        "detalhe": "1x"
+      },
+      {
+        "chance": 6e-7,
+        "nome": "Lucky Block (Chaves)",
+        "categoria": "luckyblock",
+        "detalhe": "1x"
+      },
+      {
+        "chance": 5e-7,
+        "nome": "Lucky Block (Booster)",
+        "categoria": "luckyblock",
+        "detalhe": "1x"
+      },
+      {
+        "chance": 4e-7,
+        "nome": "Lucky Block (Mineração)",
+        "categoria": "luckyblock",
+        "detalhe": "1x"
+      },
+      {
+        "chance": 3e-7,
+        "nome": "Lucky Block (AllWild)",
+        "categoria": "luckyblock",
         "detalhe": "1x"
       }
     ]

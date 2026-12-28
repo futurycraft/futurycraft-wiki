@@ -5,7 +5,7 @@ import { Breadcrumb } from "@/components/breadcrumb";
 import { JsonLd, breadcrumbJsonLd } from "@/components/json-ld";
 import { Callout } from "@/components/callout";
 import { RankupCaixasCatalog } from "@/components/rankup-caixas-catalog";
-import { rankupCaixas } from "@/data/rankup-caixas";
+import { rankupCaixas, rankupCaixasCategorias } from "@/data/rankup-caixas";
 
 export const metadata: Metadata = {
   title: "Caixas",
@@ -29,7 +29,7 @@ const passos = [
   {
     passo: "2",
     titulo: "Abra o menu",
-    desc: "Digite /caixas (ou /caixas, /crates, /caixa) para listar as caixas.",
+    desc: "Digite /caixas (ou /caixa, /crates ou /crate) para listar as caixas.",
   },
   {
     passo: "3",
@@ -52,7 +52,7 @@ export default function RankupCaixasPage() {
   const resumo: { titulo: string; valor: string; nota?: string }[] = [
     { titulo: "Caixas disponíveis", valor: String(rankupCaixas.length), nota: "com chave própria" },
     { titulo: "Recompensas", valor: String(totalRecompensas), nota: `${unicas} prêmios diferentes` },
-    { titulo: "Tipos de prêmio", valor: String(13), nota: "de Blocos a Skins" },
+    { titulo: "Tipos de prêmio", valor: String(rankupCaixasCategorias.length), nota: `de ${rankupCaixasCategorias[0].nome} a ${rankupCaixasCategorias[rankupCaixasCategorias.length - 1].nome}` },
     { titulo: "Comando", valor: "/caixas", nota: "abre o menu" },
   ];
 

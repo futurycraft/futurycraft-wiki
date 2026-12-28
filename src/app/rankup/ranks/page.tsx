@@ -5,9 +5,12 @@ import { Breadcrumb } from "@/components/breadcrumb";
 import { JsonLd, breadcrumbJsonLd } from "@/components/json-ld";
 import { RankupRanksCatalog } from "@/components/rankup-ranks-catalog";
 import {
+  formatarMoney,
+  formatarValor,
   rankupFaixas,
   rankupRanks,
   rankupTotal,
+  rankupTotais,
 } from "@/data/rankup-ranks";
 
 export const metadata: Metadata = {
@@ -32,6 +35,24 @@ export default function RankupRanksPage() {
     { titulo: "Primeiro rank", valor: primeiro.nome, nota: `Rank ${primeiro.posicao} de ${rankupTotal}` },
     { titulo: "Último rank", valor: ultimo.nome, nota: `Rank ${ultimo.posicao} de ${rankupTotal}` },
     { titulo: "Faixas", valor: String(rankupFaixas.length), nota: "grupos de progressão" },
+  ];
+
+  const custoTotal: { titulo: string; valor: string; nota: string }[] = [
+    {
+      titulo: "Money",
+      valor: formatarMoney(rankupTotais.money),
+      nota: "somatório de todos os ranks",
+    },
+    {
+      titulo: "Blocos",
+      valor: formatarValor(rankupTotais.blocos),
+      nota: "blocos minerados necessários",
+    },
+    {
+      titulo: "Fragmentos",
+      valor: formatarValor(rankupTotais.fragmentos),
+      nota: "fragmentos necessários",
+    },
   ];
 
   return (
@@ -83,6 +104,37 @@ export default function RankupRanksPage() {
               )}
             </div>
           ))}
+        </section>
+
+        <section className="mt-8" aria-labelledby="custo-total">
+          <h2
+            id="custo-total"
+            className="text-lg font-semibold tracking-tight text-text"
+          >
+            Custo total da progressão
+          </h2>
+          <p className="mt-1 text-sm text-text-muted">
+            Somatório dos custos em Money, Blocos e Fragmentos para percorrer
+            todos os {rankupTotal} ranks, do {primeiro.nome} ao {ultimo.nome}.
+          </p>
+          <div className="mt-4 grid gap-3 sm:grid-cols-3">
+            {custoTotal.map((c) => (
+              <div
+                key={c.titulo}
+                className="rounded-2xl border border-border bg-bg-card px-4 py-3"
+              >
+                <span className="block text-[0.625rem] font-semibold uppercase tracking-widest text-text-muted">
+                  {c.titulo}
+                </span>
+                <span className="mt-1 block break-words font-mono text-base font-bold tracking-tight text-accent">
+                  {c.valor}
+                </span>
+                <span className="mt-0.5 block text-xs text-text-muted">
+                  {c.nota}
+                </span>
+              </div>
+            ))}
+          </div>
         </section>
 
         <section id="todos-os-ranks" className="mt-10 scroll-mt-24">
