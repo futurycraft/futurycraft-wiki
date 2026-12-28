@@ -63,141 +63,190 @@ No menu você pode:
 
 ## Blocos e Chances
 
-### Gerador Padrão
+Selecione um gerador para ver as chances de cada bloco e os tesouros:
 
-Gerador inicial, sem custo e disponível para todos.
-
-| Bloco | Chance |
-| --- | --- |
-| Pedregulho | 70% |
-| Pedra | 17% |
-| Minério de Carvão | 6% |
-| Minério de Ferro | 4% |
-| Minério de Ouro | 2% |
-| Cascalho | 1% |
-
-**Tesouros:** Diamante, Esmeralda ou Fragmento de Netherita — chance de **0,1%** por bloco gerado.
-
-### Gerador do Nether
-
-Requer nível **350** da ilha e custa **10.000** para comprar. Funciona em geradores de **basalto**, nos biomas do Nether.
-
-| Bloco | Chance |
-| --- | --- |
-| Basalto | 38% |
-| Netherrack | 15% |
-| Areia das Almas | 10% |
-| Pedra Luminosa | 10% |
-| Solo das Almas | 5% |
-| Bloco de Magma | 5% |
-| Minério de Quartzo do Nether | 5% |
-| Nylium Distorcido | 5% |
-| Nylium Carmesim | 5% |
-| Detritos Antigos | 1% |
-| Minério de Ouro do Nether | 1% |
-
-**Tesouros:** Estrela do Nether, Concha de Shulker, Totem da Imortalidade ou Disco de Música (Pigstep) — chance de **0,01%** por bloco gerado.
-
-### Gerador The End
-
-Requer nível **500** da ilha e custa **20.000** para comprar. Funciona em geradores de **pedregulho**, nos biomas do The End.
-
-| Bloco | Chance |
-| --- | --- |
-| Pedregulho | 43,3% |
-| Pedra do End | 28,8% |
-| Bloco de Purpur | 19,2% |
-| Obsidiana Chorosa | 4,8% |
-| Pedra Negra | 1,9% |
-| Pedra Negra Dourada | 1,9% |
-
-**Tesouros:** Elytra, Farol ou Cabeça de Dragão — chance de **0,01%** por bloco gerado.
-
-### Gerador de Concreto
-
-Requer nível **1.300** da ilha e custa **50.000** para comprar. Funciona em geradores de **pedregulho**, em qualquer bioma.
-
-| Bloco | Chance |
-| --- | --- |
-| Concretos (16 cores) | 6,2% cada |
-| Cascalho | 1,2% |
-
-**Tesouros:** nenhum.
-
-### Gerador da Natureza Ancestral
-
-Requer nível **1.000** da ilha e custa **75.000** para comprar. Funciona em geradores de **basalto**, nos biomas do Nether.
-
-| Bloco | Chance |
-| --- | --- |
-| Netherrack | 22,9% |
-| Pedregulho Musgoso | 18,3% |
-| Terra Enraizada | 13,8% |
-| Argila | 9,2% |
-| Minério de Carvão | 9,2% |
-| Minério de Ferro | 7,3% |
-| Minério de Lápis-Lazúli | 4,6% |
-| Concretos (16 cores) | 0,9% cada |
-
-**Tesouros:** Minério de Esmeralda ou Flor de Esporos — chance de **0,01%** por bloco gerado.
-
-### Gerador de Minérios lv.1
-
-Requer nível **1.000** da ilha e custa **75.000** para comprar. Funciona em geradores de **pedregulho**, em qualquer bioma.
-
-| Bloco | Chance |
-| --- | --- |
-| Pedregulho | 29,8% |
-| Pedra | 19,2% |
-| Minério de Carvão | 8,7% |
-| Minério de Ferro | 8,7% |
-| Minério de Ouro | 8,7% |
-| Minério de Redstone | 7,7% |
-| Cascalho | 4,8% |
-| Minério de Lápis-Lazúli | 4,8% |
-| Minério de Diamante | 2,9% |
-| Minério de Cobre | 2,9% |
-| Detritos Antigos | 1% |
-| Minério de Esmeralda | 1% |
-
-**Tesouros:** Fragmento de Netherita — chance de **0,01%** por bloco gerado.
-
-### Gerador de Minérios Lv.2
-
-Requer nível **3.000** da ilha e custa **100.000** para comprar. Funciona em geradores de **pedregulho**, em qualquer bioma.
-
-| Bloco | Chance |
-| --- | --- |
-| Pedra | 43,7% |
-| Minério de Carvão | 9,7% |
-| Minério de Ferro | 9,7% |
-| Minério de Ouro | 9,7% |
-| Minério de Diamante | 9,7% |
-| Minério de Lápis-Lazúli | 4,9% |
-| Detritos Antigos | 4,9% |
-| Minério de Cobre | 4,9% |
-| Minério de Esmeralda | 2,9% |
-
-**Tesouros:** Barra de Netherita — chance de **0,01%** por bloco gerado.
-
-### Gerador das Profundezas
-
-Requer nível **4.000** da ilha, custa **300.000** para comprar e **100.000** para ativar. Funciona em geradores de **pedregulho**, nos biomas do The End.
-
-| Bloco | Chance |
-| --- | --- |
-| Ardósia | 38,8% |
-| Tufo | 14,6% |
-| Minério de Carvão de Ardósia | 9,7% |
-| Minério de Ferro de Ardósia | 9,7% |
-| Minério de Ouro de Ardósia | 7,8% |
-| Minério de Redstone de Ardósia | 4,9% |
-| Minério de Lápis-Lazúli de Ardósia | 4,9% |
-| Minério de Cobre de Ardósia | 3,9% |
-| Minério de Diamante de Ardósia | 2,9% |
-| Minério de Esmeralda de Ardósia | 2,9% |
-
-**Tesouros:** Detritos Antigos ou Fragmento de Eco — chance de **0,01%** por bloco gerado.
+<div class="gen-card">
+<input class="gen-radio" type="radio" name="gen-tab" id="gen-padrao" checked>
+<input class="gen-radio" type="radio" name="gen-tab" id="gen-nether">
+<input class="gen-radio" type="radio" name="gen-tab" id="gen-end">
+<input class="gen-radio" type="radio" name="gen-tab" id="gen-concreto">
+<input class="gen-radio" type="radio" name="gen-tab" id="gen-natureza">
+<input class="gen-radio" type="radio" name="gen-tab" id="gen-minerios1">
+<input class="gen-radio" type="radio" name="gen-tab" id="gen-minerios2">
+<input class="gen-radio" type="radio" name="gen-tab" id="gen-profundezas">
+<div class="gen-tablist" role="tablist" aria-label="Geradores">
+<label class="gen-tab" for="gen-padrao">Gerador Padrão</label>
+<label class="gen-tab" for="gen-nether">Gerador do Nether</label>
+<label class="gen-tab" for="gen-end">Gerador The End</label>
+<label class="gen-tab" for="gen-concreto">Gerador de Concreto</label>
+<label class="gen-tab" for="gen-natureza">Gerador da Natureza Ancestral</label>
+<label class="gen-tab" for="gen-minerios1">Gerador de Minérios lv.1</label>
+<label class="gen-tab" for="gen-minerios2">Gerador de Minérios Lv.2</label>
+<label class="gen-tab" for="gen-profundezas">Gerador das Profundezas</label>
+</div>
+<div class="gen-panels">
+<div class="gen-panel gen-panel-padrao" role="tabpanel">
+<div class="gen-head">
+<div>
+<p class="gen-title">Gerador Padrão</p>
+<p class="gen-meta">Grátis · Pedregulho · Todos os biomas</p>
+</div>
+<span class="gen-pill">Tesouro 0,1%</span>
+</div>
+<div class="gen-blocks">
+<div class="gen-block"><span class="gen-name">Pedregulho</span><span class="gen-pct">70%</span><div class="gen-bar"><span style="width:70.0%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Pedra</span><span class="gen-pct">17%</span><div class="gen-bar"><span style="width:17.0%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Minério de Carvão</span><span class="gen-pct">6%</span><div class="gen-bar"><span style="width:6.0%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Minério de Ferro</span><span class="gen-pct">4%</span><div class="gen-bar"><span style="width:4.0%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Minério de Ouro</span><span class="gen-pct">2%</span><div class="gen-bar"><span style="width:2.0%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Cascalho</span><span class="gen-pct">1%</span><div class="gen-bar"><span style="width:1.0%"></span></div></div>
+</div>
+<p class="gen-foot"><strong>Tesouros:</strong> Diamante, Esmeralda ou Fragmento de Netherita — chance de <strong>0,1%</strong> por bloco gerado.</p>
+</div>
+<div class="gen-panel gen-panel-nether" role="tabpanel">
+<div class="gen-head">
+<div>
+<p class="gen-title">Gerador do Nether</p>
+<p class="gen-meta">Nível 350 · Compra 10.000 · Basalto · Biomas do Nether</p>
+</div>
+<span class="gen-pill">Tesouro 0,01%</span>
+</div>
+<div class="gen-blocks">
+<div class="gen-block"><span class="gen-name">Basalto</span><span class="gen-pct">38%</span><div class="gen-bar"><span style="width:38.0%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Netherrack</span><span class="gen-pct">15%</span><div class="gen-bar"><span style="width:15.0%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Areia das Almas</span><span class="gen-pct">10%</span><div class="gen-bar"><span style="width:10.0%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Pedra Luminosa</span><span class="gen-pct">10%</span><div class="gen-bar"><span style="width:10.0%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Bloco de Magma</span><span class="gen-pct">5%</span><div class="gen-bar"><span style="width:5.0%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Solo das Almas</span><span class="gen-pct">5%</span><div class="gen-bar"><span style="width:5.0%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Minério de Quartzo do Nether</span><span class="gen-pct">5%</span><div class="gen-bar"><span style="width:5.0%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Nylium Distorcido</span><span class="gen-pct">5%</span><div class="gen-bar"><span style="width:5.0%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Nylium Carmesim</span><span class="gen-pct">5%</span><div class="gen-bar"><span style="width:5.0%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Detritos Antigos</span><span class="gen-pct">1%</span><div class="gen-bar"><span style="width:1.0%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Minério de Ouro do Nether</span><span class="gen-pct">1%</span><div class="gen-bar"><span style="width:1.0%"></span></div></div>
+</div>
+<p class="gen-foot"><strong>Tesouros:</strong> Estrela do Nether, Concha de Shulker, Totem da Imortalidade ou Disco de Música (Pigstep) — chance de <strong>0,01%</strong> por bloco gerado.</p>
+</div>
+<div class="gen-panel gen-panel-end" role="tabpanel">
+<div class="gen-head">
+<div>
+<p class="gen-title">Gerador The End</p>
+<p class="gen-meta">Nível 500 · Compra 20.000 · Pedregulho · Biomas do The End</p>
+</div>
+<span class="gen-pill">Tesouro 0,01%</span>
+</div>
+<div class="gen-blocks">
+<div class="gen-block"><span class="gen-name">Pedregulho</span><span class="gen-pct">43,3%</span><div class="gen-bar"><span style="width:43.3%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Pedra do End</span><span class="gen-pct">28,8%</span><div class="gen-bar"><span style="width:28.8%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Bloco de Purpur</span><span class="gen-pct">19,2%</span><div class="gen-bar"><span style="width:19.2%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Obsidiana Chorosa</span><span class="gen-pct">4,8%</span><div class="gen-bar"><span style="width:4.8%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Pedra Negra</span><span class="gen-pct">1,9%</span><div class="gen-bar"><span style="width:1.9%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Pedra Negra Dourada</span><span class="gen-pct">1,9%</span><div class="gen-bar"><span style="width:1.9%"></span></div></div>
+</div>
+<p class="gen-foot"><strong>Tesouros:</strong> Elytra, Farol ou Cabeça de Dragão — chance de <strong>0,01%</strong> por bloco gerado.</p>
+</div>
+<div class="gen-panel gen-panel-concreto" role="tabpanel">
+<div class="gen-head">
+<div>
+<p class="gen-title">Gerador de Concreto</p>
+<p class="gen-meta">Nível 1.300 · Compra 50.000 · Pedregulho · Todos os biomas</p>
+</div>
+<span class="gen-pill">Sem tesouros</span>
+</div>
+<div class="gen-blocks">
+<div class="gen-block"><span class="gen-name">Concretos (16 cores)</span><span class="gen-pct">6,2% cada</span><div class="gen-bar"><span style="width:6.2%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Cascalho</span><span class="gen-pct">1,2%</span><div class="gen-bar"><span style="width:1.2%"></span></div></div>
+</div>
+<p class="gen-foot"><strong>Tesouros:</strong> nenhum.</p>
+</div>
+<div class="gen-panel gen-panel-natureza" role="tabpanel">
+<div class="gen-head">
+<div>
+<p class="gen-title">Gerador da Natureza Ancestral</p>
+<p class="gen-meta">Nível 1.000 · Compra 75.000 · Basalto · Biomas do Nether</p>
+</div>
+<span class="gen-pill">Tesouro 0,01%</span>
+</div>
+<div class="gen-blocks">
+<div class="gen-block"><span class="gen-name">Netherrack</span><span class="gen-pct">22,9%</span><div class="gen-bar"><span style="width:22.9%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Pedregulho Musgoso</span><span class="gen-pct">18,3%</span><div class="gen-bar"><span style="width:18.3%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Terra Enraizada</span><span class="gen-pct">13,8%</span><div class="gen-bar"><span style="width:13.8%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Argila</span><span class="gen-pct">9,2%</span><div class="gen-bar"><span style="width:9.2%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Minério de Carvão</span><span class="gen-pct">9,2%</span><div class="gen-bar"><span style="width:9.2%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Minério de Ferro</span><span class="gen-pct">7,3%</span><div class="gen-bar"><span style="width:7.3%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Minério de Lápis-Lazúli</span><span class="gen-pct">4,6%</span><div class="gen-bar"><span style="width:4.6%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Concretos (16 cores)</span><span class="gen-pct">0,9% cada</span><div class="gen-bar"><span style="width:0.9%"></span></div></div>
+</div>
+<p class="gen-foot"><strong>Tesouros:</strong> Minério de Esmeralda ou Flor de Esporos — chance de <strong>0,01%</strong> por bloco gerado.</p>
+</div>
+<div class="gen-panel gen-panel-minerios1" role="tabpanel">
+<div class="gen-head">
+<div>
+<p class="gen-title">Gerador de Minérios lv.1</p>
+<p class="gen-meta">Nível 1.000 · Compra 75.000 · Pedregulho · Todos os biomas</p>
+</div>
+<span class="gen-pill">Tesouro 0,01%</span>
+</div>
+<div class="gen-blocks">
+<div class="gen-block"><span class="gen-name">Pedregulho</span><span class="gen-pct">29,8%</span><div class="gen-bar"><span style="width:29.8%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Pedra</span><span class="gen-pct">19,2%</span><div class="gen-bar"><span style="width:19.2%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Minério de Carvão</span><span class="gen-pct">8,7%</span><div class="gen-bar"><span style="width:8.7%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Minério de Ferro</span><span class="gen-pct">8,7%</span><div class="gen-bar"><span style="width:8.7%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Minério de Ouro</span><span class="gen-pct">8,7%</span><div class="gen-bar"><span style="width:8.7%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Minério de Redstone</span><span class="gen-pct">7,7%</span><div class="gen-bar"><span style="width:7.7%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Cascalho</span><span class="gen-pct">4,8%</span><div class="gen-bar"><span style="width:4.8%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Minério de Lápis-Lazúli</span><span class="gen-pct">4,8%</span><div class="gen-bar"><span style="width:4.8%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Minério de Diamante</span><span class="gen-pct">2,9%</span><div class="gen-bar"><span style="width:2.9%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Minério de Cobre</span><span class="gen-pct">2,9%</span><div class="gen-bar"><span style="width:2.9%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Detritos Antigos</span><span class="gen-pct">1%</span><div class="gen-bar"><span style="width:1.0%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Minério de Esmeralda</span><span class="gen-pct">1%</span><div class="gen-bar"><span style="width:1.0%"></span></div></div>
+</div>
+<p class="gen-foot"><strong>Tesouros:</strong> Fragmento de Netherita — chance de <strong>0,01%</strong> por bloco gerado.</p>
+</div>
+<div class="gen-panel gen-panel-minerios2" role="tabpanel">
+<div class="gen-head">
+<div>
+<p class="gen-title">Gerador de Minérios Lv.2</p>
+<p class="gen-meta">Nível 3.000 · Compra 100.000 · Pedregulho · Todos os biomas</p>
+</div>
+<span class="gen-pill">Tesouro 0,01%</span>
+</div>
+<div class="gen-blocks">
+<div class="gen-block"><span class="gen-name">Pedra</span><span class="gen-pct">43,7%</span><div class="gen-bar"><span style="width:43.7%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Minério de Carvão</span><span class="gen-pct">9,7%</span><div class="gen-bar"><span style="width:9.7%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Minério de Ferro</span><span class="gen-pct">9,7%</span><div class="gen-bar"><span style="width:9.7%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Minério de Ouro</span><span class="gen-pct">9,7%</span><div class="gen-bar"><span style="width:9.7%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Minério de Diamante</span><span class="gen-pct">9,7%</span><div class="gen-bar"><span style="width:9.7%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Minério de Lápis-Lazúli</span><span class="gen-pct">4,9%</span><div class="gen-bar"><span style="width:4.9%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Detritos Antigos</span><span class="gen-pct">4,9%</span><div class="gen-bar"><span style="width:4.9%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Minério de Cobre</span><span class="gen-pct">4,9%</span><div class="gen-bar"><span style="width:4.9%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Minério de Esmeralda</span><span class="gen-pct">2,9%</span><div class="gen-bar"><span style="width:2.9%"></span></div></div>
+</div>
+<p class="gen-foot"><strong>Tesouros:</strong> Barra de Netherita — chance de <strong>0,01%</strong> por bloco gerado.</p>
+</div>
+<div class="gen-panel gen-panel-profundezas" role="tabpanel">
+<div class="gen-head">
+<div>
+<p class="gen-title">Gerador das Profundezas</p>
+<p class="gen-meta">Nível 4.000 · Compra 300.000 + 100.000 para ativar · Pedregulho · Biomas do The End</p>
+</div>
+<span class="gen-pill">Tesouro 0,01%</span>
+</div>
+<div class="gen-blocks">
+<div class="gen-block"><span class="gen-name">Ardósia</span><span class="gen-pct">38,8%</span><div class="gen-bar"><span style="width:38.8%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Tufo</span><span class="gen-pct">14,6%</span><div class="gen-bar"><span style="width:14.6%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Minério de Carvão de Ardósia</span><span class="gen-pct">9,7%</span><div class="gen-bar"><span style="width:9.7%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Minério de Ferro de Ardósia</span><span class="gen-pct">9,7%</span><div class="gen-bar"><span style="width:9.7%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Minério de Ouro de Ardósia</span><span class="gen-pct">7,8%</span><div class="gen-bar"><span style="width:7.8%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Minério de Redstone de Ardósia</span><span class="gen-pct">4,9%</span><div class="gen-bar"><span style="width:4.9%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Minério de Lápis-Lazúli de Ardósia</span><span class="gen-pct">4,9%</span><div class="gen-bar"><span style="width:4.9%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Minério de Cobre de Ardósia</span><span class="gen-pct">3,9%</span><div class="gen-bar"><span style="width:3.9%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Minério de Diamante de Ardósia</span><span class="gen-pct">2,9%</span><div class="gen-bar"><span style="width:2.9%"></span></div></div>
+<div class="gen-block"><span class="gen-name">Minério de Esmeralda de Ardósia</span><span class="gen-pct">2,9%</span><div class="gen-bar"><span style="width:2.9%"></span></div></div>
+</div>
+<p class="gen-foot"><strong>Tesouros:</strong> Detritos Antigos ou Fragmento de Eco — chance de <strong>0,01%</strong> por bloco gerado.</p>
+</div>
+</div>
+</div>
 
 > Os tesouros só têm chance de cair **no momento em que o bloco é gerado**, não quando ele é quebrado, e caem no máximo **1 item** por vez.
 
