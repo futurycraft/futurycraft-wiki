@@ -57,7 +57,7 @@ O título de **Matador de Dragões** é dado ao jogador que causar **mais dano**
 
 - Recebe o prefixo `[Dragon Slayer]` no chat.
 - O Matador atual é homenageado com uma **estátua no The End**, feita com armadura de diamante e exibindo seu nome.
-- O plugin também mantém um **ranking de abates** de dragões por jogador.
+- O servidor possui um **ranking de abates de dragão**, que pode ser consultado em `/tops`.
 
 ## Comandos
 
