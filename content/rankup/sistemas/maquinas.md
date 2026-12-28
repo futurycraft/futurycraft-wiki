@@ -95,6 +95,6 @@ Os upgrades são comprados com **Money** no menu da própria máquina.
 
 - **Combustível de graça:** os [Bosses](/rankup/sistemas/bosses) dropam combustíveis de 100 L, 250 L e 600 L, e as [Dungeons](/rankup/sistemas/dungeons) também dão combustíveis. A loja `/combustiveis` cobre emergências com Gasolina.
 - **Limites:** use `/limitemaquinas` para ver seu limite; os Limites também são usados para comprar spawners em [Spawners](/rankup/sistemas/spawners).
-- **Fragmentos:** as máquinas são o principal destino dos Fragmentos; veja como obtê-los em [Recompensas](/rankup/recompensas) e [Economia](/rankup/economia).
+- **Fragmentos:** as máquinas usam Fragmentos e Limites; veja as fontes de Fragmentos em [Recompensas](/rankup/recompensas#fragmentos).
 
 Veja [Sistemas](/rankup/sistemas) para os demais sistemas do modo.

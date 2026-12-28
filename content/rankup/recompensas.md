@@ -1,6 +1,6 @@
 ---
 title: Recompensas
-description: Recompensas por rank, caixas, prestígio, bônus VIP, fragmentos de mobs e kits do RankUP.
+description: Recompensas por rank, caixas, prestígio, bônus VIP e kits do RankUP.
 category: RankUP
 icon: 🎁
 order: 7
@@ -10,7 +10,7 @@ updatedAt: 2026-12-28
 
 ## Recompensas do RankUP
 
-As recompensas acompanham a progressão de [Ranks](/rankup/ranks): ao subir para determinados ranks, você recebe **Chaves**, **Spawners**, **classes** e outras vantagens. Além disso, há as [Caixas](/rankup/caixas), o **Prestígio** depois do Hyperion, os bônus de VIP/rank e os **Fragmentos** dropados por mobs.
+As recompensas acompanham a progressão de [Ranks](/rankup/ranks): ao subir para determinados ranks, você recebe **Chaves**, **Spawners**, **classes** e outras vantagens. Além disso, há as [Caixas](/rankup/caixas), o **Prestígio** depois do Hyperion e os bônus de VIP/rank.
 
 ## Recompensas por rank
 
@@ -109,27 +109,11 @@ Os bônus variam conforme o sistema:
 | [Farms](/rankup/sistemas/farms) | — | — | Bônus de Membro: +10% |
 | [Rankup](/rankup/ranks) | — | +10% de bônus | Auto-rankup disponível para VIPs · Desconto VIP: 0% |
 
-## Fragmentos de mobs
+## Fragmentos
 
-Os **Fragmentos** usados para subir de rank também podem ser obtidos matando mobs. A chance e a quantidade variam por mob:
+Os **Fragmentos** são ganhos em [Máquinas](/rankup/sistemas/maquinas), na [Caixa Mítica](/rankup/caixas) ou na **Mina PvP** ([Mina Galáctica](/rankup/minas)). Eles são usados para subir de rank e comprar máquinas.
 
-| Mob | Chance de drop | Quantidade de Fragmentos |
-| --- | --- | --- |
-| 🐔 Galinha | 5% | 1 |
-| 🐖 Porco | 10% | 2 |
-| 🐄 Vaca | 15% | 3 |
-| 🐑 Ovelha | 20% | 4 |
-| 💀 Esqueleto | 25% | 5 |
-| 🕷️ Aranha | 30% | 6 |
-| 🧙 Bruxa | 35% | 7 |
-| 🧟 Zumbi | 40% | 8 |
-| 💥 Creeper | 45% | 9 |
-| 🔥 Cubo de Magma | 50% | 10 |
-| 👹 Blaze | 50% | 10 |
-
-- Blocos (pedra) estão com chance **0%** de drop de Fragmentos.
 - O item de Fragmentos pode ser ativado com **botão direito**; **Shift + botão direito** compacta todos os Fragmentos do inventário em 1.
-- Ao matar mobs empilhados segurando **Shift**, o drop considera apenas **1 mob**.
 
 ## Kits e grupos
 

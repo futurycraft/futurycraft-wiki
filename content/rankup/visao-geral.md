@@ -84,7 +84,7 @@ Os valores são o somatório dos custos de cada rank. Consulte a distribuição 
 | [Caixas](/rankup/caixas) | As 6 caixas, chaves e recompensas. |
 | [Economia](/rankup/economia) | Moedas, banco, bolsa, leilão, armazém, lojas e eventos. |
 | [Sistemas](/rankup/sistemas) | Visão geral dos seis sistemas do modo. |
-| [Recompensas](/rankup/recompensas) | Recompensas por rank, caixas, prestígio e fragmentos de mobs. |
+| [Recompensas](/rankup/recompensas) | Recompensas por rank, caixas, prestígio, bônus VIP e kits. |
 | [Comandos](/rankup/comandos) | Comandos do RankUP por categoria. |
 | [FAQ](/rankup/faq) | Perguntas frequentes. |
 

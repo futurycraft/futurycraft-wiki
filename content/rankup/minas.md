@@ -40,7 +40,7 @@ Atalhos: `/minavip` (Mina VIP) e `/minarecheada` (Mina Recheada).
 | ✦ Mina Estelar | Capitão → Lorde |
 | ☽ Mina Lunar | Mestre → Nebuloso |
 | ★ Mina VIP | Apenas VIPs |
-| ✹ Mina Galáctica | Zona de risco (sem faixa explícita no menu) |
+| ✹ Mina Galáctica | Mina PvP — zona de risco (sem faixa explícita no menu) |
 | ◆ Mina Recheada | Atalho `/minarecheada` |
 
 > **Mina Orbital:** aparece no menu de minas como uma opção de madeira de carvalho para `Noob → Novato X`, mas não está ativa no servidor no momento. As minas ativas são as seis listadas acima.
@@ -74,9 +74,9 @@ O bloco raro de cada mina (bloco de carvão, de redstone, de lápis, de diamante
 | +300 Blocos | 1% | 2% | 2,5% | 8% |
 | +500 Blocos | 0,5% | 1% | 1,5% | 5% |
 
-### Mina Galáctica
+### Mina Galáctica (Mina PvP)
 
-Os Lucky Blocks da Galáctica também podem dar Fragmentos e Limites:
+A Galáctica é a **Mina PvP** do modo. Os Lucky Blocks da Galáctica também podem dar Fragmentos e Limites:
 
 | Resultado | Chance |
 | --- | --- |

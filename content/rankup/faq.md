@@ -32,7 +32,7 @@ Use `/mina` (aliases `/minas`, `/minerar`, `/mine`) para abrir a lista de minas.
 
 ### Qual a diferença entre Blocos e Fragmentos?
 
-**Blocos** são ganhos minerando nas minas e usados para subir de rank e evoluir a picareta. **Fragmentos** vêm de mobs, ranks e caixas e são usados na subida de rank e na compra de [Máquinas](/rankup/sistemas/maquinas).
+**Blocos** são ganhos minerando nas minas e usados para subir de rank e evoluir a picareta. **Fragmentos** são ganhos em [Máquinas](/rankup/sistemas/maquinas), na Caixa Mítica ou na **Mina PvP** ([Mina Galáctica](/rankup/minas)) e são usados na subida de rank e na compra de [Máquinas](/rankup/sistemas/maquinas).
 
 ### Como ganho dinheiro?
 
@@ -54,9 +54,9 @@ Sim. `/limite` mostra o limite de spawners; `/limitemaquinas` mostra o limite de
 
 Depois de alcançar o **Hyperion** (rank 257), você pode usar `/prestigio` (alias `/prestige`). Cada prestígio custa **R$ 20 bilhões** + 5% por nível, é ilimitado e concede **1 diamante** (o nível 1 concede 2). A tag de prestígio aparece no chat. Veja [Recompensas](/rankup/recompensas#prestigio).
 
-### O que é a Mina Galáctica?
+### O que é a Mina Galáctica (Mina PvP)?
 
-É a mina de esmeralda com **PVP ativo**, sem Fly e com classes desativadas. O teleporte tem atraso de 5 segundos e os Lucky Blocks podem dar Fragmentos, Blocos e +1 Limite. Veja [Minas](/rankup/minas).
+É a mina de esmeralda conhecida como **Mina PvP**, com **PVP ativo**, sem Fly e com classes desativadas. O teleporte tem atraso de 5 segundos e os Lucky Blocks podem dar Fragmentos, Blocos e +1 Limite. Veja [Minas](/rankup/minas).
 
 ### O que é a Recheada?
 

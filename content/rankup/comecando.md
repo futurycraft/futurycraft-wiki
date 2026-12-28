@@ -49,7 +49,7 @@ Jogadores **VIP** podem usar o **auto-rankup**: com a opção ativada, a subida 
 
 - **Money:** minerando nas minas, vendendo drops de [Spawners](/rankup/sistemas/spawners), [Máquinas](/rankup/sistemas/maquinas) e [Farms](/rankup/sistemas/farms), além de eventos e recompensas.
 - **Blocos:** minerando nas [Minas](/rankup/minas) — todo bloco quebrado rende Blocos e Money.
-- **Fragmentos:** matando mobs (com chance de drop), subindo de rank e abrindo [Caixas](/rankup/caixas). Veja a tabela de fragmentos de mobs em [Recompensas](/rankup/recompensas#fragmentos-de-mobs).
+- **Fragmentos:** ganhos em [Máquinas](/rankup/sistemas/maquinas), na [Caixa Mítica](/rankup/caixas) ou na **Mina PvP** ([Mina Galáctica](/rankup/minas)).
 
 ## Primeiros sistemas
 

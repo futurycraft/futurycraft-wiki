@@ -19,7 +19,7 @@ A economia do RankUP é formada por várias moedas e recursos especializados. Ca
 | **Money (R$)** | Moeda principal: subida de rank, lojas, upgrades, spawners, máquinas, leilão, banco. | [Minas](/rankup/minas), [Spawners](/rankup/sistemas/spawners), [Máquinas](/rankup/sistemas/maquinas), [Farms](/rankup/sistemas/farms), [Pesca](/rankup/sistemas/pesca), eventos e [tempo online](#tempo-online-e-missoes). |
 | **Cash** | Moeda secundária usada em lojas e no encantamento Fortuna das farms. | Loja `/shopcash`, eventos, recompensas e caixas (conforme o prêmio). |
 | **Blocos** | Subida de rank, evolução da picareta, encantamentos e classes das minas. | [Minas](/rankup/minas), [Caixas](/rankup/caixas) e Lucky Blocks. |
-| **Fragmentos** | Subida de rank e compra de [Máquinas](/rankup/sistemas/maquinas). | Mobs (drop), recompensas de rank e [Caixas](/rankup/caixas). |
+| **Fragmentos** | Subida de rank e compra de [Máquinas](/rankup/sistemas/maquinas). | [Máquinas](/rankup/sistemas/maquinas), [Caixa Mítica](/rankup/caixas) e Mina PvP ([Mina Galáctica](/rankup/minas)). |
 | **Corais ✿** | Evoluir varas e encantamentos da [Pesca](/rankup/sistemas/pesca). | Pesca e recompensas. |
 | **Tokens de Farm** | Comprar sementes e evoluir o Machado de farm. | Colheita nas [Farms](/rankup/sistemas/farms). |
 | **Limites ✧** | Comprar [Spawners](/rankup/sistemas/spawners) e [Máquinas](/rankup/sistemas/maquinas). | [Pesca](/rankup/sistemas/pesca), [Caixas](/rankup/caixas), recompensas de rank, tempo online e eventos. |
