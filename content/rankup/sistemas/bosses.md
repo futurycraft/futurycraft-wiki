@@ -21,7 +21,7 @@ Os bosses são a principal forma de conseguir **máquinas**, **combustível** e 
 
 1. **Consiga o ovo.** Os ovos de bosses saem na **Caixa Mítica** (veja [Caixas do RankUP](/rankup/caixas)). O menu de dungeons também lista a Caixa Mítica, a **pesca** e a **mineração na mina PvP** como formas de conseguir bosses.
 2. **Loja do boss:** o Boss Creeper também pode ser comprado por **1.000 Money** na loja do `/boss`, liberado para **Membros**.
-3. **Coloque no terreno.** Os bosses só podem ser colocados em **plots/terrenos**. A configuração permite **apenas um tipo de boss por terreno/plot** (`plot-boss-limit`) e verifica proximidade em um raio de **5 blocos**.
+3. **Coloque no terreno.** Os bosses só podem ser colocados em **plots/terrenos**. É permitido **apenas um tipo de boss por terreno/plot**, com verificação de proximidade em um raio de **5 blocos**.
 4. **Empilhe.** Vários bosses iguais podem ficar no mesmo lugar — o stack aparece no nome do boss (ex.: `BOSS CREEPER x10`). O `kill-maximum` é **1.000** e o delay entre acertos é de **500 ms**.
 5. **Enfrente com a matadora.** O dano normal não funciona: os bosses exigem uma **Matadora de Bosses** (`sword-hit: true`) e ficam sem IA, parados no lugar.
 6. **Derrote e colete.** As recompensas ficam **armazenadas** em `/boss` → **Recompensas**. Cada coleta retira até **1.000 recompensas por vez** (`limit.max: 1000`); **clique esquerdo** recebe e **clique direito** deleta (`right-delete-reward: true`).
@@ -142,7 +142,7 @@ Cada boss derrota **1 recompensa por kill** (`reward-amount: 1`). As recompensas
 | 1x Combustível 250 L* | 9% |
 | 3x Combustível 600 L | 6% |
 
-> \* A entrada `combustivel600litros1` da configuração entrega **1x Combustível 250 L** (`combustivel02`). Apenas `combustivel600litros3` entrega **3x Combustível 600 L** (`combustivel03`).
+> \* A recompensa de **1x** entrega **1x Combustível 250 L**. A recompensa de **3x** entrega **3x Combustível 600 L**.
 
 ## Matadora de Bosses
 
@@ -180,8 +180,8 @@ No menu de evolução da matadora:
 
 Além das matadoras numeradas, existem versões especiais:
 
-- **Matadora de Bosses [HIT-KILL]** (`matadorabosshitkill`): dano **HIT-KILL** (mata o boss com um acerto) e pode ser evoluída.
-- **Matadora de Bosses [HIT-KILL] Double Kill** (`matadorabossdoublekill`): também tem dano **HIT-KILL**, mas **não evolui** (exibida como Lv.09).
+- **Matadora de Bosses [HIT-KILL]**: dano **HIT-KILL** (mata o boss com um acerto) e pode ser evoluída.
+- **Matadora de Bosses [HIT-KILL] Double Kill**: também tem dano **HIT-KILL**, mas **não evolui** (exibida como Lv.09).
 
 ## Amuletos
 

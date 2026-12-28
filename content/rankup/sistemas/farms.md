@@ -68,7 +68,7 @@ Ao quebrar uma plantação crescida com o Machado de farm, você recebe **Tokens
 
 - Cenoura, batata e fungo **replantam automaticamente** usando a planta do seu inventário.
 - Cana-de-Açúcar cresce sobre **Areia**; Fungo do Nether cresce sobre **Areia das Almas**.
-- O **Nível máximo** é o limite de evolução configurado para cada plantação.
+- O **Nível máximo** é o limite de evolução de cada plantação.
 
 ### Recompensas por colheita
 
@@ -81,7 +81,7 @@ As chaves são entregues pelo [Correio](/rankup/economia#correio) (categoria *Re
 
 ## Encantamentos do Machado
 
-Os encantamentos são evoluídos no menu `/farm` e custam **Tokens de Farm**, exceto **Fortuna**, que custa **Cash** (PlayerPoints).
+Os encantamentos são evoluídos no menu `/farm` e custam **Tokens de Farm**, exceto **Fortuna**, que custa **Cash**.
 
 | Encantamento | Efeito | Nível máximo | Custo |
 | --- | --- | --- | --- |
@@ -114,13 +114,13 @@ As skins são aplicadas no menu `/farm` e concedem bônus conforme o material:
 
 ## Bônus de Membro
 
-Membros têm **+10% de bônus** nas plantações (`yplantacoes.bonus.membro`), aplicado tanto ao bônus quanto aos Tokens ganhos.
+Membros têm **+10% de bônus** nas plantações, aplicado tanto ao bônus quanto aos Tokens ganhos.
 
 ## Espada de Farm (`/sword`)
 
 > **Comando:** `/sword` (aliases `/swords`, `/espada`, `/espadas`, `/espadafarm`, `/espadasfarm`).
 
-O sistema de **Espadas de Farm** tem espadas de **Lv.00 a Lv.70**, com **Looting/Pilhagem de 0 a 70**, inquebráveis e que **não atacam jogadores**. A espada usa a tag NBT `yEspadasFarm-Sword`, reconhecida pelos [Spawners](/rankup/sistemas/spawners).
+O sistema de **Espadas de Farm** tem espadas de **Lv.00 a Lv.70**, com **Looting/Pilhagem de 0 a 70**, inquebráveis e que **não atacam jogadores**. A Espada de Farm é reconhecida pelos [Spawners](/rankup/sistemas/spawners).
 
 No menu `/sword` ficam disponíveis os encantamentos e melhorias da espada, incluindo **Sortudo**, **Sharpness**, **Divine**, **Kill-Stack** e **Reco Duplo**.
 

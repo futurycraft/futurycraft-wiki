@@ -14,7 +14,7 @@ As recompensas acompanham a progressão de [Ranks](/rankup/ranks): ao subir para
 
 ## Recompensas por rank
 
-As recompensas abaixo são executadas automaticamente ao alcançar o rank indicado (`rankup.command`).
+As recompensas abaixo são dadas automaticamente ao alcançar o rank indicado.
 
 | Rank (posição) | Chaves | Outros |
 | --- | --- | --- |
@@ -59,9 +59,9 @@ As recompensas abaixo são executadas automaticamente ao alcançar o rank indica
 | Hyperion (257) | 3× 2.304 Chaves Eco | 100 Spawners de Bruxa · classes Arquiteto e OmegaCore · grupo `hyperion` |
 
 > **Observações:**
-> - As Chaves Eco, Míticas e Cósmicas vão direto para a conta de caixas (`crates give direto`).
-> - A cada troca de faixa, o grupo de rank correspondente é adicionado ao jogador (`parent add`), liberando permissões e bônus.
-> - Algumas permissões de classe concedidas nesses ranks (Analista, Operador, Sintetizador, Mecatrônico, Cibernético, Energista, Nucleador, Sintético, Programador, Tecnomante, Reator, Hiperônico, Sinteminer e Arquiteto) não possuem definição em `yMinas/classes.yml`; as classes evoluíveis no menu de minas são as seis listadas em [Minas](/rankup/minas#classes).
+> - As Chaves Eco, Míticas e Cósmicas vão direto para a conta de caixas.
+> - A cada troca de faixa, o grupo de rank correspondente é atualizado automaticamente, liberando permissões e bônus.
+> - Algumas classes anunciadas nesses ranks (Analista, Operador, Sintetizador, Mecatrônico, Cibernético, Energista, Nucleador, Sintético, Programador, Tecnomante, Reator, Hiperônico, Sinteminer e Arquiteto) não estão disponíveis no menu de classes; as classes evoluíveis são as seis listadas em [Minas](/rankup/minas#classes).
 
 ## Caixas
 
@@ -91,11 +91,11 @@ A lista completa de prêmios e chances está em [Caixas](/rankup/caixas).
 Depois de alcançar o **Hyperion** (rank 257), você pode usar `/prestigio` (alias `/prestige`).
 
 - **Requisito:** estar no rank **257 (Hyperion)**.
-- **Limite:** ilimitado (`max: -1`).
-- **Custo:** **R$ 20.000.000.000** (20 bilhões) + **5% por nível**, com progressão linear (`pow: false`).
+- **Limite:** ilimitado.
+- **Custo:** **R$ 20.000.000.000** (20 bilhões) + **5% por nível**, com progressão linear.
 - **Recompensa:** **1 diamante por nível**; o nível 1 concede **2 diamantes** pela recompensa específica do primeiro prestígio.
-- **Tag:** exibe o prestígio atual em vermelho, no formato `[{current}]`; sem prestígio, a tag é `Nenhum prestígio`.
-- **Anúncio:** o servidor anuncia `{player} upou seu prestigio para {current}`.
+- **Tag:** exibe o prestígio atual em vermelho; sem prestígio, a tag é `Nenhum prestígio`.
+- **Anúncio:** o servidor anuncia quando um jogador sobe de prestígio.
 - Existe também o item **Prestígio** (`+1 nível de prestígio`), ativado com botão direito.
 
 ## Bônus VIP e de rank
@@ -107,7 +107,7 @@ Os bônus variam conforme o sistema:
 | [Minas](/rankup/minas) | Membro 0% até Hyperion 7,5% (Drops e Blocos) | Ferro +10% · Ouro +20% · Diamante +30% · Esmeralda +40% · Supremo +50% | Boosters de +30% (3h, 12h ou 24h) |
 | [Spawners](/rankup/sistemas/spawners) | 0,2% a 7% na venda de drops | Ferro 2,6% · Ouro 2,7% · Diamante 2,8% · Esmeralda 2,9% · Supremo 3% | Booster de +30% (3h, 12h ou 24h) |
 | [Farms](/rankup/sistemas/farms) | — | — | Bônus de Membro: +10% |
-| [Rankup](/rankup/ranks) | — | Permissão `yrankup.vip`: bônus de +10% | Desconto VIP configurado em 0% |
+| [Rankup](/rankup/ranks) | — | +10% de bônus | Auto-rankup disponível para VIPs · Desconto VIP: 0% |
 
 ## Fragmentos de mobs
 
@@ -129,12 +129,12 @@ Os **Fragmentos** usados para subir de rank também podem ser obtidos matando mo
 
 - Blocos (pedra) estão com chance **0%** de drop de Fragmentos.
 - O item de Fragmentos pode ser ativado com **botão direito**; **Shift + botão direito** compacta todos os Fragmentos do inventário em 1.
-- Ao matar mobs empilhados segurando **Shift**, o drop considera apenas **1 mob** (`shift-unit: true`).
+- Ao matar mobs empilhados segurando **Shift**, o drop considera apenas **1 mob**.
 
 ## Kits e grupos
 
 - `/kit` (alias `/kits`) abre o menu de kits; `/kit kitinicial` resgata o kit inicial.
-- O kit inicial é configurado no **PlayerKits2** para ser entregue no primeiro acesso ao servidor.
-- Os grupos de rank (LuckPerms) são atualizados automaticamente nas transições de faixa e alimentam permissões, bônus de minas/spawners e lojas.
+- O kit inicial é entregue no primeiro acesso ao servidor.
+- Os grupos de rank são atualizados automaticamente nas transições de faixa e alimentam permissões, bônus de minas/spawners e lojas.
 
 Veja também [Caixas](/rankup/caixas), [Ranks](/rankup/ranks) e [Comandos](/rankup/comandos).

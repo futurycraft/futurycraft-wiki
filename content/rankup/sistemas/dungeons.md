@@ -1,6 +1,6 @@
 ---
 title: Dungeons
-description: A Dungeon do RankUP (yBossArena): os 5 chefões, horários, minions, recompensas e o Mercado Galáctico.
+description: A Dungeon do RankUP: os 5 chefões, horários, minions, recompensas e o Mercado Galáctico.
 category: RankUP
 icon: 🗡️
 order: 6
@@ -10,7 +10,7 @@ updatedAt: 2026-12-28
 
 ## Dungeons
 
-A **Dungeon** do RankUP é uma arena de combate no mundo `Dungeon`, controlada pelo sistema **yBossArena**. Nela aparecem **5 chefões** em horários definidos, cada um com vida, ataque, minions e uma tabela própria de recompensas.
+A **Dungeon** do RankUP é uma arena de combate no mundo `Dungeon`. Nela aparecem **5 chefões** em horários definidos, cada um com vida, ataque, minions e uma tabela própria de recompensas.
 
 As recompensas incluem **combustíveis** (100 L, 250 L e 600 L), **Chaves Míticas** e **Fragmentos de Spawner**. Os Fragmentos de Spawner podem ser trocados por **spawners exclusivos** no **Mercado Galáctico**.
 
@@ -22,7 +22,7 @@ As recompensas incluem **combustíveis** (100 L, 250 L e 600 L), **Chaves Mític
 ## Como funciona
 
 - Os chefões são **anunciados e spawnados** nos horários programados; o anúncio mostra a localização no mundo `Dungeon`.
-- Cada boss tem **vida**, **dano**, **chance de ataque**, **quantidade de recompensas por abate** (`rewardAmount`) e **minions** próprios.
+- Cada boss tem **vida**, **dano**, **chance de ataque**, **quantidade de recompensas por abate** e **minions** próprios.
 - Os minions são **3 Zumbis** (`☠ Minion`) com **20 HP** e **5 de dano**, com chance e intervalo de spawn definidos por boss.
 - Ao derrotar um boss, as recompensas caem no chão para coleta.
 - Os **Fragmentos de Spawner** obtidos na Dungeon são trocados com o villager em `/mercadogalactico`.
@@ -39,23 +39,23 @@ Horários conforme o menu `/dungeonmenu`:
 | **Boss 3** | 01h · 09h · 17h |
 | **Boss 4** | 02h · 11h · 20h |
 | **Boss 5** | 05h · 17h |
-| **Boss 6** | 17h (listado no menu; sem boss correspondente na configuração atual) |
+| **Boss 6** | 17h (listado no menu; sem boss correspondente no momento) |
 
 ## Os 5 chefões da arena
 
 | Boss | Vida | Dano / chance de ataque | Recompensas por abate | Minions (3 Zumbis: 20 HP, 5 de dano) |
 | --- | --- | --- | --- | --- |
-| **Esqueleto Imperador** | 7.500 | 2 / 5% | 3 (`rewardAmount: 3`) | 30% a cada 10s |
-| **Bruxa Arcana** | 40.000 | 10 / 2% | 3 (`rewardAmount: 3`) | 15% a cada 30s |
-| **Aranha Mecânica** | 60.000 | 12 / 5% | 1 (`rewardAmount: 1`) | 20% a cada 30s |
-| **Creeper Radioativo** | 100.000 | 12 / 7% | 4 (`rewardAmount: 4`) | 25% a cada 30s |
-| **Blaze Apocalíptico** | 250.000 | 150 / 1% | 1 (`rewardAmount: 1`) | 30% a cada 30s |
+| **Esqueleto Imperador** | 7.500 | 2 / 5% | 3 | 30% a cada 10s |
+| **Bruxa Arcana** | 40.000 | 10 / 2% | 3 | 15% a cada 30s |
+| **Aranha Mecânica** | 60.000 | 12 / 5% | 1 | 20% a cada 30s |
+| **Creeper Radioativo** | 100.000 | 12 / 7% | 4 | 25% a cada 30s |
+| **Blaze Apocalíptico** | 250.000 | 150 / 1% | 1 | 30% a cada 30s |
 
 O **Blaze Apocalíptico** também aplica fogo (50% de chance) e knockback. A **Bruxa Arcana** aplica knockback e fogo.
 
 ## Recompensas por boss
 
-As chances são as configuradas por recompensa. `Fragmento de Spawner` é o item trocado no Mercado Galáctico; `Combustível` abastece as [Máquinas](/rankup/sistemas/maquinas).
+As chances abaixo são as de cada recompensa. `Fragmento de Spawner` é o item trocado no Mercado Galáctico; `Combustível` abastece as [Máquinas](/rankup/sistemas/maquinas).
 
 ### Boss 1 — Esqueleto Imperador (7.500 HP)
 
@@ -72,7 +72,7 @@ As chances são as configuradas por recompensa. `Fragmento de Spawner` é o item
 | 3x Fragmento de Spawner | 25% |
 | 1x Combustível 600 L | 0,1% |
 
-> A lista original do Boss 1 também contém as entradas `frag2` (50%) e `frag1` (100%), IDs sem recompensa definida em `rewards.yml`; por isso elas não aparecem na tabela.
+> Algumas entradas da lista de recompensas do Boss 1 não possuem item definido e por isso não aparecem na tabela.
 
 ### Boss 2 — Bruxa Arcana (40.000 HP)
 

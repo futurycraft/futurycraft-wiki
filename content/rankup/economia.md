@@ -33,7 +33,7 @@ Comandos de consulta: `/money`, `/cash`, `/blocos`, `/fragmentos`, `/corais`, `/
 > **Comando:** `/banco` (alias `/bank`).
 
 - **Selic:** rendimento de **1,25%** creditado às **00h e 12h**.
-- **Saques e cheques:** limite de **10 saques** e **10 cheques** por dia; o reset está configurado em **3.600 segundos**.
+- **Saques e cheques:** limite de **10 saques** e **10 cheques** por dia, com reset a cada **3.600 segundos**.
 - **Cheque:** valor mínimo de **R$ 2.000.000**. O cheque é um item especial (“Cheque de dinheiro”) que pode ser ativado com botão direito.
 - **Morte:** ao morrer, o jogador perde **10% do Money em mãos** (conforme o grupo Membro); o dinheiro do banco **não é afetado**. A perda é desativada em áreas liberadas, como o `spawn` (blacklist `spawn`).
 - O banco tem NPC próprio e o topo `/top banco` no ranking geral.
@@ -51,7 +51,7 @@ Comandos de consulta: `/money`, `/cash`, `/blocos`, `/fragmentos`, `/corais`, `/
 
 > **Comando:** `/leilao` (alias `/auction`).
 
-- **Duração padrão:** 30 minutos; o tempo pode ser configurado entre **900 segundos (15 min)** e **21.600 segundos (6h)**.
+- **Duração padrão:** 30 minutos; o tempo pode variar entre **900 segundos (15 min)** e **21.600 segundos (6h)**.
 - **Taxa:** 10% por venda.
 - **Limites:** até **10 leilões ativos** e **1 anúncio por jogador**.
 - **Lances:** cada lance maior que o anterior acrescenta **+30 segundos** ao leilão.
@@ -67,7 +67,7 @@ O Armazém guarda itens e vende recursos automaticamente. Ele funciona apenas em
 - **Auto-sell** com delay de **30 segundos**.
 - **Vender tudo** com delay de **120 segundos** entre usos.
 - Coleta e venda de plantações; botão **Q** coleta o disponível no inventário.
-- **Auto-break** configurado para cactos (`CACTUS` e ID `81`).
+- **Auto-break** para cactos.
 - Acesso para quem está com `add` ou `trust` no plot.
 - Armazena mesmo com o jogador offline ou AFK.
 
@@ -91,7 +91,7 @@ O Armazém guarda itens e vende recursos automaticamente. Ele funciona apenas em
 O Correio é onde você recebe recompensas, chaves, limites e itens enviados pelo servidor.
 
 - **Limite:** 40 encomendas.
-- **Envio entre jogadores:** desativado (`Encomendas ativar: false`).
+- **Envio entre jogadores:** desativado.
 - **Categoria:** `cat1` — *Recompensas*.
 - Use o menu para recolher as encomendas; o inventário precisa ter espaço.
 
@@ -105,7 +105,7 @@ O Correio é onde você recebe recompensas, chaves, limites e itens enviados pel
 
 ### Multas
 
-> **Comando:** `/multas` (aliases `/multa`, `/ymultas`).
+> **Comando:** `/multas` (alias `/multa`).
 
 Abre o menu de multas. Subcomandos: `pagar`, `historico` e `top`.
 
@@ -116,13 +116,13 @@ Abre o menu de multas. Subcomandos: `pagar`, `historico` e `top`.
 - **Revista:** usa o **Bastão da Revista**, com alcance de **5 blocos**, duração de **5 segundos** e cooldown de **30 segundos**.
 - **Punição:** contrabando detectado é removido e gera multa por item; o policial recebe **20%** do valor da multa.
 - **Procurado:** dura **10 minutos** ao fugir e **15 minutos** ao ser pego; a captura aplica multa de **R$ 25.000** e remove o status de procurado.
-- Policiais não podem portar contrabando (`block-contraband: true`).
+- Policiais não podem portar contrabando.
 
 ## Eventos e recompensas
 
-### Eventos automáticos (`yEventos`)
+### Eventos automáticos
 
-> **Comando:** `/eventos` (aliases `/yeventos`, `/yevents`, `/events`).
+> **Comando:** `/eventos` (alias `/events`).
 
 Horários dos eventos automáticos:
 
@@ -134,14 +134,14 @@ Horários dos eventos automáticos:
 | **Desembaralhe** | `/desembaralhe` (aliases `/desembaralhar`, `/unscramble`) | 00h · 06h · 12h · 18h |
 | **Quiz** | `/quiz` | — |
 
-O menu `/eventos` mostra os eventos automáticos e seus horários. O plugin **MiyukiEvents** também usa `/game` (aliases `/games`, `/evento`, `/events`, `/eventos`) com subcomandos `answer`, `join`, `leave` e `help`.
+O menu `/eventos` mostra os eventos automáticos e seus horários. O comando `/game` (aliases `/games`, `/evento`, `/events`, `/eventos`) abre o menu de eventos do servidor, com subcomandos `answer`, `join`, `leave` e `help`.
 
 ### Tempo online e missões
 
-- `/tempo` — mostra o tempo online e as recompensas disponíveis. As recompensas por tempo incluem boosters, máquinas, chaves, spawners, limites, VIP, Money e bosses. O ranking mostra o **top 7** (`TopLimite: 7`).
-- `/missoes` (aliases `/mission`, `/missions`, `/missao`) — abre o menu de missões, com limite de **1.000** (`limit.max: 1000`). Subcomandos: `ajuda` e `<categoria>`.
+- `/tempo` — mostra o tempo online e as recompensas disponíveis. As recompensas por tempo incluem boosters, máquinas, chaves, spawners, limites, VIP, Money e bosses. O ranking mostra o **top 7**.
+- `/missoes` (aliases `/mission`, `/missions`, `/missao`) — abre o menu de missões, com limite de **1.000** missões. Subcomandos: `ajuda` e `<categoria>`.
 - `/passe` (aliases `/battlepass`, `/bp`, `/passedebatalha`, `/passebatalha`, `/pb`) — abre o **Passe de Batalha**, com missões e recompensas por temporada.
-- `/voto` (aliases `/vote`, `/votos`, `/yvoto`) — abre o menu de votação, com `armazem`, `historico`, `perfil` e `top`.
+- `/voto` (aliases `/vote`, `/votos`) — abre o menu de votação, com `armazem`, `historico`, `perfil` e `top`.
 - `/bolao` (alias `/jackpot`) — abre o Bolão com prêmio acumulado.
 - `/loteria` (alias `/lottery`) — abre a Loteria.
 - `/mito` — abre ou consulta o ranking do Mito (`/mito top`).
@@ -149,24 +149,24 @@ O menu `/eventos` mostra os eventos automáticos e seus horários. O plugin **Mi
 
 ### Airdrop
 
-- `/airdrop` (aliases `/ad`, `/yairdrop`) — abre o menu de Airdrops. A configuração permite **1 airdrop ativo**, expiração em **1.200 segundos**, captura em **30 segundos**, modo cooperativo para **5 jogadores** em um raio de **8 blocos** e mundo `world`. Subcomandos: `list`, `stats`, `missions`, `radar` e `compass`.
+- `/airdrop` (alias `/ad`) — abre o menu de Airdrops. O evento permite **1 airdrop ativo**, com expiração em **1.200 segundos**, captura em **30 segundos**, modo cooperativo para **5 jogadores** em um raio de **8 blocos** e mundo `world`. Subcomandos: `list`, `stats`, `missions`, `radar` e `compass`.
 
 ## Lojas e menus
 
 | Loja / menu | Comando | O que oferece |
 | --- | --- | --- |
-| Loja principal | `/shop` (alias `/loja`) | ShopGUIPlus: Armaduras, Blocos, Decoração, Drops, Corantes, Farm, Comida, Diversos, Minérios e Ferramentas. |
-| Mercado | `/mercado` e `/mercado cash` | yShop: mercado geral e categoria de Cash. |
+| Loja principal | `/shop` (alias `/loja`) | Armaduras, Blocos, Decoração, Drops, Corantes, Farm, Comida, Diversos, Minérios e Ferramentas. |
+| Mercado | `/mercado` e `/mercado cash` | Mercado geral e categoria de Cash. |
 | Loja de Tokens | `/lojatokens` (aliases `/shoptokens`, `/tokensshop`, `/tokenshop`, `/tokensloja`) | Itens por Tokens. |
 | Loja de Cash | `/shopcash` | Itens por Cash. |
-| Loja de VIPs | `/shopvip` | Planos VIPs (DeluxeMenus). |
+| Loja de VIPs | `/shopvip` | Planos VIPs. |
 | Boosters | `/shopboosters` | Boosters. |
 | Tags | `/shoptags` | Tags de chat. |
 | Armaduras | `/shoparmor` | Armaduras. |
 | Loja God | `/lojagod` | Loja God. |
 | Torres de Cactos | `/cactos` (aliases `/cactus`, `/shopcacto`, `/cacto`, `/shopcactos`, `/shopcactus`, `/cactu`) | Torres de Cactos níveis 1 a 5. |
-| Loja de jogador | `/pshop` (alias `/playershop`) | PlayerShopGUIPlus. |
-| ChestShop | `/ychestshop` (aliases `/chestshop`, `/cs`) | Menu do ChestShop. |
+| Loja de jogador | `/pshop` (alias `/playershop`) | Loja de jogador. |
+| Loja em baús | `/chestshop` (alias `/cs`) | Menu de compras em baús. |
 | Loja do site | `/shopsite`, `/comprarsite`, `/virtualshop` | Página oficial de compras e Loja Virtual. |
 | Combustíveis | `/combustiveis` | Gasolina (50 L) para [Máquinas](/rankup/sistemas/maquinas). |
 | Spawners | `/sshop` | [Spawners](/rankup/sistemas/spawners). |

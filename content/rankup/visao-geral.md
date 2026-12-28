@@ -64,7 +64,7 @@ Somando os custos de todos os 257 ranks, a progressão completa exige:
 | Blocos | 4.884.030.200 |
 | Fragmentos | 28.287.300 |
 
-Os valores são o somatório dos custos configurados para cada rank. Consulte a distribuição por rank em [Ranks](/rankup/ranks).
+Os valores são o somatório dos custos de cada rank. Consulte a distribuição por rank em [Ranks](/rankup/ranks).
 
 ## Como a progressão se conecta aos sistemas
 

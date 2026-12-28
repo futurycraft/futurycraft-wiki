@@ -43,7 +43,7 @@ Atalhos: `/minavip` (Mina VIP) e `/minarecheada` (Mina Recheada).
 | ✹ Mina Galáctica | Zona de risco (sem faixa explícita no menu) |
 | ◆ Mina Recheada | Atalho `/minarecheada` |
 
-> **Mina Orbital:** aparece no menu de minas como uma opção de madeira de carvalho para `Noob → Novato X`, mas não possui configuração ativa no servidor no momento. As minas ativas são as seis listadas acima.
+> **Mina Orbital:** aparece no menu de minas como uma opção de madeira de carvalho para `Noob → Novato X`, mas não está ativa no servidor no momento. As minas ativas são as seis listadas acima.
 
 ### Regras e recursos por mina
 
@@ -101,7 +101,7 @@ Dentro das minas você usa a **picareta customizada** do sistema. Ela é **inque
 - A picareta consome **1 ponto de energia por bloco quebrado**.
 - O limite de energia aumenta **+5.000 por nível** da picareta.
 - Alguns encantamentos exigem um **nível mínimo da picareta** para serem evoluídos (veja a tabela abaixo).
-- Use `/luz` para ativar a visão noturna (alias do CMI `/nv`).
+- Use `/luz` para ativar a visão noturna na mina.
 
 Comandos permitidos na mina: `/g`, `/l`, `/mina`, `/minerar`, `/mine`, `/minas`, `/rank`, `/rankup`, `/ranks`, `/luz`, `/tempo`, `/vip`, `/tempovip`, `/fragmentos`, `/blocos`, `/money`, `/cash`, `/tell` e `/r`.
 
@@ -119,14 +119,14 @@ Comandos de saída: `/sair`, `/spawn`, `/exit`, `/p h`, `/p`, `/terreno` e `/ter
 
 As classes concedem bônus percentuais de **Drops** e **Blocos** e podem ser evoluídas em `/mina classes` (ou `/mina evoluir`) usando Money + Blocos. A classe **Operário** é a inicial, gratuita.
 
-| Classe | Bônus (Drops e Blocos) | Efeito | Custo de evolução | Permissão |
-| --- | --- | --- | --- | --- |
-| Operário | 0% | Speed I | Grátis | — |
-| Técnico | +10% | Speed I | R$ 100.000.000 + 50.000.000 Blocos | `yminas.classe.tecnico` |
-| Engenheiro | +20% | Speed I | R$ 250.000.000 + 150.000.000 Blocos | `yminas.classe.engenheiro` |
-| Extrator | +30% | Speed I | R$ 500.000.000 + 300.000.000 Blocos | `yminas.classe.extrator` |
-| Condutor | +40% | Speed I | R$ 1.000.000.000 + 700.000.000 Blocos | `yminas.classe.condutor` |
-| OmegaCore | +50% | Speed II | R$ 100.000.000.000 + 10.000.000.000 Blocos | `yminas.classe.omegacore` |
+| Classe | Bônus (Drops e Blocos) | Efeito | Custo de evolução |
+| --- | --- | --- | --- |
+| Operário | 0% | Speed I | Grátis |
+| Técnico | +10% | Speed I | R$ 100.000.000 + 50.000.000 Blocos |
+| Engenheiro | +20% | Speed I | R$ 250.000.000 + 150.000.000 Blocos |
+| Extrator | +30% | Speed I | R$ 500.000.000 + 300.000.000 Blocos |
+| Condutor | +40% | Speed I | R$ 1.000.000.000 + 700.000.000 Blocos |
+| OmegaCore | +50% | Speed II | R$ 100.000.000.000 + 10.000.000.000 Blocos |
 
 > As classes só funcionam nas minas com **Classes ON** (Asteroide, Estelar, Lunar e VIP). Na Galáctica e na Recheada as classes ficam desativadas.
 
@@ -150,7 +150,6 @@ Os encantamentos são evoluídos no menu `/mina evoluir`, gastando **Blocos**. N
 | Multiplicador | Ganha mais Blocos ao minerar | 0–50.000 | 0 | 75.000 + 105.000 por nível |
 | Eletricidade | Ganha mais energia ao minerar | 0–10.000 | 0 | 55.000 + 75.000 por nível |
 
-> A lista de energia da configuração cita ainda `DestruidorInvertido`, `Linear`, `Esfera` e `X`, mas esses encantamentos não estão definidos em `encantamentos.yml` e não aparecem no menu de evolução.
 
 ## Bônus de rank, VIP e boosters
 

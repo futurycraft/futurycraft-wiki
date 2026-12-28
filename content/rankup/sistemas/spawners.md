@@ -10,7 +10,7 @@ updatedAt: 2026-12-28
 
 ## Spawners do RankUP
 
-Os spawners funcionam em dois plugins: a **loja** onde você compra os geradores (com **Money** + **Limites**) e o sistema de **geradores** que produz os mobs e os drops no seu plot.
+Os spawners funcionam em duas partes: a **loja**, onde você compra os geradores com **Money** + **Limites**, e o sistema de **geradores** que produz os mobs e os drops no seu plot.
 
 ## Como comprar um spawner
 
@@ -23,7 +23,7 @@ Cada spawner exige o **rank** indicado na loja e o pagamento em **Money** + **1 
 - **Botão esquerdo** → escolher a quantia (também é possível digitar no chat).
 - **Multiplicador de compra:** até **3x**.
 
-A loja gasta 1 Limite por spawner comprado (`GastarLimite: true`) e não exige inventário livre para a compra (`VerificarInv: false`).
+A loja gasta 1 Limite por spawner comprado e não exige inventário livre para a compra.
 
 ### Os 15 spawners da loja
 
@@ -47,7 +47,6 @@ Valores em K = mil, M = milhão, B = bilhão e T = trilhão.
 | 👹 Blaze | [Eclipse](/rankup/ranks) | R$ 10T | R$ 6M | 9 |
 | ☠️ Wither | [Endgame](/rankup/ranks) | R$ 15T | R$ 9M | 9 |
 
-Permissões: comprar na loja usa `ysshop.<mob>`; colocar o gerador usa `yspawners.<mob>`; matar os mobs usa `yspawners.kill.<mob>`.
 
 ## Limites e redutor
 
@@ -70,23 +69,23 @@ O item **Máquina do Tempo** reduz em **1 hora** o tempo de liberação dos spaw
 Os spawners são de uso exclusivo nos **plots**. Eles aparecem como um **vidro animado com a cabeça do mob** e um **holograma** com dono, stack e status.
 
 - **Plot e proximidade:** apenas em plots, com verificação em raio de **5 blocos**.
-- **Um stack por tipo:** `just-one: true` — apenas um stack de spawner de cada tipo por vez.
+- **Um stack por tipo:** apenas um stack de spawner de cada tipo por vez.
 - **Amigos:** até **3 amigos** por spawner.
-- **Geração:** o spawner só gera quando o **dono está online** (`generate-online: true`); amigos online não ativam a geração (`generate-friend-online: false`).
+- **Geração:** o spawner só gera quando o **dono está online**; amigos online não ativam a geração.
 - **Mobs:** os mobs não têm IA, não atacam o jogador, não sofrem dano ambiental e Creepers não explodem.
-- **Espada de Farm:** a detecção de espada está ativa e aceita a tag `yEspadasFarm-Sword` — ou seja, uma **Espada de Farm** de `/sword` (veja [Farms](/rankup/sistemas/farms)).
-- **Matar com Shift:** `shift-unit: true` — ao matar segurando Shift, apenas 1 mob do stack é abatido por vez.
+- **Espada de Farm:** para abater os mobs é necessário usar uma **Espada de Farm** de `/sword` (veja [Farms](/rankup/sistemas/farms)).
+- **Matar com Shift:** ao matar segurando Shift, apenas 1 mob do stack é abatido por vez.
 - **Armazém de drops:** os drops podem ficar armazenados no spawner. No menu:
   - **Botão esquerdo** → vende os drops por **Money**.
   - **Botão direito** → recolhe os drops no inventário.
   - O sistema também suporta **auto-sell**.
 - **Compactação:** a compactação de spawners no inventário está ativa (**Shift + botão direito**).
-- **Limite de drops:** existe o item *Limite de Drops* e o comando `/limitdrop`, mas o sistema de limite de drops está **desativado** na configuração atual (`limit-drop.enabled: false`).
+- **Limite de drops:** existe o item *Limite de Drops* e o comando `/limitdrop`, mas o sistema de limite de drops está **desativado** no momento.
 
 ### Stack de spawners e de mobs
 
 - **Stack de spawners:** começa com limite padrão de **5.000** e sobe **+100 por nível** no menu do spawner. O custo é em Money e cresce conforme o mob — de **R$ 100 mil** na Galinha a **R$ 600 bilhões** no Wither.
-- **Stack de mobs:** o máximo configurado é **5.000.000** de mobs por stack. O item *Limite de mobs* aumenta esse limite (+100 por nível).
+- **Stack de mobs:** o máximo é **5.000.000** de mobs por stack. O item *Limite de mobs* aumenta esse limite (+100 por nível).
 - O item *Limite de stack* também pode ser usado para ampliar o limite de spawners empilhados; como os outros itens de limite, ativa com botão direito e compacta com Shift + botão direito.
 
 ### Upgrades do spawner
@@ -110,7 +109,7 @@ No menu do próprio gerador, os upgrades custam **Money**:
 | `/sshop` | Abre a loja de spawners. |
 | `/limite` | Mostra seu limite de spawners; `<jogador>`, `top` e `help`. |
 | `/redutor` | Usa a Máquina do Tempo e reduz 1 hora do tempo de liberação dos spawners. |
-| `/limitdrop` | Mostra o seu limite de drops de spawner (sistema desativado na configuração atual). |
+| `/limitdrop` | Mostra o seu limite de drops de spawner (sistema desativado no momento). |
 | `/spawnerbooster` | Ativa um booster de +30% de venda ou consulta o tempo restante. |
 
 Veja [Sistemas](/rankup/sistemas) para os demais sistemas do modo.

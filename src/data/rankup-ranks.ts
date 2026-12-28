@@ -1,4 +1,4 @@
-// Gerado a partir da configuração real do RankUP (ranks.yml).
+// Gerado a partir da configuração real do RankUP.
 // Não editar manualmente.
 
 export interface RankupRank {

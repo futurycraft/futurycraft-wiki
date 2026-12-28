@@ -13,12 +13,12 @@ updatedAt: 2026-12-28
 O **RankUP** é o modo de progressão por ranks do FuturyCraft. O objetivo é subir do **Noob** até o **Hyperion**, desbloqueando sistemas e recompensas no caminho.
 
 1. Entre no servidor (veja os dados de conexão em [Começando](/comecando)) e escolha o modo **RankUP**.
-2. Peça o **kit inicial** com `/kit kitinicial`. O kit é configurado no PlayerKits2 para ser entregue no primeiro acesso.
+2. Peça o **kit inicial** com `/kit kitinicial`. O kit é entregue no primeiro acesso.
 3. Abra o menu de minas com `/mina` e vá para a **Mina Asteroide** (`/mina ir MinaAsteroide` ou use o menu).
 4. Minere blocos: cada bloco quebrado rende **Money** e **Blocos** automaticamente.
 5. Consulte sua progressão com `/rank` e tente subir com `/rankup`.
 
-> **Dica:** no primeiro registro como **Noob**, a configuração concede **32 Chaves Eco** e **64 troncos**. Ao alcançar **Novato I**, você recebe **5 Chaves Eco**, **1 Spawner de Galinha** e acesso à classe **Técnico** nas minas.
+> **Dica:** no primeiro registro como **Noob**, você recebe **32 Chaves Eco** e **64 troncos**. Ao alcançar **Novato I**, você recebe **5 Chaves Eco**, **1 Spawner de Galinha** e acesso à classe **Técnico** nas minas.
 
 ## Seus primeiros ranks
 
@@ -35,7 +35,7 @@ Cada rank tem um custo em **Money**, **Blocos** e **Fragmentos**. Para os primei
 
 Os custos completos dos 257 ranks estão em [Ranks](/rankup/ranks).
 
-> O valor de R$ 10.000 aparece na configuração do rank **Noob** (registro inicial) e também entra no somatório total exibido em [Ranks](/rankup/ranks).
+> O rank **Noob** tem custo de R$ 10.000 no registro inicial, valor que também entra no somatório total exibido em [Ranks](/rankup/ranks).
 
 ## Como subir de rank
 
@@ -43,7 +43,7 @@ Os custos completos dos 257 ranks estão em [Ranks](/rankup/ranks).
 - `/rankup` — tenta subir para o próximo rank, consumindo o Money, os Blocos e os Fragmentos exigidos.
 - `/ranks` — lista todos os ranks da progressão.
 
-Jogadores com a permissão `yrankup.autorankup` podem usar o **auto-rankup**: com a opção ativada, a subida é tentada automaticamente alguns segundos após atingir os requisitos (delay configurado em 5 segundos). O auto-rankup não vem ativado por padrão (`enabled-default: false`).
+Jogadores **VIP** podem usar o **auto-rankup**: com a opção ativada, a subida é tentada automaticamente alguns segundos após atingir os requisitos (delay de 5 segundos). O auto-rankup não vem ativado por padrão.
 
 ## Onde conseguir cada recurso
 

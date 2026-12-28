@@ -21,7 +21,7 @@ A pesca é uma das principais fontes de **Chaves** (Mítica, VIP e Cósmica) e *
 3. Acompanhe na scoreboard: **Vara (nível)**, **Status**, **Chaves**, **Correio**, **Money**, **Corais** e **Limites**.
 4. Para sair, use `/pesca sair`, ou os comandos de saída `/sair`, `/spawn` e `/exit`.
 
-Na área de pesca só funcionam os comandos `/g`, `/l` e `/pesca`. As configurações atuais deixam **classes** e **PVP desativados** nessa área. Os peixes são vendidos automaticamente (`auto-sell-delay: 1`), rendendo **Money**.
+Na área de pesca só funcionam os comandos `/g`, `/l` e `/pesca`. As configurações atuais deixam **classes** e **PVP desativados** nessa área. Os peixes são vendidos automaticamente, rendendo **Money**.
 
 ## As varas de pesca
 

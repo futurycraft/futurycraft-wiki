@@ -19,7 +19,7 @@ Além das [Minas](/rankup/minas), o RankUP tem seis sistemas principais. Cada um
 | **Farms** | Plantações no plot que rendem Tokens de Farm, com encantamentos, skins e espadas de farm. | `/shopfarm`, `/farm`, `/token`, `/sword`, `/torre` | [Farms](/rankup/sistemas/farms) |
 | **Pesca** | Fonte de Chaves Míticas/VIP/Cósmicas, Limites e Corais; varas de Lv.1 a Lv.10. | `/pesca`, `/corais` | [Pesca](/rankup/sistemas/pesca) |
 | **Bosses** | Stack-bosses em plots que dropam máquinas, combustíveis e chaves; exigem matadoras. | `/boss`, `/matadoras` | [Bosses](/rankup/sistemas/bosses) |
-| **Dungeons** | Arena de bosses (yBossArena) com 5 chefões, horários e Fragmentos de Spawner. | `/dungeon`, `/dungeonmenu`, `/mercadogalactico` | [Dungeons](/rankup/sistemas/dungeons) |
+| **Dungeons** | Arena de bosses com 5 chefões, horários e Fragmentos de Spawner. | `/dungeon`, `/dungeonmenu`, `/mercadogalactico` | [Dungeons](/rankup/sistemas/dungeons) |
 
 ## Como os sistemas se conectam
 

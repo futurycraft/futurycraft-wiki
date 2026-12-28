@@ -58,7 +58,7 @@ export const rankupComandos: Comando[] = [
 
   {
     comando: "/luz",
-    descricao: "Ativa a visão noturna na mina. Atalho para /cmi nv.",
+    descricao: "Ativa a visão noturna na mina.",
     uso: "/luz",
     categoria: "⛏️ Minas e Mineração",
     permissao: "Jogador",
@@ -197,25 +197,25 @@ export const rankupComandos: Comando[] = [
 
   {
     comando: "/voto",
-    descricao: "Abre o menu de votação. Subcomandos: armazem, historico, perfil e top. Aliases: /vote, /votos, /yvoto.",
+    descricao: "Abre o menu de votação. Subcomandos: armazem, historico, perfil e top. Aliases: /vote, /votos.",
     uso: "/voto [armazem|historico|perfil|top]",
     categoria: "🎁 Caixas e Recompensas",
     permissao: "Jogador",
-    aliases: ["vote","votos","yvoto"],
+    aliases: ["vote","votos"],
   },
 
   {
     comando: "/eventos",
-    descricao: "Abre o menu de eventos automáticos (yEventos). O comando /evento também é compartilhado com o MiyukiEvents. Aliases: /yeventos, /yevents, /events.",
+    descricao: "Abre o menu de eventos automáticos. Aliases: /events.",
     uso: "/eventos",
     categoria: "🎯 Eventos e Mini-Games",
     permissao: "Jogador",
-    aliases: ["yeventos","yevents","events"],
+    aliases: ["events"],
   },
 
   {
     comando: "/game",
-    descricao: "Abre o menu de eventos do MiyukiEvents. Subcomandos: answer, join, leave e help. Aliases: /games, /evento, /events, /eventos.",
+    descricao: "Abre o menu de eventos do servidor. Subcomandos: answer, join, leave e help. Aliases: /games, /evento, /events, /eventos.",
     uso: "/game <answer|join|leave|help>",
     categoria: "🎯 Eventos e Mini-Games",
     permissao: "Jogador",
@@ -303,11 +303,11 @@ export const rankupComandos: Comando[] = [
 
   {
     comando: "/airdrop",
-    descricao: "Abre o menu de Airdrops (eventos de suprimentos). Subcomandos: list, stats, missions, radar e compass. Aliases: /ad, /yairdrop.",
+    descricao: "Abre o menu de Airdrops (eventos de suprimentos). Subcomandos: list, stats, missions, radar e compass. Aliases: /ad.",
     uso: "/airdrop [list|stats|missions|radar|compass]",
     categoria: "🎯 Eventos e Mini-Games",
     permissao: "Jogador",
-    aliases: ["ad","yairdrop"],
+    aliases: ["ad"],
   },
 
   {
@@ -476,16 +476,16 @@ export const rankupComandos: Comando[] = [
 
   {
     comando: "/plot",
-    descricao: "Gerencia o seu terreno (plot) no mundo de plots. Subcomandos incluem /plot home, /plot auto, /plot visit, /plot add, /plot remove, /plot trust e /plot info, entre outros. Aliases: /plots, /p, /terreno, /terrenos, /yplots.",
+    descricao: "Gerencia o seu terreno (plot) no mundo de plots. Subcomandos incluem /plot home, /plot auto, /plot visit, /plot add, /plot remove, /plot trust e /plot info, entre outros. Aliases: /plots, /p, /terreno, /terrenos.",
     uso: "/plot [home|auto|visit|add|remove|trust|info|...]",
     categoria: "🏜️ Terrenos",
     permissao: "Jogador",
-    aliases: ["plots","p","terreno","terrenos","yplots"],
+    aliases: ["plots","p","terreno","terrenos"],
   },
 
   {
     comando: "/plotaddon",
-    descricao: "Abre o menu de addons do PlotSquared. Aliases: /plotaddons.",
+    descricao: "Abre o menu de addons do terreno. Aliases: /plotaddons.",
     uso: "/plotaddon",
     categoria: "🏜️ Terrenos",
     permissao: "Jogador",
@@ -494,7 +494,7 @@ export const rankupComandos: Comando[] = [
 
   {
     comando: "/plotsaddon",
-    descricao: "Gerencia os addons do PlotSquared. Aliases: /plotsaddons.",
+    descricao: "Gerencia os addons do terreno. Aliases: /plotsaddons.",
     uso: "/plotsaddon [addon]",
     categoria: "🏜️ Terrenos",
     permissao: "Jogador",
@@ -597,7 +597,7 @@ export const rankupComandos: Comando[] = [
 
   {
     comando: "/boss",
-    descricao: "Abre o menu de bosses (yStackBosses). Subcomandos: armazem, top e amuletos. Aliases: /bosses.",
+    descricao: "Abre o menu de bosses. Subcomandos: armazem, top e amuletos. Aliases: /bosses.",
     uso: "/boss [armazem|top|amuletos]",
     categoria: "👹 Bosses e Arenas",
     permissao: "Jogador",
@@ -606,7 +606,7 @@ export const rankupComandos: Comando[] = [
 
   {
     comando: "/matadoras",
-    descricao: "Abre o menu de Matadoras de Boss (DeluxeMenus), com espadas e upgrades. Aliases: /matadora.",
+    descricao: "Abre o menu de Matadoras de Boss, com espadas e upgrades. Aliases: /matadora.",
     uso: "/matadoras",
     categoria: "👹 Bosses e Arenas",
     permissao: "Jogador",
@@ -633,7 +633,7 @@ export const rankupComandos: Comando[] = [
 
   {
     comando: "/arena",
-    descricao: "Abre o menu de Arenas (DeluxeMenus). Aliases: /arenas.",
+    descricao: "Abre o menu de Arenas. Aliases: /arenas.",
     uso: "/arena",
     categoria: "👹 Bosses e Arenas",
     permissao: "Jogador",
@@ -650,7 +650,7 @@ export const rankupComandos: Comando[] = [
 
   {
     comando: "/g",
-    descricao: "Envia uma mensagem no canal global do servidor (nChat).",
+    descricao: "Envia uma mensagem no canal global do servidor.",
     uso: "/g <mensagem>",
     categoria: "💬 Comunicação e Social",
     permissao: "Jogador",
@@ -658,7 +658,7 @@ export const rankupComandos: Comando[] = [
 
   {
     comando: "/l",
-    descricao: "Envia uma mensagem no canal local, visível apenas para jogadores em um raio de 100 blocos (nChat).",
+    descricao: "Envia uma mensagem no canal local, visível apenas para jogadores em um raio de 100 blocos.",
     uso: "/l <mensagem>",
     categoria: "💬 Comunicação e Social",
     permissao: "Jogador",
@@ -691,7 +691,7 @@ export const rankupComandos: Comando[] = [
 
   {
     comando: "/clan",
-    descricao: "Abre o menu de clãs (SimpleClans) para criar, gerenciar e consultar clãs.",
+    descricao: "Abre o menu de clãs para criar, gerenciar e consultar clãs.",
     uso: "/clan",
     categoria: "💬 Comunicação e Social",
     permissao: "Jogador",
@@ -750,7 +750,7 @@ export const rankupComandos: Comando[] = [
 
   {
     comando: "/banco",
-    descricao: "Abre o Banco (yBanco), com rendimento da Selic, cheque e saques. Aliases: /bank.",
+    descricao: "Abre o Banco, com rendimento da Selic, cheque e saques. Aliases: /bank.",
     uso: "/banco",
     categoria: "💰 Economia e Lojas",
     permissao: "Jogador",
@@ -759,7 +759,7 @@ export const rankupComandos: Comando[] = [
 
   {
     comando: "/bolsa",
-    descricao: "Abre a Bolsa de valores (yBolsa), com cotações entre 70 e 120 e atualização a cada 1 hora.",
+    descricao: "Abre a Bolsa de valores, com cotações entre 70 e 120 e atualização a cada 1 hora.",
     uso: "/bolsa",
     categoria: "💰 Economia e Lojas",
     permissao: "Jogador",
@@ -767,7 +767,7 @@ export const rankupComandos: Comando[] = [
 
   {
     comando: "/leilao",
-    descricao: "Abre o Leilão (yLeilao) para anunciar e comprar itens. Duração de 30 minutos e taxa de 10%. Aliases: /auction.",
+    descricao: "Abre o Leilão para anunciar e comprar itens. Duração de 30 minutos e taxa de 10%. Aliases: /auction.",
     uso: "/leilao",
     categoria: "💰 Economia e Lojas",
     permissao: "Jogador",
@@ -776,7 +776,7 @@ export const rankupComandos: Comando[] = [
 
   {
     comando: "/shop",
-    descricao: "Abre a loja principal do servidor (ShopGUIPlus), com categorias de Armaduras, Blocos, Decoração, Drops, Corantes, Farm, Comida, Diversos, Minérios e Ferramentas. Aliases: /loja.",
+    descricao: "Abre a loja principal do servidor, com categorias de Armaduras, Blocos, Decoração, Drops, Corantes, Farm, Comida, Diversos, Minérios e Ferramentas. Aliases: /loja.",
     uso: "/shop",
     categoria: "💰 Economia e Lojas",
     permissao: "Jogador",
@@ -784,16 +784,8 @@ export const rankupComandos: Comando[] = [
   },
 
   {
-    comando: "/yshop",
-    descricao: "Abre a loja yShop.",
-    uso: "/yshop",
-    categoria: "💰 Economia e Lojas",
-    permissao: "Jogador",
-  },
-
-  {
     comando: "/mercado",
-    descricao: "Abre o mercado do yShop. Use /mercado cash para ver a categoria de Cash.",
+    descricao: "Abre o mercado do servidor. Use /mercado cash para ver a categoria de Cash.",
     uso: "/mercado [cash]",
     categoria: "💰 Economia e Lojas",
     permissao: "Jogador",
@@ -818,7 +810,7 @@ export const rankupComandos: Comando[] = [
 
   {
     comando: "/shopvip",
-    descricao: "Abre a loja de VIPs (DeluxeMenus).",
+    descricao: "Abre a loja de VIPs.",
     uso: "/shopvip",
     categoria: "💰 Economia e Lojas",
     permissao: "Jogador",
@@ -867,7 +859,7 @@ export const rankupComandos: Comando[] = [
 
   {
     comando: "/pshop",
-    descricao: "Abre a sua loja de jogador (PlayerShopGUIPlus). Aliases: /playershop.",
+    descricao: "Abre a sua loja de jogador. Aliases: /playershop.",
     uso: "/pshop",
     categoria: "💰 Economia e Lojas",
     permissao: "Jogador",
@@ -875,12 +867,12 @@ export const rankupComandos: Comando[] = [
   },
 
   {
-    comando: "/ychestshop",
-    descricao: "Abre o menu do ChestShop (yChestShop). Aliases: /chestshop, /cs.",
-    uso: "/ychestshop",
+    comando: "/chestshop",
+    descricao: "Abre o menu de compras em baús. Aliases: /cs.",
+    uso: "/chestshop",
     categoria: "💰 Economia e Lojas",
     permissao: "Jogador",
-    aliases: ["chestshop","cs"],
+    aliases: ["cs"],
   },
 
   {
@@ -912,7 +904,7 @@ export const rankupComandos: Comando[] = [
 
   {
     comando: "/economia",
-    descricao: "Abre o menu com os valores da economia do servidor (DeluxeMenus).",
+    descricao: "Abre o menu com os valores da economia do servidor.",
     uso: "/economia",
     categoria: "💰 Economia e Lojas",
     permissao: "Jogador",
@@ -920,7 +912,7 @@ export const rankupComandos: Comando[] = [
 
   {
     comando: "/armazem",
-    descricao: "Abre o Armazém (yArmazem), que guarda itens e vende recursos automaticamente. Limite de 50.000 itens, com bônus para membros e VIPs; funciona apenas no plot. Subcomando: ajuda.",
+    descricao: "Abre o Armazém, que guarda itens e vende recursos automaticamente. Limite de 50.000 itens, com bônus para membros e VIPs; funciona apenas no plot. Subcomando: ajuda.",
     uso: "/armazem [ajuda]",
     categoria: "💰 Economia e Lojas",
     permissao: "Jogador",
@@ -928,16 +920,16 @@ export const rankupComandos: Comando[] = [
 
   {
     comando: "/multas",
-    descricao: "Abre o menu de Multas (yMultas). Subcomandos: pagar, historico e top. Aliases: /multa, /ymultas.",
+    descricao: "Abre o menu de Multas. Subcomandos: pagar, historico e top. Aliases: /multa.",
     uso: "/multas [pagar|historico|top]",
     categoria: "💰 Economia e Lojas",
     permissao: "Jogador",
-    aliases: ["multa","ymultas"],
+    aliases: ["multa"],
   },
 
   {
     comando: "/police",
-    descricao: "Abre o menu policial (yContrabando). Subcomandos: inspect [jogador] e leave. Aliases: /policia.",
+    descricao: "Abre o menu policial. Subcomandos: inspect [jogador] e leave. Aliases: /policia.",
     uso: "/police [inspect [jogador]|leave]",
     categoria: "💰 Economia e Lojas",
     permissao: "Jogador",
@@ -954,14 +946,6 @@ export const rankupComandos: Comando[] = [
   },
 
   {
-    comando: "/ytops",
-    descricao: "Abre os rankings do yTops.",
-    uso: "/ytops",
-    categoria: "📊 Informações",
-    permissao: "Jogador",
-  },
-
-  {
     comando: "/topentity",
     descricao: "Mostra o ranking de entidades (mobs) do servidor. Aliases: /topentidade, /topnpc.",
     uso: "/topentity",
@@ -972,7 +956,7 @@ export const rankupComandos: Comando[] = [
 
   {
     comando: "/skill",
-    descricao: "Abre o menu de habilidades (mcMMO). Subcomandos: abilities, top e requirements. Aliases: /stats, /stat, /skills, /habilidades, /habilidade.",
+    descricao: "Abre o menu de habilidades. Subcomandos: abilities, top e requirements. Aliases: /stats, /stat, /skills, /habilidades, /habilidade.",
     uso: "/skill [abilities|top|requirements]",
     categoria: "📊 Informações",
     permissao: "Jogador",
@@ -981,7 +965,7 @@ export const rankupComandos: Comando[] = [
 
   {
     comando: "/mctop",
-    descricao: "Mostra o ranking de habilidades do mcMMO. Aliases: /skilltop.",
+    descricao: "Mostra o ranking de habilidades. Aliases: /skilltop.",
     uso: "/mctop [habilidade]",
     categoria: "📊 Informações",
     permissao: "Jogador",
@@ -990,7 +974,7 @@ export const rankupComandos: Comando[] = [
 
   {
     comando: "/emprego",
-    descricao: "Abre o menu de Empregos (yEmpregos). Subcomandos: entrar, sair, progresso, top e historico. Aliases: /empregos, /job, /jobs, /turnos, /turno, /turn.",
+    descricao: "Abre o menu de Empregos. Subcomandos: entrar, sair, progresso, top e historico. Aliases: /empregos, /job, /jobs, /turnos, /turno, /turn.",
     uso: "/emprego [entrar|sair|progresso|top|historico]",
     categoria: "📊 Informações",
     permissao: "Jogador",
@@ -1048,7 +1032,7 @@ export const rankupComandos: Comando[] = [
 
   {
     comando: "/sshop",
-    descricao: "Abre a loja de Spawners (ySpawnersShop). Aliases: /spawnersshop, /spawners, /shopspawners, /spawnershop, /shopspawner.",
+    descricao: "Abre a loja de Spawners. Aliases: /spawnersshop, /spawners, /shopspawners, /spawnershop, /shopspawner.",
     uso: "/sshop",
     categoria: "🫧 Spawners",
     permissao: "Jogador",
@@ -1123,7 +1107,7 @@ export const rankupComandos: Comando[] = [
 
   {
     comando: "/craft",
-    descricao: "Abre a mesa de trabalho (workbench) em qualquer lugar. Atalho para /cmi workbench. Aliases: /wb.",
+    descricao: "Abre a mesa de trabalho (workbench) em qualquer lugar. Aliases: /wb.",
     uso: "/craft",
     categoria: "🛠️ Utilidades",
     permissao: "Jogador",
@@ -1148,7 +1132,7 @@ export const rankupComandos: Comando[] = [
 
   {
     comando: "/cores",
-    descricao: "Abre o menu de cores do chat (CMI Colors). Atalho para /cmi colors.",
+    descricao: "Abre o menu de cores do chat.",
     uso: "/cores",
     categoria: "🛠️ Utilidades",
     permissao: "Jogador",

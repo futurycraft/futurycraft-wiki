@@ -29,7 +29,7 @@ As máquinas geram **drops vendáveis por Money** automaticamente. Elas ficam no
 
 > **Valores usados:** o preço de venda de cada drop vem da moeda configurada na máquina (`R$ 5`, `R$ 25`, `R$ 50`, `R$ 75` e `R$ 100`). A lore de alguns itens pode exibir um valor diferente; a tabela acima segue o valor real de venda.
 
-Cada máquina é liberada a partir do rank indicado — o grupo de rank é obrigatório para comprar e colocar a máquina. As permissões de colocação são `ymaquinas.ferro.place`, `ymaquinas.ouro.place`, `ymaquinas.diamante.place`, `ymaquinas.esmeralda.place` e `ymaquinas.redstone.place`.
+Cada máquina é liberada a partir do rank indicado — o grupo de rank é obrigatório para comprar e colocar a máquina.
 
 ### Como comprar
 
@@ -46,12 +46,12 @@ Cada onda de geração consome **1 litro de combustível**. Sem combustível, a 
 
 | Combustível | Conteúdo | Como obter |
 | --- | --- | --- |
-| Combustível 100 L (`combustivel01`) | 100 litros | [Bosses](/rankup/sistemas/bosses) e [Dungeons](/rankup/sistemas/dungeons) |
-| Combustível 250 L (`combustivel02`) | 250 litros | [Bosses](/rankup/sistemas/bosses) e [Dungeons](/rankup/sistemas/dungeons) |
-| Combustível 600 L (`combustivel03`) | 600 litros | [Bosses](/rankup/sistemas/bosses) e [Dungeons](/rankup/sistemas/dungeons) |
+| Combustível 100 L | 100 litros | [Bosses](/rankup/sistemas/bosses) e [Dungeons](/rankup/sistemas/dungeons) |
+| Combustível 250 L | 250 litros | [Bosses](/rankup/sistemas/bosses) e [Dungeons](/rankup/sistemas/dungeons) |
+| Combustível 600 L | 600 litros | [Bosses](/rankup/sistemas/bosses) e [Dungeons](/rankup/sistemas/dungeons) |
 | Gasolina | 50 litros por item | Loja `/combustiveis` |
 
-A loja `/combustiveis` vende **Gasolina (50 litros)** por **R$ 100 de Money** (a lore do item exibe “Preço: 1000 coins”; o custo configurado é 100 Money), com a permissão `ymaquinas.combustivel.gasolina`. Os combustíveis de 100, 250 e 600 litros continuam vindo de graça dos bosses e das dungeons.
+A loja `/combustiveis` vende **Gasolina (50 litros)** por **R$ 100 de Money**. Os combustíveis de 100, 250 e 600 litros continuam vindo de graça dos bosses e das dungeons.
 
 - Para abastecer, segure o combustível e **clique na máquina**.
 - O combustível é **compactado automaticamente**.
@@ -61,16 +61,16 @@ A loja `/combustiveis` vende **Gasolina (50 litros)** por **R$ 100 de Money** (a
 ## Como as máquinas funcionam
 
 - **Onde colocar:** apenas nos **plots**.
-- **Uma por tipo:** a configuração permite apenas uma máquina de cada tipo (`ApenasUm: true`).
+- **Uma por tipo:** é permitida apenas uma máquina de cada tipo.
 - **Proximidade:** verifica máquinas e jogadores em um raio de **5 blocos**; até **3 amigos** por máquina.
-- **Geração:** cada máquina produz uma rodada de drops no intervalo configurado, gastando **1 litro por onda**.
+- **Geração:** cada máquina produz uma rodada de drops no intervalo indicado na tabela, gastando **1 litro por onda**.
 - **Armazém de drops:** os drops ficam guardados na própria máquina. No menu:
   - **Botão esquerdo** → vende os drops por **Money**.
   - **Botão direito** → recolhe os drops no inventário.
-- **Stack:** o limite máximo de stack é **1.000.000.000**; o limite padrão de stack é `0` (sem limite inicial configurado).
+- **Stack:** o limite máximo de stack é **1.000.000.000**.
 - **Quebra e conserto:** a chance de quebrar é **0%**. Se a máquina estiver quebrada, o conserto custa **R$ 1.000**.
 - **Holograma:** mostra dono, stack, drops armazenados e a barra de combustível.
-- **Silk Touch:** desativado (`Silk: false`).
+- **Silk Touch:** desativado.
 - **Limpeza automática:** tarefas de holograma e limpeza de máquinas estão ativas.
 
 ## Upgrades
@@ -89,7 +89,7 @@ Os upgrades são comprados com **Money** no menu da própria máquina.
 
 - **Booster de venda:** +10% na venda dos drops por **60 segundos**.
 - **Boosters de geração:** +30%, +60%, +80% e +100% por **24 horas**, ativados ao clicar na máquina.
-- **Bônus de Membro:** 0% (não há bônus ou desconto de Membro configurado para máquinas).
+- **Bônus de Membro:** 0% (não há bônus ou desconto de Membro para máquinas).
 
 ## Dicas
 

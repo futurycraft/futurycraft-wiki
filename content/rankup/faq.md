@@ -20,7 +20,7 @@ updatedAt: 2026-12-28
 
 ### Como subo de rank?
 
-Use `/rank` para ver os requisitos do próximo rank e `/rankup` para tentar a subida. Cada rank exige **Money**, **Blocos** e **Fragmentos**. Jogadores com a permissão `yrankup.autorankup` podem ativar o auto-rankup, que tenta a subida automaticamente após 5 segundos.
+Use `/rank` para ver os requisitos do próximo rank e `/rankup` para tentar a subida. Cada rank exige **Money**, **Blocos** e **Fragmentos**. Jogadores **VIP** podem ativar o auto-rankup, que tenta a subida automaticamente após 5 segundos.
 
 ### Quanto custa completar todos os ranks?
 
@@ -28,7 +28,7 @@ No total, a progressão exige **R$ 15.800.416.250**, **4.884.030.200 Blocos** e 
 
 ### Onde minero?
 
-Use `/mina` (aliases `/minas`, `/minerar`, `/mine`) para abrir a lista de minas. As minas ativas são Asteroide, Estelar, Lunar, VIP, Galáctica e Recheada; a Mina Orbital aparece no menu, mas não tem configuração ativa no momento. Detalhes em [Minas](/rankup/minas).
+Use `/mina` (aliases `/minas`, `/minerar`, `/mine`) para abrir a lista de minas. As minas ativas são Asteroide, Estelar, Lunar, VIP, Galáctica e Recheada; a Mina Orbital aparece no menu, mas não está ativa no momento. Detalhes em [Minas](/rankup/minas).
 
 ### Qual a diferença entre Blocos e Fragmentos?
 
