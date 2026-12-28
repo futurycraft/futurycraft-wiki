@@ -10,7 +10,7 @@ updatedAt: 2026-12-28
 
 ## Recompensas do RankUP
 
-As recompensas acompanham a progressão de [Ranks](/rankup/ranks): ao subir para determinados ranks, você recebe **Chaves**, **Spawners**, **classes** e outras vantagens. Além disso, há as [Caixas](/rankup/caixas), o **Prestígio** depois do Hyperion e os bônus de VIP/rank.
+As recompensas acompanham a progressão de [Ranks](/rankup/ranks): ao subir para determinados ranks, você recebe **Chaves**, **classes** e outras vantagens. Além disso, há as [Caixas](/rankup/caixas), o **Prestígio** depois do Hyperion e os bônus de VIP/rank.
 
 ## Recompensas por rank
 
@@ -19,11 +19,11 @@ As recompensas abaixo são dadas automaticamente ao alcançar o rank indicado.
 | Rank (posição) | Chaves | Outros |
 | --- | --- | --- |
 | Noob (1) | 32 Chaves Eco | 64 troncos |
-| Novato I (2) | 5 Chaves Eco | 1 Spawner de Galinha · classe Técnico · grupo `novato` |
-| Novato V (6) | 25 Chaves Eco | 3 Spawners de Galinha |
-| Cadete X (16) | 80 Chaves Eco | 25 Spawners de Galinha · classe Engenheiro |
-| Piloto X (26) | 180 Chaves Eco | 10 Spawners de Galinha |
-| Explorador X (36) | 280 Chaves Eco | 5 Spawners de Porco · classe Extrator |
+| Novato I (2) | 5 Chaves Eco | classe Técnico · grupo `novato` |
+| Novato V (6) | 25 Chaves Eco | — |
+| Cadete X (16) | 80 Chaves Eco | classe Engenheiro |
+| Piloto X (26) | 180 Chaves Eco | — |
+| Explorador X (36) | 280 Chaves Eco | classe Extrator |
 | Navegador I (37) | 290 Eco · 10 Mítica | grupo `navegador` |
 | Navegador II (38) | 300 Eco · 10 Mítica | — |
 | Navegador III (39) | 310 Eco · 20 Mítica | — |
@@ -33,35 +33,34 @@ As recompensas abaixo são dadas automaticamente ao alcançar o rank indicado.
 | Navegador VII (43) | 350 Eco · 60 Mítica | — |
 | Navegador VIII (44) | 360 Eco · 70 Mítica | — |
 | Navegador IX (45) | 370 Eco · 80 Mítica | — |
-| Navegador X (46) | 380 Chaves Eco | 25 Spawners de Porco |
+| Navegador X (46) | 380 Chaves Eco | — |
 | Comandante I (47) | 390 Eco · 90 Mítica | grupo de Comandante |
 | Comandante II (48) | 400 Eco · 100 Mítica | — |
-| Comandante III (49) | 410 Chaves Eco | 5 Spawners de Porco |
+| Comandante III (49) | 410 Chaves Eco | — |
 | Comandante IV (50) | 420 Eco · 10 Cósmicas | — |
 | Comandante V (51) | 430 Eco · 20 Cósmicas | — |
 | Comandante VI (52) | 440 Eco · 30 Cósmicas | — |
 | Comandante VII (53) | 450 Eco · 40 Cósmicas | — |
 | Comandante VIII (54) | 460 Eco · 50 Cósmicas | — |
-| Comandante X (56) | 480 Chaves Eco | 35 Spawners de Vaca · classe Condutor |
-| Major X (76) | 680 Chaves Eco | 45 Spawners de Vaca · classe Analista |
-| General X (96) | 880 Chaves Eco | 15 Spawners de Ovelha · classe Operador |
-| Guardião X (116) | 1.080 Chaves Eco | 25 Spawners de Ovelha · classe Sintetizador |
-| Lorde X (126) | 1.180 Chaves Eco | 35 Spawners de Ovelha · classe Mecatrônico |
-| Titã X (146) | 1.380 Chaves Eco | 5 Spawners de Esqueleto · classe Cibernético |
-| Galáctico X (166) | 1.580 Chaves Eco | 15 Spawners de Esqueleto · classe Energista |
-| Celestial X (186) | 1.780 Chaves Eco | 35 Spawners de Esqueleto · classe Nucleador |
-| Divino X (206) | 1.980 Chaves Eco | 10 Spawners de Aranha · classe Sintético |
-| Imortal X (216) | 2.080 Chaves Eco | 10 Spawners de Bruxa · classe Programador |
-| Eclipse X (226) | 2.180 Chaves Eco | 25 Spawners de Bruxa · classe Tecnomante |
-| Astral X (236) | 2.280 Chaves Eco | 35 Spawners de Bruxa · classe Reator |
-| Aether X (246) | 2.304 Chaves Eco | 45 Spawners de Bruxa · classe Hiperônico |
-| Zenith X (256) | 2× 2.304 Chaves Eco | 55 Spawners de Bruxa · classe Sinteminer |
-| Hyperion (257) | 3× 2.304 Chaves Eco | 100 Spawners de Bruxa · classes Arquiteto e OmegaCore · grupo `hyperion` |
+| Comandante X (56) | 480 Chaves Eco | classe Condutor |
+| Major X (76) | 680 Chaves Eco | — |
+| General X (96) | 880 Chaves Eco | — |
+| Guardião X (116) | 1.080 Chaves Eco | — |
+| Lorde X (126) | 1.180 Chaves Eco | — |
+| Titã X (146) | 1.380 Chaves Eco | — |
+| Galáctico X (166) | 1.580 Chaves Eco | — |
+| Celestial X (186) | 1.780 Chaves Eco | — |
+| Divino X (206) | 1.980 Chaves Eco | — |
+| Imortal X (216) | 2.080 Chaves Eco | — |
+| Eclipse X (226) | 2.180 Chaves Eco | — |
+| Astral X (236) | 2.280 Chaves Eco | — |
+| Aether X (246) | 2.304 Chaves Eco | — |
+| Zenith X (256) | 2× 2.304 Chaves Eco | — |
+| Hyperion (257) | 3× 2.304 Chaves Eco | classe OmegaCore · grupo `hyperion` |
 
 > **Observações:**
 > - As Chaves Eco, Míticas e Cósmicas vão direto para a conta de caixas.
 > - A cada troca de faixa, o grupo de rank correspondente é atualizado automaticamente, liberando permissões e bônus.
-> - Algumas classes anunciadas nesses ranks (Analista, Operador, Sintetizador, Mecatrônico, Cibernético, Energista, Nucleador, Sintético, Programador, Tecnomante, Reator, Hiperônico, Sinteminer e Arquiteto) não estão disponíveis no menu de classes; as classes evoluíveis são as seis listadas em [Minas](/rankup/minas#classes).
 
 ## Caixas
 

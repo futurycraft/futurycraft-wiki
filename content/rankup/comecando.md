@@ -18,7 +18,7 @@ O **RankUP** é o modo de progressão por ranks do FuturyCraft. O objetivo é su
 4. Minere blocos: cada bloco quebrado rende **Money** e **Blocos** automaticamente.
 5. Consulte sua progressão com `/rank` e tente subir com `/rankup`.
 
-> **Dica:** no primeiro registro como **Noob**, você recebe **32 Chaves Eco** e **64 troncos**. Ao alcançar **Novato I**, você recebe **5 Chaves Eco**, **1 Spawner de Galinha** e acesso à classe **Técnico** nas minas.
+> **Dica:** no primeiro registro como **Noob**, você recebe **32 Chaves Eco** e **64 troncos**. Ao alcançar **Novato I**, você recebe **5 Chaves Eco** e acesso à classe **Técnico** nas minas.
 
 ## Seus primeiros ranks
 
