@@ -22,15 +22,15 @@ export const rankupComandoCategorias: string[] = [
 
 export const rankupComandos: Comando[] = [
 
-  // ⛏️ Minas e Mineração
   {
     comando: "/mina",
     descricao: "Abre a sua mina atual ou o menu de minas. Use /mina ir <mina> para entrar em uma mina, /mina sair para sair, /mina lista para ver as minas disponíveis, /mina bombas, /mina skins, /mina classes e /mina evoluir. Aliases: /minas, /minerar, /mine.",
     uso: "/mina [ir <mina>|sair|lista|bombas|skins|classes|evoluir]",
     categoria: "⛏️ Minas e Mineração",
     permissao: "Jogador",
-    aliases: ["minas", "minerar", "mine"],
+    aliases: ["minas","minerar","mine"],
   },
+
   {
     comando: "/minarecheada",
     descricao: "Leva à Mina Recheada, formada por terracota vermelha, com reset a cada 60 minutos. Atalho para /mina ir minarecheada.",
@@ -38,6 +38,7 @@ export const rankupComandos: Comando[] = [
     categoria: "⛏️ Minas e Mineração",
     permissao: "Jogador",
   },
+
   {
     comando: "/minavip",
     descricao: "Leva à Mina VIP, exclusiva para jogadores VIP, com minério de diamante e reset a cada 5 minutos. Atalho para /mina ir minavip.",
@@ -45,14 +46,16 @@ export const rankupComandos: Comando[] = [
     categoria: "⛏️ Minas e Mineração",
     permissao: "Jogador",
   },
+
   {
     comando: "/blocos",
-    descricao: "Mostra os seus Blocos minerados ou os de outro jogador. Use /blocos enviar <player> <quantia> para transferir Blocos; admin: add, give, set e remove. Aliases: /bloco, /blocks, /block.",
-    uso: "/blocos [player|enviar <player> <quantia>|add|give|set|remove]",
+    descricao: "Mostra os seus Blocos minerados ou os de outro jogador. Use /blocos enviar <player> <quantia> para transferir Blocos. Aliases: /bloco, /blocks, /block.",
+    uso: "/blocos [player|enviar <player> <quantia>]",
     categoria: "⛏️ Minas e Mineração",
     permissao: "Jogador",
-    aliases: ["bloco", "blocks", "block"],
+    aliases: ["bloco","blocks","block"],
   },
+
   {
     comando: "/luz",
     descricao: "Ativa a visão noturna na mina. Atalho para /cmi nv.",
@@ -60,56 +63,43 @@ export const rankupComandos: Comando[] = [
     categoria: "⛏️ Minas e Mineração",
     permissao: "Jogador",
   },
+
   {
     comando: "/autoclick",
-    descricao: "Abre o menu do Auto-Click, que clica automaticamente por um tempo limitado. Admin: ajuda e reload. Aliases: /ac.",
-    uso: "/autoclick [ajuda|reload]",
+    descricao: "Abre o menu do Auto-Click, que clica automaticamente por um tempo limitado. Aliases: /ac.",
+    uso: "/autoclick",
     categoria: "⛏️ Minas e Mineração",
     permissao: "Jogador",
     aliases: ["ac"],
   },
+
   {
     comando: "/bomb",
-    descricao: "Abre o menu de bombas usadas para explodir blocos em área na mina. Admin: give <player> <quantia> e reload. Aliases: /bomba, /bombs, /bombas.",
-    uso: "/bomb [give <player> <quantia>|reload]",
+    descricao: "Abre o menu de bombas usadas para explodir blocos em área na mina. Aliases: /bomba, /bombs, /bombas.",
+    uso: "/bomb",
     categoria: "⛏️ Minas e Mineração",
     permissao: "Jogador",
-    aliases: ["bomba", "bombs", "bombas"],
-  },
-  {
-    comando: "/luckyblock",
-    descricao: "Comando administrativo dos Lucky Blocks da mina. Admin: giveopener, giveanimated, give, filter e reload. Aliases: /lb.",
-    uso: "/luckyblock <giveopener|giveanimated|give|filter|reload>",
-    categoria: "⛏️ Minas e Mineração",
-    permissao: "Admin",
-    aliases: ["lb"],
-  },
-  {
-    comando: "/minaadmin",
-    descricao: "Gerencia as minas do servidor. Subcomandos: criar <mina>, editar <mina>, resetar <mina>, resetarpicareta <player>, darnivel/removernivel <player> <quantia>, darenergia/removerenergia <player> <quantia>, lista, setsaida e reload. Aliases: /minadmin.",
-    uso: "/minaadmin <criar|editar|resetar|resetarpicareta|darnivel|removernivel|darenergia|removerenergia|lista|setsaida|reload>",
-    categoria: "⛏️ Minas e Mineração",
-    permissao: "Admin",
-    aliases: ["minadmin"],
+    aliases: ["bomba","bombs","bombas"],
   },
 
-  // 🌐 Discord
   {
     comando: "/vinculardiscord",
     descricao: "Vincula a sua conta do Discord à conta do jogo para receber recompensas e liberar recursos no Discord. Aliases: /vincular, /vincularcd, /dcvincular, /discordvincular, /discord.",
     uso: "/vinculardiscord",
     categoria: "🌐 Discord",
     permissao: "Jogador",
-    aliases: ["vincular", "vincularcd", "dcvincular", "discordvincular", "discord"],
+    aliases: ["vincular","vincularcd","dcvincular","discordvincular","discord"],
   },
+
   {
     comando: "/desvinculardiscord",
     descricao: "Desvincula a sua conta do Discord da conta do jogo. Aliases: /desvincular, /desvinculardc, /dcdesvincular, /discorddesvincular.",
     uso: "/desvinculardiscord",
     categoria: "🌐 Discord",
     permissao: "Jogador",
-    aliases: ["desvincular", "desvinculardc", "dcdesvincular", "discorddesvincular"],
+    aliases: ["desvincular","desvinculardc","dcdesvincular","discorddesvincular"],
   },
+
   {
     comando: "/verificardiscord",
     descricao: "Verifica o status da vinculação entre a sua conta do jogo e o Discord.",
@@ -118,15 +108,15 @@ export const rankupComandos: Comando[] = [
     permissao: "Jogador",
   },
 
-  // 🌾 Farms
   {
     comando: "/farm",
-    descricao: "Abre o menu de farms ou mostra os seus Tokens de Farm. Use /farm moedas para ver seus Tokens, /farm <player> para ver os de outro jogador e /farm enviar <player> <quantia> para transferir; admin: darenxada, add, set e remove. Aliases: /farms, /enxadafarm, /enxadasfarm, /enxadasfarms, /enxadas.",
-    uso: "/farm [moedas|player|enviar <player> <quantia>|darenxada|add|set|remove]",
+    descricao: "Abre o menu de farms ou mostra os seus Tokens de Farm. Use /farm moedas para ver seus Tokens, /farm <player> para ver os de outro jogador e /farm enviar <player> <quantia> para transferir. Aliases: /farms, /enxadafarm, /enxadasfarm, /enxadasfarms, /enxadas.",
+    uso: "/farm [moedas|player|enviar <player> <quantia>]",
     categoria: "🌾 Farms",
     permissao: "Jogador",
-    aliases: ["farms", "enxadafarm", "enxadasfarm", "enxadasfarms", "enxadas"],
+    aliases: ["farms","enxadafarm","enxadasfarm","enxadasfarms","enxadas"],
   },
+
   {
     comando: "/token",
     descricao: "Mostra os seus Tokens de Farm. Equivale a /farm moedas. Aliases: /tokens.",
@@ -135,6 +125,7 @@ export const rankupComandos: Comando[] = [
     permissao: "Jogador",
     aliases: ["tokens"],
   },
+
   {
     comando: "/shopfarm",
     descricao: "Abre a loja de farms, com sementes, blocos e enxadas comprados com Tokens de Farm e Money.",
@@ -142,32 +133,34 @@ export const rankupComandos: Comando[] = [
     categoria: "🌾 Farms",
     permissao: "Jogador",
   },
+
   {
     comando: "/sword",
-    descricao: "Abre o menu das Espadas de Farm ou gerencia as suas espadas. Admin: give <player> <espada> e givebook <player> <livro>. Aliases: /swords, /espada, /espadas, /espadafarm, /espadasfarm.",
-    uso: "/sword [give <player> <espada>|givebook <player> <livro>]",
+    descricao: "Abre o menu das Espadas de Farm ou gerencia as suas espadas. Aliases: /swords, /espada, /espadas, /espadafarm, /espadasfarm.",
+    uso: "/sword",
     categoria: "🌾 Farms",
     permissao: "Jogador",
-    aliases: ["swords", "espada", "espadas", "espadafarm", "espadasfarm"],
-  },
-  {
-    comando: "/torre",
-    descricao: "Abre o menu das Torres de Cactos (torres automáticas de farm). Admin: give <player> <torre> e reload. Aliases: /torres, /tower, /towers.",
-    uso: "/torre [give <player> <torre>|reload]",
-    categoria: "🌾 Farms",
-    permissao: "Jogador",
-    aliases: ["torres", "tower", "towers"],
+    aliases: ["swords","espada","espadas","espadafarm","espadasfarm"],
   },
 
-  // 🎁 Caixas e Recompensas
+  {
+    comando: "/torre",
+    descricao: "Abre o menu das Torres de Cactos (torres automáticas de farm). Aliases: /torres, /tower, /towers.",
+    uso: "/torre",
+    categoria: "🌾 Farms",
+    permissao: "Jogador",
+    aliases: ["torres","tower","towers"],
+  },
+
   {
     comando: "/caixas",
-    descricao: "Abre o menu de caixas virtuais. Use /caixas armazem para ver as recompensas guardadas. Admin: give <player> <caixa> [quantia], give item, give direto, give all, definir e reload. Aliases: /caixa, /crates, /crate.",
-    uso: "/caixas [armazem|give <player> <caixa> [quantia]|give item|give direto|give all|definir|reload]",
+    descricao: "Abre o menu de caixas virtuais. Use /caixas armazem para ver as recompensas guardadas. Aliases: /caixa, /crates, /crate.",
+    uso: "/caixas [armazem]",
     categoria: "🎁 Caixas e Recompensas",
     permissao: "Jogador",
-    aliases: ["caixa", "crates", "crate"],
+    aliases: ["caixa","crates","crate"],
   },
+
   {
     comando: "/caixafisica",
     descricao: "Abre o menu de caixas físicas, a versão em bloco das caixas para abrir no mundo. Aliases: /cratesfisicas.",
@@ -176,14 +169,16 @@ export const rankupComandos: Comando[] = [
     permissao: "Jogador",
     aliases: ["cratesfisicas"],
   },
+
   {
     comando: "/cratebackpack",
-    descricao: "Abre a mochila de caixas com as recompensas acumuladas. Admin: give <player> <automatico|nao> e giveautomatic. Aliases: /cratemochila.",
-    uso: "/cratebackpack [give <player> <automatico|nao>|giveautomatic]",
+    descricao: "Abre a mochila de caixas com as recompensas acumuladas. Aliases: /cratemochila.",
+    uso: "/cratebackpack",
     categoria: "🎁 Caixas e Recompensas",
     permissao: "Jogador",
     aliases: ["cratemochila"],
   },
+
   {
     comando: "/compactar",
     descricao: "Compacta as suas chaves em itens compactos. Use /compactar chaves.",
@@ -191,6 +186,7 @@ export const rankupComandos: Comando[] = [
     categoria: "🎁 Caixas e Recompensas",
     permissao: "Jogador",
   },
+
   {
     comando: "/descompactar",
     descricao: "Descompacta as suas chaves compactadas. Use /descompactar chaves.",
@@ -198,39 +194,34 @@ export const rankupComandos: Comando[] = [
     categoria: "🎁 Caixas e Recompensas",
     permissao: "Jogador",
   },
+
   {
     comando: "/voto",
-    descricao: "Abre o menu de votação. Subcomandos: armazem, historico, perfil, top; admin: dar e reload. Aliases: /vote, /votos, /yvoto.",
-    uso: "/voto [armazem|historico|perfil|top|dar <player> <quantia>|reload]",
+    descricao: "Abre o menu de votação. Subcomandos: armazem, historico, perfil e top. Aliases: /vote, /votos, /yvoto.",
+    uso: "/voto [armazem|historico|perfil|top]",
     categoria: "🎁 Caixas e Recompensas",
     permissao: "Jogador",
-    aliases: ["vote", "votos", "yvoto"],
-  },
-  {
-    comando: "/altaradmin",
-    descricao: "Gerencia o Altar Místico. Subcomandos: criar, deletar, editar, dar, forcar e reload.",
-    uso: "/altaradmin <criar|deletar|editar|dar|forcar|reload>",
-    categoria: "🎁 Caixas e Recompensas",
-    permissao: "Admin",
+    aliases: ["vote","votos","yvoto"],
   },
 
-  // 🎯 Eventos e Mini-Games
   {
     comando: "/eventos",
-    descricao: "Abre o menu de eventos automáticos (yEventos). Subcomandos: fila, ban, unban, banlist e reload. O comando /evento também é compartilhado com o MiyukiEvents. Aliases: /yeventos, /yevents, /events.",
-    uso: "/eventos [fila|ban|unban|banlist|reload]",
+    descricao: "Abre o menu de eventos automáticos (yEventos). O comando /evento também é compartilhado com o MiyukiEvents. Aliases: /yeventos, /yevents, /events.",
+    uso: "/eventos",
     categoria: "🎯 Eventos e Mini-Games",
     permissao: "Jogador",
-    aliases: ["yeventos", "yevents", "events"],
+    aliases: ["yeventos","yevents","events"],
   },
+
   {
     comando: "/game",
-    descricao: "Abre o menu de eventos do MiyukiEvents. Subcomandos: answer, join, leave, manage, start, stop, arena, kit, reward, reload e help. Aliases: /games, /evento, /events, /eventos.",
-    uso: "/game <answer|join|leave|manage|start|stop|arena|kit|reward|reload|help>",
+    descricao: "Abre o menu de eventos do MiyukiEvents. Subcomandos: answer, join, leave e help. Aliases: /games, /evento, /events, /eventos.",
+    uso: "/game <answer|join|leave|help>",
     categoria: "🎯 Eventos e Mini-Games",
     permissao: "Jogador",
-    aliases: ["games", "evento", "events", "eventos"],
+    aliases: ["games","evento","events","eventos"],
   },
+
   {
     comando: "/fastclick",
     descricao: "Participa do mini-game Fast Click, em que você precisa clicar o mais rápido possível.",
@@ -238,6 +229,7 @@ export const rankupComandos: Comando[] = [
     categoria: "🎯 Eventos e Mini-Games",
     permissao: "Jogador",
   },
+
   {
     comando: "/quiz",
     descricao: "Participa do mini-game de Quiz, respondendo perguntas para ganhar prêmios.",
@@ -245,6 +237,7 @@ export const rankupComandos: Comando[] = [
     categoria: "🎯 Eventos e Mini-Games",
     permissao: "Jogador",
   },
+
   {
     comando: "/matematica",
     descricao: "Participa do mini-game de Matemática, resolvendo contas para ganhar prêmios. Aliases: /math.",
@@ -253,22 +246,25 @@ export const rankupComandos: Comando[] = [
     permissao: "Jogador",
     aliases: ["math"],
   },
+
   {
     comando: "/reescreva",
     descricao: "Participa do mini-game Reescreva, digitando a palavra corretamente. Aliases: /palavra, /phrase.",
     uso: "/reescreva",
     categoria: "🎯 Eventos e Mini-Games",
     permissao: "Jogador",
-    aliases: ["palavra", "phrase"],
+    aliases: ["palavra","phrase"],
   },
+
   {
     comando: "/desembaralhe",
     descricao: "Participa do mini-game Desembaralhe, organizando as letras da palavra. Aliases: /desembaralhar, /unscramble.",
     uso: "/desembaralhe",
     categoria: "🎯 Eventos e Mini-Games",
     permissao: "Jogador",
-    aliases: ["desembaralhar", "unscramble"],
+    aliases: ["desembaralhar","unscramble"],
   },
+
   {
     comando: "/bolao",
     descricao: "Abre o menu do Bolão (jackpot), com prêmio acumulado. Aliases: /jackpot.",
@@ -277,6 +273,7 @@ export const rankupComandos: Comando[] = [
     permissao: "Jogador",
     aliases: ["jackpot"],
   },
+
   {
     comando: "/loteria",
     descricao: "Abre o menu da Loteria. Aliases: /lottery.",
@@ -285,47 +282,42 @@ export const rankupComandos: Comando[] = [
     permissao: "Jogador",
     aliases: ["lottery"],
   },
+
   {
     comando: "/passe",
     descricao: "Abre o Passe de Batalha (Battle Pass), com missões e recompensas por temporada. Aliases: /battlepass, /bp, /passedebatalha, /passebatalha, /pb.",
     uso: "/passe",
     categoria: "🎯 Eventos e Mini-Games",
     permissao: "Jogador",
-    aliases: ["battlepass", "bp", "passedebatalha", "passebatalha", "pb"],
-  },
-  {
-    comando: "/missoes",
-    descricao: "Abre o menu de missões. Subcomandos: ajuda, <categoria> e reload. Aliases: /mission, /missions, /missao.",
-    uso: "/missoes [ajuda|<categoria>|reload]",
-    categoria: "🎯 Eventos e Mini-Games",
-    permissao: "Jogador",
-    aliases: ["mission", "missions", "missao"],
-  },
-  {
-    comando: "/airdrop",
-    descricao: "Abre o menu de Airdrops (eventos de suprimentos). Subcomandos: list, stats, missions, radar, compass; admin: start, stop, rain, combo, givekey, giveradar, list e reload. Aliases: /ad, /yairdrop.",
-    uso: "/airdrop [list|stats|missions|radar|compass|start|stop|rain|combo|givekey|giveradar|reload]",
-    categoria: "🎯 Eventos e Mini-Games",
-    permissao: "Jogador",
-    aliases: ["ad", "yairdrop"],
-  },
-  {
-    comando: "/pinata",
-    descricao: "Comando da Pinata. Admin: setlocation, spawn e reload. Aliases: /pinhata.",
-    uso: "/pinata <setlocation|spawn|reload>",
-    categoria: "🎯 Eventos e Mini-Games",
-    permissao: "Admin",
-    aliases: ["pinhata"],
+    aliases: ["battlepass","bp","passedebatalha","passebatalha","pb"],
   },
 
-  // 🏆 Progressão e Ranks
+  {
+    comando: "/missoes",
+    descricao: "Abre o menu de missões. Subcomandos: ajuda e <categoria>. Aliases: /mission, /missions, /missao.",
+    uso: "/missoes [ajuda|<categoria>]",
+    categoria: "🎯 Eventos e Mini-Games",
+    permissao: "Jogador",
+    aliases: ["mission","missions","missao"],
+  },
+
+  {
+    comando: "/airdrop",
+    descricao: "Abre o menu de Airdrops (eventos de suprimentos). Subcomandos: list, stats, missions, radar e compass. Aliases: /ad, /yairdrop.",
+    uso: "/airdrop [list|stats|missions|radar|compass]",
+    categoria: "🎯 Eventos e Mini-Games",
+    permissao: "Jogador",
+    aliases: ["ad","yairdrop"],
+  },
+
   {
     comando: "/rank",
-    descricao: "Abre o menu de ranks ou mostra os requisitos do seu rank atual. Use /rank <player> para ver outro jogador e /rank top para o ranking; admin: give-rankup, giveprestigio, setrank e setprestigio.",
-    uso: "/rank [player|top|give-rankup|giveprestigio|setrank|setprestigio]",
+    descricao: "Abre o menu de ranks ou mostra os requisitos do seu rank atual. Use /rank <player> para ver outro jogador e /rank top para o ranking.",
+    uso: "/rank [player|top]",
     categoria: "🏆 Progressão e Ranks",
     permissao: "Jogador",
   },
+
   {
     comando: "/ranks",
     descricao: "Lista todos os ranks da progressão do RankUP, do Noob ao Hyperion.",
@@ -333,6 +325,7 @@ export const rankupComandos: Comando[] = [
     categoria: "🏆 Progressão e Ranks",
     permissao: "Jogador",
   },
+
   {
     comando: "/rankup",
     descricao: "Tenta subir para o próximo rank, consumindo Money, Blocos e Fragmentos exigidos.",
@@ -340,6 +333,7 @@ export const rankupComandos: Comando[] = [
     categoria: "🏆 Progressão e Ranks",
     permissao: "Jogador",
   },
+
   {
     comando: "/prestigio",
     descricao: "Abre o menu de prestígio, disponível após alcançar o rank Hyperion. Cada prestígio custa Money e concede recompensas. Aliases: /prestige.",
@@ -348,21 +342,24 @@ export const rankupComandos: Comando[] = [
     permissao: "Jogador",
     aliases: ["prestige"],
   },
+
   {
     comando: "/fragmentos",
-    descricao: "Mostra os seus Fragmentos ou os de outro jogador. Use /fragmentos enviar <player> <quantia> para transferir; admin: give, add, set e remove. Aliases: /fragmento, /fragment, /fragments.",
-    uso: "/fragmentos [player|enviar <player> <quantia>|give|add|set|remove]",
+    descricao: "Mostra os seus Fragmentos ou os de outro jogador. Use /fragmentos enviar <player> <quantia> para transferir. Aliases: /fragmento, /fragment, /fragments.",
+    uso: "/fragmentos [player|enviar <player> <quantia>]",
     categoria: "🏆 Progressão e Ranks",
     permissao: "Jogador",
-    aliases: ["fragmento", "fragment", "fragments"],
+    aliases: ["fragmento","fragment","fragments"],
   },
+
   {
     comando: "/tempo",
-    descricao: "Mostra o seu tempo online e as recompensas disponíveis. Use /tempo <player> para ver outro jogador; admin: resetar, setnpc e delnpc.",
-    uso: "/tempo [player|resetar|setnpc|delnpc]",
+    descricao: "Mostra o seu tempo online e as recompensas disponíveis. Use /tempo <player> para ver outro jogador.",
+    uso: "/tempo [player]",
     categoria: "🏆 Progressão e Ranks",
     permissao: "Jogador",
   },
+
   {
     comando: "/vip",
     descricao: "Abre o menu principal de VIPs e mostra os benefícios. Use /vip info <id-vip> para detalhes de um VIP.",
@@ -370,6 +367,7 @@ export const rankupComandos: Comando[] = [
     categoria: "🏆 Progressão e Ranks",
     permissao: "Jogador",
   },
+
   {
     comando: "/vips",
     descricao: "Lista os jogadores com VIP ativo.",
@@ -377,6 +375,7 @@ export const rankupComandos: Comando[] = [
     categoria: "🏆 Progressão e Ranks",
     permissao: "Jogador",
   },
+
   {
     comando: "/tempovip",
     descricao: "Mostra o tempo restante do seu VIP ou o de outro jogador. Aliases: /timevip.",
@@ -385,6 +384,7 @@ export const rankupComandos: Comando[] = [
     permissao: "Jogador",
     aliases: ["timevip"],
   },
+
   {
     comando: "/trocarvip",
     descricao: "Troca o seu VIP atual por outro VIP disponível. Aliases: /tradevip.",
@@ -393,30 +393,25 @@ export const rankupComandos: Comando[] = [
     permissao: "Jogador",
     aliases: ["tradevip"],
   },
+
   {
     comando: "/usarkey",
     descricao: "Ativa um VIP a partir de uma chave. Aliases: /usekey, /usarchave.",
     uso: "/usarkey [key]",
     categoria: "🏆 Progressão e Ranks",
     permissao: "Jogador",
-    aliases: ["usekey", "usarchave"],
+    aliases: ["usekey","usarchave"],
   },
+
   {
     comando: "/keys",
     descricao: "Lista as chaves VIP ativas no servidor. Aliases: /verkeys, /seekeys, /chaves, /verchaves.",
     uso: "/keys [player]",
     categoria: "🏆 Progressão e Ranks",
     permissao: "Jogador",
-    aliases: ["verkeys", "seekeys", "chaves", "verchaves"],
+    aliases: ["verkeys","seekeys","chaves","verchaves"],
   },
-  {
-    comando: "/vipinfo",
-    descricao: "Comando administrativo com informações sobre os VIPs do servidor. Aliases: /infovip.",
-    uso: "/vipinfo",
-    categoria: "🏆 Progressão e Ranks",
-    permissao: "Admin",
-    aliases: ["infovip"],
-  },
+
   {
     comando: "/partyvip",
     descricao: "Mostra o progresso atual do Party VIP.",
@@ -424,6 +419,7 @@ export const rankupComandos: Comando[] = [
     categoria: "🏆 Progressão e Ranks",
     permissao: "Jogador",
   },
+
   {
     comando: "/ativarvip",
     descricao: "Ativa um VIP a partir do ID do bônus. Aliases: /activevip.",
@@ -432,14 +428,16 @@ export const rankupComandos: Comando[] = [
     permissao: "Jogador",
     aliases: ["activevip"],
   },
+
   {
     comando: "/bonusvip",
-    descricao: "Envia ou ativa uma chave bônus VIP. Use /bonusvip enviar <id> <player>, /bonusvip ativar <id> ou /bonusvip dar <player> <id>. Aliases: /vipbonus.",
-    uso: "/bonusvip <enviar|ativar|dar> ...",
+    descricao: "Envia ou ativa uma chave bônus VIP. Use /bonusvip enviar <id> <player> ou /bonusvip ativar <id>. Aliases: /vipbonus.",
+    uso: "/bonusvip <enviar|ativar> ...",
     categoria: "🏆 Progressão e Ranks",
     permissao: "Jogador",
     aliases: ["vipbonus"],
   },
+
   {
     comando: "/vendervip",
     descricao: "Coloca uma chave VIP à venda no mercado. Uso: /vendervip [id] [economia] [preço]. Aliases: /sellvip.",
@@ -448,6 +446,7 @@ export const rankupComandos: Comando[] = [
     permissao: "Jogador",
     aliases: ["sellvip"],
   },
+
   {
     comando: "/comprarvip",
     descricao: "Compra uma chave VIP anunciada no mercado. Aliases: /buyvip.",
@@ -456,94 +455,16 @@ export const rankupComandos: Comando[] = [
     permissao: "Jogador",
     aliases: ["buyvip"],
   },
+
   {
     comando: "/cancelarvendavip",
     descricao: "Cancela o anúncio de venda de uma chave VIP. Aliases: /sellcancelvip, /cancelarvenda, /vendacancelar.",
     uso: "/cancelarvendavip [id]",
     categoria: "🏆 Progressão e Ranks",
     permissao: "Jogador",
-    aliases: ["sellcancelvip", "cancelarvenda", "vendacancelar"],
+    aliases: ["sellcancelvip","cancelarvenda","vendacancelar"],
   },
-  {
-    comando: "/darvip",
-    descricao: "Dá VIP para um jogador (admin). Aliases: /givevip, /addvip, /adicionarvip.",
-    uso: "/darvip <player> <vip> [tempo]",
-    categoria: "🏆 Progressão e Ranks",
-    permissao: "Admin",
-    aliases: ["givevip", "addvip", "adicionarvip"],
-  },
-  {
-    comando: "/setarvip",
-    descricao: "Define o VIP de um jogador (admin). Aliases: /setvip, /definirvip, /definevip.",
-    uso: "/setarvip <player> <vip> [tempo]",
-    categoria: "🏆 Progressão e Ranks",
-    permissao: "Admin",
-    aliases: ["setvip", "definirvip", "definevip"],
-  },
-  {
-    comando: "/removervip",
-    descricao: "Remove o VIP de um jogador (admin). Aliases: /removevip.",
-    uso: "/removervip <player>",
-    categoria: "🏆 Progressão e Ranks",
-    permissao: "Admin",
-    aliases: ["removevip"],
-  },
-  {
-    comando: "/congelarvip",
-    descricao: "Congela ou descongela o tempo de VIP de um jogador (admin). Aliases: /freezevip.",
-    uso: "/congelarvip <player> [congela|descongela]",
-    categoria: "🏆 Progressão e Ranks",
-    permissao: "Admin",
-    aliases: ["freezevip"],
-  },
-  {
-    comando: "/gerarkey",
-    descricao: "Gera uma chave VIP (admin). Aliases: /generatekey.",
-    uso: "/gerarkey <vip> [quantia]",
-    categoria: "🏆 Progressão e Ranks",
-    permissao: "Admin",
-    aliases: ["generatekey"],
-  },
-  {
-    comando: "/criarkey",
-    descricao: "Cria uma chave VIP personalizada (admin). Aliases: /createkey.",
-    uso: "/criarkey <vip> [usos]",
-    categoria: "🏆 Progressão e Ranks",
-    permissao: "Admin",
-    aliases: ["createkey"],
-  },
-  {
-    comando: "/editarkey",
-    descricao: "Edita uma chave VIP existente (admin). Aliases: /editkey.",
-    uso: "/editarkey <key>",
-    categoria: "🏆 Progressão e Ranks",
-    permissao: "Admin",
-    aliases: ["editkey"],
-  },
-  {
-    comando: "/deletarkey",
-    descricao: "Deleta uma chave VIP existente (admin). Aliases: /deletekey, /removekey, /removerkey.",
-    uso: "/deletarkey <key>",
-    categoria: "🏆 Progressão e Ranks",
-    permissao: "Admin",
-    aliases: ["deletekey", "removekey", "removerkey"],
-  },
-  {
-    comando: "/darchave",
-    descricao: "Dá uma chave VIP para um jogador (admin). Aliases: /givekey, /darkey.",
-    uso: "/darchave <player> <key> [quantia]",
-    categoria: "🏆 Progressão e Ranks",
-    permissao: "Admin",
-    aliases: ["givekey", "darkey"],
-  },
-  {
-    comando: "/removertempovip",
-    descricao: "Remove tempo de VIP de um jogador (admin). Aliases: /removetimevip, /removetime.",
-    uso: "/removertempovip <player> <tempo>",
-    categoria: "🏆 Progressão e Ranks",
-    permissao: "Admin",
-    aliases: ["removetimevip", "removetime"],
-  },
+
   {
     comando: "/head",
     descricao: "Recurso de cabeças personalizadas, atualmente desativado no servidor. Aliases: /heads.",
@@ -553,15 +474,15 @@ export const rankupComandos: Comando[] = [
     aliases: ["heads"],
   },
 
-  // 🏜️ Terrenos
   {
     comando: "/plot",
     descricao: "Gerencia o seu terreno (plot) no mundo de plots. Subcomandos incluem /plot home, /plot auto, /plot visit, /plot add, /plot remove, /plot trust e /plot info, entre outros. Aliases: /plots, /p, /terreno, /terrenos, /yplots.",
     uso: "/plot [home|auto|visit|add|remove|trust|info|...]",
     categoria: "🏜️ Terrenos",
     permissao: "Jogador",
-    aliases: ["plots", "p", "terreno", "terrenos", "yplots"],
+    aliases: ["plots","p","terreno","terrenos","yplots"],
   },
+
   {
     comando: "/plotaddon",
     descricao: "Abre o menu de addons do PlotSquared. Aliases: /plotaddons.",
@@ -570,6 +491,7 @@ export const rankupComandos: Comando[] = [
     permissao: "Jogador",
     aliases: ["plotaddons"],
   },
+
   {
     comando: "/plotsaddon",
     descricao: "Gerencia os addons do PlotSquared. Aliases: /plotsaddons.",
@@ -578,40 +500,43 @@ export const rankupComandos: Comando[] = [
     permissao: "Jogador",
     aliases: ["plotsaddons"],
   },
+
   {
     comando: "/clearplot",
-    descricao: "Abre ou gerencia o Limpador de Plot, usado para limpar o terreno. Admin: give [player] [quantia] e reload. Aliases: /limpador.",
-    uso: "/clearplot [give [player] [quantia]|reload]",
+    descricao: "Abre o Limpador de Plot, usado para limpar o terreno. Aliases: /limpador.",
+    uso: "/clearplot",
     categoria: "🏜️ Terrenos",
     permissao: "Jogador",
     aliases: ["limpador"],
   },
 
-  // 🏭 Máquinas
   {
     comando: "/maquinas",
-    descricao: "Abre o menu de máquinas ou lista as suas máquinas. Subcomandos: help e lista; admin: give <player|all> <maquina> <quantia>. Aliases: /maquina, /machine, /machines.",
-    uso: "/maquinas [help|lista|give <player|all> <maquina> <quantia>]",
+    descricao: "Abre o menu de máquinas ou lista as suas máquinas. Subcomandos: help e lista. Aliases: /maquina, /machine, /machines.",
+    uso: "/maquinas [help|lista]",
     categoria: "🏭 Máquinas",
     permissao: "Jogador",
-    aliases: ["maquina", "machine", "machines"],
+    aliases: ["maquina","machine","machines"],
   },
+
   {
     comando: "/combustiveis",
-    descricao: "Abre o menu de combustíveis das máquinas. Subcomandos: help e lista; admin: give <player|all> <combustivel> <quantia>. Aliases: /combustivel, /fuel, /fuels.",
-    uso: "/combustiveis [help|lista|give <player|all> <combustivel> <quantia>]",
+    descricao: "Abre o menu de combustíveis das máquinas. Subcomandos: help e lista. Aliases: /combustivel, /fuel, /fuels.",
+    uso: "/combustiveis [help|lista]",
     categoria: "🏭 Máquinas",
     permissao: "Jogador",
-    aliases: ["combustivel", "fuel", "fuels"],
+    aliases: ["combustivel","fuel","fuels"],
   },
+
   {
     comando: "/limitemaquinas",
-    descricao: "Mostra o seu limite de máquinas. Use /limitemaquinas <player>, top ou help; admin: give, givemaquina, remove, add e set. Aliases: /maquinalimite.",
-    uso: "/limitemaquinas [player|top|help|give|givemaquina|remove|add|set]",
+    descricao: "Mostra o seu limite de máquinas. Use /limitemaquinas <player>, top ou help. Aliases: /maquinalimite.",
+    uso: "/limitemaquinas [player|top|help]",
     categoria: "🏭 Máquinas",
     permissao: "Jogador",
     aliases: ["maquinalimite"],
   },
+
   {
     comando: "/drops",
     descricao: "Abre o menu de drops das máquinas.",
@@ -620,7 +545,6 @@ export const rankupComandos: Comando[] = [
     permissao: "Jogador",
   },
 
-  // 🏰 Dungeons
   {
     comando: "/dungeon",
     descricao: "Entra na dungeon (arena de bosses). Atalho para o warp boss.",
@@ -628,6 +552,7 @@ export const rankupComandos: Comando[] = [
     categoria: "🏰 Dungeons",
     permissao: "Jogador",
   },
+
   {
     comando: "/arenaboss",
     descricao: "Entra na arena de bosses. Atalho para o warp boss.",
@@ -635,6 +560,7 @@ export const rankupComandos: Comando[] = [
     categoria: "🏰 Dungeons",
     permissao: "Jogador",
   },
+
   {
     comando: "/dungeonmenu",
     descricao: "Abre o menu de horários e informações das dungeons.",
@@ -642,6 +568,7 @@ export const rankupComandos: Comando[] = [
     categoria: "🏰 Dungeons",
     permissao: "Jogador",
   },
+
   {
     comando: "/mercadogalactico",
     descricao: "Abre o Mercado Galáctico, onde as recompensas das dungeons podem ser trocadas. Atalho para o warp mercadogalactico.",
@@ -649,42 +576,34 @@ export const rankupComandos: Comando[] = [
     categoria: "🏰 Dungeons",
     permissao: "Jogador",
   },
-  {
-    comando: "/bossarena",
-    descricao: "Comando administrativo da Boss Arena (yBossArena). Subcomandos: criar, editar, deletar <boss> e daramuleto. Aliases: /ba.",
-    uso: "/bossarena <criar|editar|deletar <boss>|daramuleto>",
-    categoria: "🏰 Dungeons",
-    permissao: "Admin",
-    aliases: ["ba"],
-  },
 
-  // 🐟 Pesca
   {
     comando: "/pesca",
-    descricao: "Abre o menu de pesca ou vai para a área de pesca. Subcomandos: ir, sair e peixes; admin: setspawn, setsaida, iniciartorneio, parartorneio, givebooster e givefish. Aliases: /pescaria, /fish, /fishing.",
-    uso: "/pesca [ir|sair|peixes|setspawn|setsaida|iniciartorneio|parartorneio|givebooster|givefish]",
+    descricao: "Abre o menu de pesca ou vai para a área de pesca. Subcomandos: ir, sair e peixes. Aliases: /pescaria, /fish, /fishing.",
+    uso: "/pesca [ir|sair|peixes]",
     categoria: "🐟 Pesca",
     permissao: "Jogador",
-    aliases: ["pescaria", "fish", "fishing"],
+    aliases: ["pescaria","fish","fishing"],
   },
+
   {
     comando: "/corais",
-    descricao: "Mostra os seus Corais ou os de outro jogador. Use /corais enviar <player> <quantia> para transferir; admin: give, add, set e remove. Aliases: /coral.",
-    uso: "/corais [player|enviar <player> <quantia>|give|add|set|remove]",
+    descricao: "Mostra os seus Corais ou os de outro jogador. Use /corais enviar <player> <quantia> para transferir. Aliases: /coral.",
+    uso: "/corais [player|enviar <player> <quantia>]",
     categoria: "🐟 Pesca",
     permissao: "Jogador",
     aliases: ["coral"],
   },
 
-  // 👹 Bosses e Arenas
   {
     comando: "/boss",
-    descricao: "Abre o menu de bosses (yStackBosses). Subcomandos: armazem, top e amuletos; admin: giveboss, givematadora e giveamuleto. Aliases: /bosses.",
-    uso: "/boss [armazem|top|amuletos|giveboss|givematadora|giveamuleto]",
+    descricao: "Abre o menu de bosses (yStackBosses). Subcomandos: armazem, top e amuletos. Aliases: /bosses.",
+    uso: "/boss [armazem|top|amuletos]",
     categoria: "👹 Bosses e Arenas",
     permissao: "Jogador",
     aliases: ["bosses"],
   },
+
   {
     comando: "/matadoras",
     descricao: "Abre o menu de Matadoras de Boss (DeluxeMenus), com espadas e upgrades. Aliases: /matadora.",
@@ -693,22 +612,25 @@ export const rankupComandos: Comando[] = [
     permissao: "Jogador",
     aliases: ["matadora"],
   },
+
   {
     comando: "/x1",
-    descricao: "Abre o menu de X1 (duelos 1v1). Subcomandos: desafiar, aceitar, negar, cancelar, camarote, saircamarote, arenas, top e stats; admin: setpos1, setpos2, setsaida, setcamarote, setitens, itenssetados, info, reload e admin. Aliases: /1v1, /desafio, /duelo.",
-    uso: "/x1 <desafiar|aceitar|negar|cancelar|camarote|saircamarote|arenas|top|stats|admin>",
+    descricao: "Abre o menu de X1 (duelos 1v1). Subcomandos: desafiar, aceitar, negar, cancelar, camarote, saircamarote, arenas, top e stats. Aliases: /1v1, /desafio, /duelo.",
+    uso: "/x1 <desafiar|aceitar|negar|cancelar|camarote|saircamarote|arenas|top|stats>",
     categoria: "👹 Bosses e Arenas",
     permissao: "Jogador",
-    aliases: ["1v1", "desafio", "duelo"],
+    aliases: ["1v1","desafio","duelo"],
   },
+
   {
     comando: "/chain",
-    descricao: "Abre o menu ou entra na Arena Chain (treino). Subcomandos: entrar, sair, arenas, kits e ajuda; admin: arenasadmin, criararena, delarena, criarkit, delkit, setnpc e delnpc. Aliases: /arenachain, /treino.",
-    uso: "/chain [entrar|sair|arenas|kits|ajuda|arenasadmin|criararena|delarena|criarkit|delkit|setnpc|delnpc]",
+    descricao: "Abre o menu ou entra na Arena Chain (treino). Subcomandos: entrar, sair, arenas, kits e ajuda. Aliases: /arenachain, /treino.",
+    uso: "/chain [entrar|sair|arenas|kits|ajuda]",
     categoria: "👹 Bosses e Arenas",
     permissao: "Jogador",
-    aliases: ["arenachain", "treino"],
+    aliases: ["arenachain","treino"],
   },
+
   {
     comando: "/arena",
     descricao: "Abre o menu de Arenas (DeluxeMenus). Aliases: /arenas.",
@@ -717,6 +639,7 @@ export const rankupComandos: Comando[] = [
     permissao: "Jogador",
     aliases: ["arenas"],
   },
+
   {
     comando: "/gladiador",
     descricao: "Entra ou sai do evento Gladiador. Use /gladiador sair para deixar o evento.",
@@ -725,7 +648,6 @@ export const rankupComandos: Comando[] = [
     permissao: "Jogador",
   },
 
-  // 💬 Comunicação e Social
   {
     comando: "/g",
     descricao: "Envia uma mensagem no canal global do servidor (nChat).",
@@ -733,6 +655,7 @@ export const rankupComandos: Comando[] = [
     categoria: "💬 Comunicação e Social",
     permissao: "Jogador",
   },
+
   {
     comando: "/l",
     descricao: "Envia uma mensagem no canal local, visível apenas para jogadores em um raio de 100 blocos (nChat).",
@@ -740,6 +663,7 @@ export const rankupComandos: Comando[] = [
     categoria: "💬 Comunicação e Social",
     permissao: "Jogador",
   },
+
   {
     comando: "/msg",
     descricao: "Envia uma mensagem privada para um jogador. Aliases: /tell.",
@@ -748,6 +672,7 @@ export const rankupComandos: Comando[] = [
     permissao: "Jogador",
     aliases: ["tell"],
   },
+
   {
     comando: "/r",
     descricao: "Responde à última mensagem privada recebida.",
@@ -755,6 +680,7 @@ export const rankupComandos: Comando[] = [
     categoria: "💬 Comunicação e Social",
     permissao: "Jogador",
   },
+
   {
     comando: "/chat",
     descricao: "Abre ou alterna as configurações do chat.",
@@ -762,6 +688,7 @@ export const rankupComandos: Comando[] = [
     categoria: "💬 Comunicação e Social",
     permissao: "Jogador",
   },
+
   {
     comando: "/clan",
     descricao: "Abre o menu de clãs (SimpleClans) para criar, gerenciar e consultar clãs.",
@@ -769,14 +696,16 @@ export const rankupComandos: Comando[] = [
     categoria: "💬 Comunicação e Social",
     permissao: "Jogador",
   },
+
   {
     comando: "/correio",
-    descricao: "Abre o Correio, onde você recebe encomendas e recompensas (limite de 40 encomendas). Subcomandos: ajuda e enviar; admin: enviartodos, enviargrupo, give, giveall, givegrupo, recompensas, grupos, categorias, setnpc e delnpc. Aliases: /correios, /encomendas, /courier.",
-    uso: "/correio [ajuda|enviar|enviartodos|enviargrupo|give|giveall|givegrupo|recompensas|grupos|categorias|setnpc|delnpc]",
+    descricao: "Abre o Correio, onde você recebe encomendas e recompensas (limite de 40 encomendas). Subcomandos: ajuda e enviar. Aliases: /correios, /encomendas, /courier.",
+    uso: "/correio [ajuda|enviar]",
     categoria: "💬 Comunicação e Social",
     permissao: "Jogador",
-    aliases: ["correios", "encomendas", "courier"],
+    aliases: ["correios","encomendas","courier"],
   },
+
   {
     comando: "/ec",
     descricao: "Abre o seu Ender Chest. Aliases: /enderchest.",
@@ -785,6 +714,7 @@ export const rankupComandos: Comando[] = [
     permissao: "Jogador",
     aliases: ["enderchest"],
   },
+
   {
     comando: "/sugestao",
     descricao: "Envia uma sugestão para a equipe do servidor.",
@@ -792,30 +722,32 @@ export const rankupComandos: Comando[] = [
     categoria: "💬 Comunicação e Social",
     permissao: "Jogador",
   },
+
   {
     comando: "/suporte",
     descricao: "Solicita atendimento à equipe do servidor (abre um ticket de suporte). Aliases: /atendimento, /solicitaratendimento, /suportestaff.",
     uso: "/suporte [motivo]",
     categoria: "💬 Comunicação e Social",
     permissao: "Jogador",
-    aliases: ["atendimento", "solicitaratendimento", "suportestaff"],
+    aliases: ["atendimento","solicitaratendimento","suportestaff"],
   },
 
-  // 💰 Economia e Lojas
   {
     comando: "/money",
-    descricao: "Mostra o seu saldo de Money ou o de outro jogador. Use /money pay <player> <valor> (ou pagar) para pagar, transactions para ver o histórico e top para o ranking; admin: add, remove e set.",
-    uso: "/money [player|pay <player> <valor>|transactions|top|add|remove|set]",
+    descricao: "Mostra o seu saldo de Money ou o de outro jogador. Use /money pay <player> <valor> (ou pagar) para pagar, transactions para ver o histórico e top para o ranking.",
+    uso: "/money [player|pay <player> <valor>|transactions|top]",
     categoria: "💰 Economia e Lojas",
     permissao: "Jogador",
   },
+
   {
     comando: "/cash",
-    descricao: "Mostra o seu saldo de Cash ou o de outro jogador. Use /cash pay <player> <valor> para pagar, transactions para o histórico e top para o ranking; admin: add, remove e set.",
-    uso: "/cash [player|pay <player> <valor>|transactions|top|add|remove|set]",
+    descricao: "Mostra o seu saldo de Cash ou o de outro jogador. Use /cash pay <player> <valor> para pagar, transactions para o histórico e top para o ranking.",
+    uso: "/cash [player|pay <player> <valor>|transactions|top]",
     categoria: "💰 Economia e Lojas",
     permissao: "Jogador",
   },
+
   {
     comando: "/banco",
     descricao: "Abre o Banco (yBanco), com rendimento da Selic, cheque e saques. Aliases: /bank.",
@@ -824,6 +756,7 @@ export const rankupComandos: Comando[] = [
     permissao: "Jogador",
     aliases: ["bank"],
   },
+
   {
     comando: "/bolsa",
     descricao: "Abre a Bolsa de valores (yBolsa), com cotações entre 70 e 120 e atualização a cada 1 hora.",
@@ -831,14 +764,16 @@ export const rankupComandos: Comando[] = [
     categoria: "💰 Economia e Lojas",
     permissao: "Jogador",
   },
+
   {
     comando: "/leilao",
-    descricao: "Abre o Leilão (yLeilao) para anunciar e comprar itens. Duração de 30 minutos e taxa de 10%; admin: setnpc e delnpc. Aliases: /auction.",
-    uso: "/leilao [setnpc|delnpc]",
+    descricao: "Abre o Leilão (yLeilao) para anunciar e comprar itens. Duração de 30 minutos e taxa de 10%. Aliases: /auction.",
+    uso: "/leilao",
     categoria: "💰 Economia e Lojas",
     permissao: "Jogador",
     aliases: ["auction"],
   },
+
   {
     comando: "/shop",
     descricao: "Abre a loja principal do servidor (ShopGUIPlus), com categorias de Armaduras, Blocos, Decoração, Drops, Corantes, Farm, Comida, Diversos, Minérios e Ferramentas. Aliases: /loja.",
@@ -847,6 +782,7 @@ export const rankupComandos: Comando[] = [
     permissao: "Jogador",
     aliases: ["loja"],
   },
+
   {
     comando: "/yshop",
     descricao: "Abre a loja yShop.",
@@ -854,6 +790,7 @@ export const rankupComandos: Comando[] = [
     categoria: "💰 Economia e Lojas",
     permissao: "Jogador",
   },
+
   {
     comando: "/mercado",
     descricao: "Abre o mercado do yShop. Use /mercado cash para ver a categoria de Cash.",
@@ -861,14 +798,16 @@ export const rankupComandos: Comando[] = [
     categoria: "💰 Economia e Lojas",
     permissao: "Jogador",
   },
+
   {
     comando: "/lojatokens",
     descricao: "Abre a loja de Tokens. Aliases: /shoptokens, /tokensshop, /tokenshop, /tokensloja.",
     uso: "/lojatokens",
     categoria: "💰 Economia e Lojas",
     permissao: "Jogador",
-    aliases: ["shoptokens", "tokensshop", "tokenshop", "tokensloja"],
+    aliases: ["shoptokens","tokensshop","tokenshop","tokensloja"],
   },
+
   {
     comando: "/shopcash",
     descricao: "Abre a loja de Cash.",
@@ -876,6 +815,7 @@ export const rankupComandos: Comando[] = [
     categoria: "💰 Economia e Lojas",
     permissao: "Jogador",
   },
+
   {
     comando: "/shopvip",
     descricao: "Abre a loja de VIPs (DeluxeMenus).",
@@ -883,6 +823,7 @@ export const rankupComandos: Comando[] = [
     categoria: "💰 Economia e Lojas",
     permissao: "Jogador",
   },
+
   {
     comando: "/shopboosters",
     descricao: "Abre a loja de Boosters.",
@@ -890,6 +831,7 @@ export const rankupComandos: Comando[] = [
     categoria: "💰 Economia e Lojas",
     permissao: "Jogador",
   },
+
   {
     comando: "/shoptags",
     descricao: "Abre a loja de Tags.",
@@ -897,6 +839,7 @@ export const rankupComandos: Comando[] = [
     categoria: "💰 Economia e Lojas",
     permissao: "Jogador",
   },
+
   {
     comando: "/shoparmor",
     descricao: "Abre a loja de Armaduras.",
@@ -904,6 +847,7 @@ export const rankupComandos: Comando[] = [
     categoria: "💰 Economia e Lojas",
     permissao: "Jogador",
   },
+
   {
     comando: "/lojagod",
     descricao: "Abre a Loja God.",
@@ -911,14 +855,16 @@ export const rankupComandos: Comando[] = [
     categoria: "💰 Economia e Lojas",
     permissao: "Jogador",
   },
+
   {
     comando: "/cactos",
     descricao: "Abre a loja de Torres de Cactos, com níveis de 1 a 5. Aliases: /cactus, /shopcacto, /cacto, /shopcactos, /shopcactus, /cactu.",
     uso: "/cactos",
     categoria: "💰 Economia e Lojas",
     permissao: "Jogador",
-    aliases: ["cactus", "shopcacto", "cacto", "shopcactos", "shopcactus", "cactu"],
+    aliases: ["cactus","shopcacto","cacto","shopcactos","shopcactus","cactu"],
   },
+
   {
     comando: "/pshop",
     descricao: "Abre a sua loja de jogador (PlayerShopGUIPlus). Aliases: /playershop.",
@@ -927,14 +873,16 @@ export const rankupComandos: Comando[] = [
     permissao: "Jogador",
     aliases: ["playershop"],
   },
+
   {
     comando: "/ychestshop",
     descricao: "Abre o menu do ChestShop (yChestShop). Aliases: /chestshop, /cs.",
     uso: "/ychestshop",
     categoria: "💰 Economia e Lojas",
     permissao: "Jogador",
-    aliases: ["chestshop", "cs"],
+    aliases: ["chestshop","cs"],
   },
+
   {
     comando: "/shopsite",
     descricao: "Abre a loja oficial do site do servidor. Aliases: /lojasite.",
@@ -943,6 +891,7 @@ export const rankupComandos: Comando[] = [
     permissao: "Jogador",
     aliases: ["lojasite"],
   },
+
   {
     comando: "/comprarsite",
     descricao: "Abre a página de compras no site do servidor. Aliases: /buysite.",
@@ -951,14 +900,16 @@ export const rankupComandos: Comando[] = [
     permissao: "Jogador",
     aliases: ["buysite"],
   },
+
   {
     comando: "/virtualshop",
     descricao: "Abre a Loja Virtual. Aliases: /shopvirtual, /lojavirtual, /virtualloja.",
     uso: "/virtualshop",
     categoria: "💰 Economia e Lojas",
     permissao: "Jogador",
-    aliases: ["shopvirtual", "lojavirtual", "virtualloja"],
+    aliases: ["shopvirtual","lojavirtual","virtualloja"],
   },
+
   {
     comando: "/economia",
     descricao: "Abre o menu com os valores da economia do servidor (DeluxeMenus).",
@@ -966,21 +917,24 @@ export const rankupComandos: Comando[] = [
     categoria: "💰 Economia e Lojas",
     permissao: "Jogador",
   },
+
   {
     comando: "/armazem",
-    descricao: "Abre o Armazém (yArmazem), que guarda itens e vende recursos automaticamente. Limite de 50.000 itens, com bônus para membros e VIPs; funciona apenas no plot. Subcomandos: ajuda; admin: reload, add, set, remove, givelimitevenda e givelimitearmazem.",
-    uso: "/armazem [ajuda|reload|add|set|remove|givelimitevenda|givelimitearmazem]",
+    descricao: "Abre o Armazém (yArmazem), que guarda itens e vende recursos automaticamente. Limite de 50.000 itens, com bônus para membros e VIPs; funciona apenas no plot. Subcomando: ajuda.",
+    uso: "/armazem [ajuda]",
     categoria: "💰 Economia e Lojas",
     permissao: "Jogador",
   },
+
   {
     comando: "/multas",
-    descricao: "Abre o menu de Multas (yMultas). Subcomandos: pagar, historico e top; admin: aplicar, remover, cofre e reload. Aliases: /multa, /ymultas.",
-    uso: "/multas [pagar|historico|top|aplicar|remover|cofre|reload]",
+    descricao: "Abre o menu de Multas (yMultas). Subcomandos: pagar, historico e top. Aliases: /multa, /ymultas.",
+    uso: "/multas [pagar|historico|top]",
     categoria: "💰 Economia e Lojas",
     permissao: "Jogador",
-    aliases: ["multa", "ymultas"],
+    aliases: ["multa","ymultas"],
   },
+
   {
     comando: "/police",
     descricao: "Abre o menu policial (yContrabando). Subcomandos: inspect [jogador] e leave. Aliases: /policia.",
@@ -989,16 +943,7 @@ export const rankupComandos: Comando[] = [
     permissao: "Jogador",
     aliases: ["policia"],
   },
-  {
-    comando: "/policeadmin",
-    descricao: "Gerencia a polícia (yContrabando). Admin: reload, add, remove, give e baton give. Aliases: /policiaadmin.",
-    uso: "/policeadmin <reload|add|remove|give|baton give>",
-    categoria: "💰 Economia e Lojas",
-    permissao: "Admin",
-    aliases: ["policiaadmin"],
-  },
 
-  // 📊 Informações
   {
     comando: "/top",
     descricao: "Abre os rankings do servidor. Categorias: prestigio, money, banco, tempoonline, bossmortos e blocosquebrados. Aliases: /tops.",
@@ -1007,6 +952,7 @@ export const rankupComandos: Comando[] = [
     permissao: "Jogador",
     aliases: ["tops"],
   },
+
   {
     comando: "/ytops",
     descricao: "Abre os rankings do yTops.",
@@ -1014,30 +960,25 @@ export const rankupComandos: Comando[] = [
     categoria: "📊 Informações",
     permissao: "Jogador",
   },
+
   {
     comando: "/topentity",
-    descricao: "Mostra o ranking de entidades (mobs) do servidor. Admin: set e delete. Aliases: /topentidade, /topnpc.",
-    uso: "/topentity [set|delete]",
+    descricao: "Mostra o ranking de entidades (mobs) do servidor. Aliases: /topentidade, /topnpc.",
+    uso: "/topentity",
     categoria: "📊 Informações",
     permissao: "Jogador",
-    aliases: ["topentidade", "topnpc"],
+    aliases: ["topentidade","topnpc"],
   },
-  {
-    comando: "/topholo",
-    descricao: "Gerencia os hologramas dos rankings (admin). Aliases: /topholograma, /tophologram.",
-    uso: "/topholo",
-    categoria: "📊 Informações",
-    permissao: "Admin",
-    aliases: ["topholograma", "tophologram"],
-  },
+
   {
     comando: "/skill",
-    descricao: "Abre o menu de habilidades (mcMMO). Subcomandos: abilities, top e requirements; admin: givexp, addxp, removexp, setxp, booster e reload. Aliases: /stats, /stat, /skills, /habilidades, /habilidade.",
-    uso: "/skill [abilities|top|requirements|givexp|addxp|removexp|setxp|booster|reload]",
+    descricao: "Abre o menu de habilidades (mcMMO). Subcomandos: abilities, top e requirements. Aliases: /stats, /stat, /skills, /habilidades, /habilidade.",
+    uso: "/skill [abilities|top|requirements]",
     categoria: "📊 Informações",
     permissao: "Jogador",
-    aliases: ["stats", "stat", "skills", "habilidades", "habilidade"],
+    aliases: ["stats","stat","skills","habilidades","habilidade"],
   },
+
   {
     comando: "/mctop",
     descricao: "Mostra o ranking de habilidades do mcMMO. Aliases: /skilltop.",
@@ -1046,23 +987,24 @@ export const rankupComandos: Comando[] = [
     permissao: "Jogador",
     aliases: ["skilltop"],
   },
+
   {
     comando: "/emprego",
-    descricao: "Abre o menu de Empregos (yEmpregos). Subcomandos: entrar, sair, progresso, top e historico; admin: iniciar, global e reload. Aliases: /empregos, /job, /jobs, /turnos, /turno, /turn.",
-    uso: "/emprego [entrar|sair|progresso|top|historico|iniciar|global|reload]",
+    descricao: "Abre o menu de Empregos (yEmpregos). Subcomandos: entrar, sair, progresso, top e historico. Aliases: /empregos, /job, /jobs, /turnos, /turno, /turn.",
+    uso: "/emprego [entrar|sair|progresso|top|historico]",
     categoria: "📊 Informações",
     permissao: "Jogador",
-    aliases: ["empregos", "job", "jobs", "turnos", "turno", "turn"],
+    aliases: ["empregos","job","jobs","turnos","turno","turn"],
   },
+
   {
     comando: "/mito",
-    descricao: "Abre ou consulta o ranking do Mito. Subcomando: top; admin: set, random, setnpc, delnpc e reload.",
-    uso: "/mito [top|set|random|setnpc|delnpc|reload]",
+    descricao: "Abre ou consulta o ranking do Mito. Subcomando: top.",
+    uso: "/mito [top]",
     categoria: "📊 Informações",
     permissao: "Jogador",
   },
 
-  // 🧭 Teleporte e Navegação
   {
     comando: "/spawn",
     descricao: "Teleporta você para o spawn do servidor.",
@@ -1070,6 +1012,7 @@ export const rankupComandos: Comando[] = [
     categoria: "🧭 Teleporte e Navegação",
     permissao: "Jogador",
   },
+
   {
     comando: "/tpa",
     descricao: "Envia um pedido de teleporte para outro jogador.",
@@ -1077,6 +1020,7 @@ export const rankupComandos: Comando[] = [
     categoria: "🧭 Teleporte e Navegação",
     permissao: "Jogador",
   },
+
   {
     comando: "/tpaccept",
     descricao: "Aceita um pedido de teleporte recebido.",
@@ -1084,6 +1028,7 @@ export const rankupComandos: Comando[] = [
     categoria: "🧭 Teleporte e Navegação",
     permissao: "Jogador",
   },
+
   {
     comando: "/tpdeny",
     descricao: "Recusa um pedido de teleporte recebido.",
@@ -1091,32 +1036,34 @@ export const rankupComandos: Comando[] = [
     categoria: "🧭 Teleporte e Navegação",
     permissao: "Jogador",
   },
+
   {
     comando: "/locais",
     descricao: "Abre a lista de warps ou teleporta para um local. Use /locais <warp>. Aliases: /warp, /warps.",
     uso: "/locais [warp]",
     categoria: "🧭 Teleporte e Navegação",
     permissao: "Jogador",
-    aliases: ["warp", "warps"],
+    aliases: ["warp","warps"],
   },
 
-  // 🫧 Spawners
   {
     comando: "/sshop",
-    descricao: "Abre a loja de Spawners (ySpawnersShop). Admin: givelimite e reload. Aliases: /spawnersshop, /spawners, /shopspawners, /spawnershop, /shopspawner.",
-    uso: "/sshop [givelimite|reload]",
+    descricao: "Abre a loja de Spawners (ySpawnersShop). Aliases: /spawnersshop, /spawners, /shopspawners, /spawnershop, /shopspawner.",
+    uso: "/sshop",
     categoria: "🫧 Spawners",
     permissao: "Jogador",
-    aliases: ["spawnersshop", "spawners", "shopspawners", "spawnershop", "shopspawner"],
+    aliases: ["spawnersshop","spawners","shopspawners","spawnershop","shopspawner"],
   },
+
   {
     comando: "/limite",
-    descricao: "Mostra o seu limite de spawners. Use /limite <player>, top ou help; admin: set, add, remove e send. Aliases: /limites.",
-    uso: "/limite [player|top|help|set|add|remove|send]",
+    descricao: "Mostra o seu limite de spawners. Use /limite <player>, top ou help. Aliases: /limites.",
+    uso: "/limite [player|top|help]",
     categoria: "🫧 Spawners",
     permissao: "Jogador",
     aliases: ["limites"],
   },
+
   {
     comando: "/redutor",
     descricao: "Usa a Máquina do Tempo (Redutor), que reduz em 1 hora o tempo de liberação dos spawners.",
@@ -1124,13 +1071,15 @@ export const rankupComandos: Comando[] = [
     categoria: "🫧 Spawners",
     permissao: "Jogador",
   },
+
   {
     comando: "/limitdrop",
-    descricao: "Mostra ou gerencia o seu limite de drops de spawner. Use /limitdrop <player>, set, add, remove, send ou help.",
-    uso: "/limitdrop [player|set|add|remove|send|help]",
+    descricao: "Mostra o seu limite de drops de spawner. Use /limitdrop <player> ou help.",
+    uso: "/limitdrop [player|help]",
     categoria: "🫧 Spawners",
     permissao: "Jogador",
   },
+
   {
     comando: "/spawnerbooster",
     descricao: "Ativa um Booster de Drops de Spawner (+30% de bônus de venda) ou mostra o tempo restante do booster ativo.",
@@ -1138,16 +1087,7 @@ export const rankupComandos: Comando[] = [
     categoria: "🫧 Spawners",
     permissao: "Jogador",
   },
-  {
-    comando: "/spawnersadmin",
-    descricao: "Comando administrativo do ySpawners. Subcomandos: top, givespawner <player> <spawner> <quantia>, givelimitstack <player> <quantia> e givelimitdrop <player> <quantia>. Aliases: /spawneradmin.",
-    uso: "/spawnersadmin <top|givespawner|givelimitstack|givelimitdrop>",
-    categoria: "🫧 Spawners",
-    permissao: "Admin",
-    aliases: ["spawneradmin"],
-  },
 
-  // 🛠️ Utilidades
   {
     comando: "/menu",
     descricao: "Abre o menu principal do servidor.",
@@ -1155,6 +1095,7 @@ export const rankupComandos: Comando[] = [
     categoria: "🛠️ Utilidades",
     permissao: "Jogador",
   },
+
   {
     comando: "/ajuda",
     descricao: "Abre o menu de ajuda do servidor.",
@@ -1162,6 +1103,7 @@ export const rankupComandos: Comando[] = [
     categoria: "🛠️ Utilidades",
     permissao: "Jogador",
   },
+
   {
     comando: "/site",
     descricao: "Mostra o link do site oficial do servidor.",
@@ -1169,6 +1111,7 @@ export const rankupComandos: Comando[] = [
     categoria: "🛠️ Utilidades",
     permissao: "Jogador",
   },
+
   {
     comando: "/kit",
     descricao: "Abre o menu de kits ou resgata um kit específico. Exemplo: /kit kitinicial. Aliases: /kits.",
@@ -1177,6 +1120,7 @@ export const rankupComandos: Comando[] = [
     permissao: "Jogador",
     aliases: ["kits"],
   },
+
   {
     comando: "/craft",
     descricao: "Abre a mesa de trabalho (workbench) em qualquer lugar. Atalho para /cmi workbench. Aliases: /wb.",
@@ -1185,6 +1129,7 @@ export const rankupComandos: Comando[] = [
     permissao: "Jogador",
     aliases: ["wb"],
   },
+
   {
     comando: "/heal",
     descricao: "Restaura a sua vida (ou de outro jogador, se tiver permissão).",
@@ -1192,6 +1137,7 @@ export const rankupComandos: Comando[] = [
     categoria: "🛠️ Utilidades",
     permissao: "Jogador",
   },
+
   {
     comando: "/feed",
     descricao: "Restaura a sua fome (ou de outro jogador, se tiver permissão).",
@@ -1199,27 +1145,7 @@ export const rankupComandos: Comando[] = [
     categoria: "🛠️ Utilidades",
     permissao: "Jogador",
   },
-  {
-    comando: "/limpar",
-    descricao: "Limpa o chat para todos os jogadores (admin). Atalho para /chat clearchat.",
-    uso: "/limpar",
-    categoria: "🛠️ Utilidades",
-    permissao: "Admin",
-  },
-  {
-    comando: "/travar",
-    descricao: "Trava o chat (mute) para os jogadores (admin). Atalho para /cmi mutechat.",
-    uso: "/travar",
-    categoria: "🛠️ Utilidades",
-    permissao: "Admin",
-  },
-  {
-    comando: "/destravar",
-    descricao: "Destrava o chat (unmute) para os jogadores (admin). Atalho para /cmi unmutechat.",
-    uso: "/destravar",
-    categoria: "🛠️ Utilidades",
-    permissao: "Admin",
-  },
+
   {
     comando: "/cores",
     descricao: "Abre o menu de cores do chat (CMI Colors). Atalho para /cmi colors.",
@@ -1227,27 +1153,21 @@ export const rankupComandos: Comando[] = [
     categoria: "🛠️ Utilidades",
     permissao: "Jogador",
   },
+
   {
     comando: "/lixeiro",
-    descricao: "Abre o menu do Lixeiro. Admin: /lixeiro forcar e /lixeiro reload.",
-    uso: "/lixeiro [forcar|reload]",
+    descricao: "Abre o menu do Lixeiro.",
+    uso: "/lixeiro",
     categoria: "🛠️ Utilidades",
     permissao: "Jogador",
   },
+
   {
     comando: "/trash",
     descricao: "Abre a lixeira para descartar itens. Aliases: /trashcan, /lixeira, /lixo.",
     uso: "/trash",
     categoria: "🛠️ Utilidades",
     permissao: "Jogador",
-    aliases: ["trashcan", "lixeira", "lixo"],
-  },
-  {
-    comando: "/stackdrops",
-    descricao: "Recarrega as configurações de empilhamento de drops (admin). Aliases: /stackdrop.",
-    uso: "/stackdrops reload",
-    categoria: "🛠️ Utilidades",
-    permissao: "Admin",
-    aliases: ["stackdrop"],
+    aliases: ["trashcan","lixeira","lixo"],
   },
 ];

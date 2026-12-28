@@ -162,7 +162,6 @@ O **Mercado Galáctico** (`/mercadogalactico`) é o villager onde os **Fragmento
 | `/arenaboss` | Entra na arena de bosses (atalho para o warp `boss`). |
 | `/dungeonmenu` | Abre o menu com horários e informações das dungeons. |
 | `/mercadogalactico` | Abre o Mercado Galáctico para trocar Fragmentos de Spawner. |
-| `/bossarena` (alias `/ba`) | Comando administrativo da Boss Arena: `criar`, `editar`, `deletar <boss>` e `daramuleto`. |
 | `/spawn` | Sai da Dungeon. |
 
 ## Relação com os outros sistemas

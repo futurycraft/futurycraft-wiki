@@ -82,8 +82,8 @@ Os peixes são classificados em **Normal, Incomum, Raro, Épico e Lendário**. C
 
 ## Corais e comandos
 
-- `/pesca` — abre o menu de pesca. Subcomandos: `ir`, `sair`, `peixes`; admin: `setspawn`, `setsaida`, `iniciartorneio`, `parartorneio`, `givebooster`, `givefish`.
-- `/corais` (alias `/coral`) — mostra seus Corais. Use `/corais <jogador>` para ver outro jogador e `/corais enviar <jogador> <quantia>` para transferir; admin: `give`, `add`, `set`, `remove`.
+- `/pesca` — abre o menu de pesca. Subcomandos: `ir`, `sair` e `peixes`.
+- `/corais` (alias `/coral`) — mostra seus Corais. Use `/corais <jogador>` para ver outro jogador e `/corais enviar <jogador> <quantia>` para transferir.
 - `/sair`, `/spawn`, `/exit` — saem da área de pesca.
 - O item **Sair da pesca** (barreira) no menu também encerra a pesca.
 

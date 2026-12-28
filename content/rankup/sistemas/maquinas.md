@@ -56,7 +56,7 @@ A loja `/combustiveis` vende **Gasolina (50 litros)** por **R$ 100 de Money** (a
 - Para abastecer, segure o combustível e **clique na máquina**.
 - O combustível é **compactado automaticamente**.
 - Capacidade inicial do tanque: **25 litros**, aumentável com o upgrade de Capacidade.
-- Comandos de combustível: `/combustiveis` abre a loja; `/combustiveis help` e `/combustiveis lista` mostram ajuda e a lista; admin pode usar `/combustiveis give <jogador/all> <combustível> <quantia> [true/false]`.
+- Comandos de combustível: `/combustiveis` abre a loja; `/combustiveis help` e `/combustiveis lista` mostram a ajuda e a lista de combustíveis.
 
 ## Como as máquinas funcionam
 

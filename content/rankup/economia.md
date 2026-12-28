@@ -56,7 +56,6 @@ Comandos de consulta: `/money`, `/cash`, `/blocos`, `/fragmentos`, `/corais`, `/
 - **Limites:** até **10 leilões ativos** e **1 anúncio por jogador**.
 - **Lances:** cada lance maior que o anterior acrescenta **+30 segundos** ao leilão.
 - **Blacklist:** itens como `STONE` e `LOG:0` não podem ser leiloados.
-- Admin: `/leilao setnpc` e `/leilao delnpc`.
 
 ## Armazém
 
@@ -84,7 +83,6 @@ O Armazém guarda itens e vende recursos automaticamente. Ele funciona apenas em
 | VIP Esmeralda | +50% |
 | VIP Supremo | +60% |
 
-Admin: `/armazem reload`, `add`, `set`, `remove`, `givelimitevenda` e `givelimitearmazem`.
 
 ## Correio
 
@@ -96,13 +94,12 @@ O Correio é onde você recebe recompensas, chaves, limites e itens enviados pel
 - **Envio entre jogadores:** desativado (`Encomendas ativar: false`).
 - **Categoria:** `cat1` — *Recompensas*.
 - Use o menu para recolher as encomendas; o inventário precisa ter espaço.
-- Admin: `/correio give`, `giveall`, `givegrupo`, `recompensas`, `grupos`, `categorias`, `setnpc`, `delnpc`, `enviartodos` e `enviargrupo`.
 
 ## Lixeira e limpeza
 
-- `/lixeiro` — abre o menu do Lixeiro. A limpeza remove itens do chão a cada **600 segundos (10 minutos)**, com avisos em **3, 2 e 1 segundo** antes. Admin: `/lixeiro forcar` e `/lixeiro reload`.
+- `/lixeiro` — abre o menu do Lixeiro. A limpeza remove itens do chão a cada **600 segundos (10 minutos)**, com avisos em **3, 2 e 1 segundo** antes.
 - `/trash` (aliases `/trashcan`, `/lixeira`, `/lixo`) — abre a lixeira para descartar itens.
-- `/clearplot` (alias `/limpador`) — abre o Limpador de Plot para limpar o terreno; admin: `/clearplot give [jogador] [quantia]` e `/clearplot reload`.
+- `/clearplot` (alias `/limpador`) — abre o Limpador de Plot para limpar o terreno.
 
 ## Multas e Contrabando
 
@@ -110,11 +107,11 @@ O Correio é onde você recebe recompensas, chaves, limites e itens enviados pel
 
 > **Comando:** `/multas` (aliases `/multa`, `/ymultas`).
 
-Abre o menu de multas. Subcomandos do jogador: `pagar`, `historico` e `top`; admin: `aplicar`, `remover`, `cofre` e `reload`.
+Abre o menu de multas. Subcomandos: `pagar`, `historico` e `top`.
 
 ### Contrabando e Polícia
 
-- `/police` (alias `/policia`) — abre o menu policial; subcomandos `inspect [jogador]` e `leave`. Admin: `/policeadmin` (`reload`, `add`, `remove`, `give`, `baton give`).
+- `/police` (alias `/policia`) — abre o menu policial; subcomandos `inspect [jogador]` e `leave`.
 - **Contrato de policial:** R$ 50.000 por **7 dias**, com até **10 oficiais** ativos; é possível renovar ou sair do cargo.
 - **Revista:** usa o **Bastão da Revista**, com alcance de **5 blocos**, duração de **5 segundos** e cooldown de **30 segundos**.
 - **Punição:** contrabando detectado é removido e gera multa por item; o policial recebe **20%** do valor da multa.
@@ -137,23 +134,22 @@ Horários dos eventos automáticos:
 | **Desembaralhe** | `/desembaralhe` (aliases `/desembaralhar`, `/unscramble`) | 00h · 06h · 12h · 18h |
 | **Quiz** | `/quiz` | — |
 
-O menu `/eventos` mostra a fila de eventos; admin pode usar `fila`, `ban`, `unban`, `banlist` e `reload`. O plugin **MiyukiEvents** também usa `/game` (aliases `/games`, `/evento`, `/events`, `/eventos`) com subcomandos `answer`, `join`, `leave`, `manage`, `start`, `stop`, `arena`, `kit`, `reward`, `reload` e `help`.
+O menu `/eventos` mostra os eventos automáticos e seus horários. O plugin **MiyukiEvents** também usa `/game` (aliases `/games`, `/evento`, `/events`, `/eventos`) com subcomandos `answer`, `join`, `leave` e `help`.
 
 ### Tempo online e missões
 
-- `/tempo` — mostra o tempo online e as recompensas disponíveis. As recompensas por tempo incluem boosters, máquinas, chaves, spawners, limites, VIP, Money e bosses. O ranking mostra o **top 7** (`TopLimite: 7`). Admin: `resetar <jogador>`, `setnpc`, `delnpc`.
-- `/missoes` (aliases `/mission`, `/missions`, `/missao`) — abre o menu de missões, com limite de **1.000** (`limit.max: 1000`). Subcomandos: `ajuda`, `<categoria>`; admin: `reload`.
+- `/tempo` — mostra o tempo online e as recompensas disponíveis. As recompensas por tempo incluem boosters, máquinas, chaves, spawners, limites, VIP, Money e bosses. O ranking mostra o **top 7** (`TopLimite: 7`).
+- `/missoes` (aliases `/mission`, `/missions`, `/missao`) — abre o menu de missões, com limite de **1.000** (`limit.max: 1000`). Subcomandos: `ajuda` e `<categoria>`.
 - `/passe` (aliases `/battlepass`, `/bp`, `/passedebatalha`, `/passebatalha`, `/pb`) — abre o **Passe de Batalha**, com missões e recompensas por temporada.
-- `/voto` (aliases `/vote`, `/votos`, `/yvoto`) — abre o menu de votação, com `armazem`, `historico`, `perfil` e `top`; admin: `dar` e `reload`.
+- `/voto` (aliases `/vote`, `/votos`, `/yvoto`) — abre o menu de votação, com `armazem`, `historico`, `perfil` e `top`.
 - `/bolao` (alias `/jackpot`) — abre o Bolão com prêmio acumulado.
 - `/loteria` (alias `/lottery`) — abre a Loteria.
 - `/mito` — abre ou consulta o ranking do Mito (`/mito top`).
 - `/top` (alias `/tops`) — rankings de prestígio, money, banco, tempo online, boss mortos e blocos quebrados.
 
-### Airdrop e Pinata
+### Airdrop
 
-- `/airdrop` (aliases `/ad`, `/yairdrop`) — abre o menu de Airdrops. A configuração permite **1 airdrop ativo**, expiração em **1.200 segundos**, captura em **30 segundos**, modo cooperativo para **5 jogadores** em um raio de **8 blocos** e mundo `world`. Subcomandos do jogador: `list`, `stats`, `missions`, `radar`, `compass`; admin: `start`, `stop`, `rain`, `combo`, `givekey`, `giveradar` e `reload`.
-- `/pinata` (alias `/pinhata`) — evento de Pinata administrado pela equipe; comandos admin: `setlocation`, `spawn` e `reload`.
+- `/airdrop` (aliases `/ad`, `/yairdrop`) — abre o menu de Airdrops. A configuração permite **1 airdrop ativo**, expiração em **1.200 segundos**, captura em **30 segundos**, modo cooperativo para **5 jogadores** em um raio de **8 blocos** e mundo `world`. Subcomandos: `list`, `stats`, `missions`, `radar` e `compass`.
 
 ## Lojas e menus
 

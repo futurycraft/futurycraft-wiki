@@ -122,13 +122,13 @@ Membros têm **+10% de bônus** nas plantações (`yplantacoes.bonus.membro`), a
 
 O sistema de **Espadas de Farm** tem espadas de **Lv.00 a Lv.70**, com **Looting/Pilhagem de 0 a 70**, inquebráveis e que **não atacam jogadores**. A espada usa a tag NBT `yEspadasFarm-Sword`, reconhecida pelos [Spawners](/rankup/sistemas/spawners).
 
-No menu `/sword` ficam disponíveis os encantamentos e melhorias da espada, incluindo **Sortudo**, **Sharpness**, **Divine**, **Kill-Stack** e **Reco Duplo**. Admin: `/sword give <jogador> <espada>` e `/sword givebook <jogador> <livro>`.
+No menu `/sword` ficam disponíveis os encantamentos e melhorias da espada, incluindo **Sortudo**, **Sharpness**, **Divine**, **Kill-Stack** e **Reco Duplo**.
 
 ## Torres de Cactos (`/torre`)
 
 > **Comando:** `/torre` (aliases `/torres`, `/tower`, `/towers`).
 
-As **Torres de Cactos** são estruturas automáticas de farm nos níveis **Lv.01 a Lv.05** (estruturas `torre01` a `torre05` e `cactus_tower`), com alturas de **5, 10, 15, 20 e 25 blocos**. Segure **Shift** para ver a pré-visualização e coloque sem Shift. A loja `/cactos` (aliases `/cactus`, `/shopcacto`, `/cacto`, `/shopcactos`, `/shopcactus`, `/cactu`) vende as torres de níveis 1 a 5. Admin: `/torre give <jogador> <torre>` e `/torre reload`.
+As **Torres de Cactos** são estruturas automáticas de farm nos níveis **Lv.01 a Lv.05** (estruturas `torre01` a `torre05` e `cactus_tower`), com alturas de **5, 10, 15, 20 e 25 blocos**. Segure **Shift** para ver a pré-visualização e coloque sem Shift. A loja `/cactos` (aliases `/cactus`, `/shopcacto`, `/cacto`, `/shopcactos`, `/shopcactus`, `/cactu`) vende as torres de níveis 1 a 5.
 
 ## Tokens de Farm — comandos
 
@@ -137,6 +137,5 @@ As **Torres de Cactos** são estruturas automáticas de farm nos níveis **Lv.01
 - `/token [jogador]` (alias `/tokens`) — mostra seus Tokens ou os de outro jogador.
 - `/farm <jogador>` — mostra os Tokens de outro jogador.
 - `/farm enviar <jogador> <quantia>` — transfere Tokens.
-- Admin: `/farm darenxada <jogador>`, `/farm add <jogador> <quantia>`, `/farm set <jogador> <quantia>` e `/farm remove <jogador> <quantia>`.
 
 Veja [Sistemas](/rankup/sistemas) para os demais sistemas do modo.

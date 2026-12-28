@@ -57,7 +57,7 @@ Cada spawner comprado gasta **1 Limite**. Os Limites chegam como item *Limite de
 - **Shift + botão direito** → compacta todos os limites do inventário em 1.
 
 > **Comando:** `/limite` (alias `/limites`).
-> `/limite <jogador>` mostra o limite de outro jogador; `/limite top` abre o ranking; `/limite help` mostra a ajuda. Admin: `/limite set`, `add`, `remove` e `send`.
+> `/limite <jogador>` mostra o limite de outro jogador; `/limite top` abre o ranking; `/limite help` mostra a ajuda.
 
 Fontes de Limites: [Pesca](/rankup/sistemas/pesca) (até +50 por pesca nas varas maiores), [Caixas](/rankup/caixas), recompensas de [rank](/rankup/recompensas), [tempo online](/rankup/economia#tempo-online-e-missoes) e eventos.
 
@@ -107,11 +107,10 @@ No menu do próprio gerador, os upgrades custam **Money**:
 
 | Comando | O que faz |
 | --- | --- |
-| `/sshop` | Abre a loja de spawners. Admin: `givelimite` e `reload`. |
-| `/limite` | Mostra seu limite de spawners; `<jogador>`, `top`, `help`; admin: `set`, `add`, `remove`, `send`. |
+| `/sshop` | Abre a loja de spawners. |
+| `/limite` | Mostra seu limite de spawners; `<jogador>`, `top` e `help`. |
 | `/redutor` | Usa a Máquina do Tempo e reduz 1 hora do tempo de liberação dos spawners. |
-| `/limitdrop` | Mostra ou gerencia o limite de drops de spawner (sistema desativado na configuração atual). |
+| `/limitdrop` | Mostra o seu limite de drops de spawner (sistema desativado na configuração atual). |
 | `/spawnerbooster` | Ativa um booster de +30% de venda ou consulta o tempo restante. |
-| `/spawnersadmin` | Admin: `top`, `givespawner <jogador> <spawner> <quantia>`, `givelimitstack <jogador> <quantia>` e `givelimitdrop <jogador> <quantia>`. Alias `/spawneradmin`. |
 
 Veja [Sistemas](/rankup/sistemas) para os demais sistemas do modo.

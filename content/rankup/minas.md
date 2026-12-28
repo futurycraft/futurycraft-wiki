@@ -110,11 +110,9 @@ Comandos de saída: `/sair`, `/spawn`, `/exit`, `/p h`, `/p`, `/terreno` e `/ter
 ### Menu e comandos de mineração
 
 - `/mina` — menu de minas; subcomandos: `ir <mina>`, `sair`, `lista`, `bombas`, `skins`, `classes`, `evoluir`.
-- `/blocos` (aliases `/bloco`, `/blocks`, `/block`) — mostra ou gerencia seus Blocos; com `<jogador>` consulta outro jogador. Admin: `enviar`/`add`/`give`/`set`/`remove`.
-- `/autoclick` (alias `/ac`) — ativa/desativa o clique automático de mineração.
-- `/bomb` (aliases `/bomba`, `/bombs`, `/bombas`) — menu de bombas; admin: `give` e `reload`.
-- `/luckyblock` (alias `/lb`) — comandos administrativos de Lucky Blocks (`giveopener`, `giveanimated`, `give`, `filter`, `reload`).
-- `/minaadmin` (alias `/minadmin`) — comandos administrativos das minas.
+- `/blocos` (aliases `/bloco`, `/blocks`, `/block`) — mostra seus Blocos; com `<jogador>` consulta outro jogador e com `enviar <jogador> <quantia>` transfere Blocos.
+- `/autoclick` (alias `/ac`) — abre o menu do Auto-Click.
+- `/bomb` (aliases `/bomba`, `/bombs`, `/bombas`) — abre o menu de bombas.
 - `/minavip` e `/minarecheada` — atalhos para as respectivas minas.
 
 ## Classes

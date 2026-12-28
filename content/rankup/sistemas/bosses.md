@@ -191,13 +191,13 @@ Ativáveis em `/boss` → **Amuletos**:
 - **Bloquear KnockBack** — você não é empurrado pelos bosses.
 - **Bloquear fogo** — você não recebe dano de fogo dos bosses.
 
-Sem os amuletos, os bosses podem aplicar fogo, explosão e empurrão ao acertar. Os amuletos também podem ser entregues por admin com `/boss giveamuleto`.
+Sem os amuletos, os bosses podem aplicar fogo, explosão e empurrão ao acertar.
 
 ## Comandos
 
 | Comando | O que faz |
 | --- | --- |
-| `/boss` (alias `/bosses`) | Abre o menu de bosses. Subcomandos: `armazem`, `top`, `amuletos`; admin: `giveboss`, `givematadora`, `giveamuleto`. |
+| `/boss` (alias `/bosses`) | Abre o menu de bosses. Subcomandos: `armazem`, `top` e `amuletos`. |
 | `/matadoras` (alias `/matadora`) | Abre o menu de Matadoras de Bosses com espadas e upgrades. |
 
 Veja [Sistemas](/rankup/sistemas) para os demais sistemas do modo, e como as máquinas funcionam em [Máquinas](/rankup/sistemas/maquinas).
