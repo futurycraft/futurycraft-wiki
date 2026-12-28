@@ -47,7 +47,7 @@ O **Dragão** é um dos principais desafios do SkyBlock. O chefe desta modalidad
 | --- | --- |
 | 🥇 1º lugar (maior dano) | Título de **Matador de Dragões**, **Dragon Head**, cargo temporário `matadordragao` por **5 horas** e anúncio no chat |
 | 🥈 2º lugar | **Dragon Egg** e anúncio no chat |
-| Todos os participantes | **25.000 XP** e **25.000 moedas** |
+| Todos os participantes | **25.000 XP** e **25.000 moedas**, divididos entre todos os participantes |
 
 Além disso, ao morrer o dragão tem **90% de chance** de dropar um **Ovo de Dragão** como item. O drop de crânio está desativado.
 
